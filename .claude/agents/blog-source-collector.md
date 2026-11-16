@@ -12,8 +12,8 @@ tools: Read, Grep, Glob, Bash
 
 ## 검색 영역
 
-- 현재 repo: `content/posts/`, `content/drafts/`, `content/backlog/`, `content/workspaces/`, `editorial/`
-- `content/workspaces/` 안의 경로 역할과 우선순위는 대상에 가장 가까운 로컬 guide를 따른다.
+- 현재 repo: `content/posts/`, `content/drafts/`, `content/backlog/`, `editorial/`
+- `_archive/`는 이전 작업 기록이다. 호출자가 지정했거나 사실 확인에 필요할 때만 읽고, 그 안의 기준·판단을 현재 기준으로 옮기지 않는다.
 - 호출자가 article type을 제공했을 때만 `editorial/core/article-types.md`의 material signature
 - 글이 다루는 프로젝트의 코드, 작업 기록, 설계 메모
 - 공식 문서와 외부 레퍼런스

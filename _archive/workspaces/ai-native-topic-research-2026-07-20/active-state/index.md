@@ -37,14 +37,14 @@
 - 글감과 원고화
   - 2026-07-23 [첫 shaping 묶음](../process/shaping/README.md#2026-07-23-first-pass)은 각 후보의 첫 장면, 중심 질문, 판단이 바뀐 사건, 사용자 판단, 공개 자료와 한계를 이미 펼쳤다. 이후 작업에서 이 material이 사라졌다고 새로 수집할 단계로 오인하지 않는다.
   - 다섯 후보를 v1~v3로 써 본 뒤 사용자와 중심을 다시 맞췄고, post-sync, near-final, public reshape를 거쳤다. `near-final`이라는 이름도 사용자 검토 뒤 철회될 수 있었으며, 자세한 변화는 [process/shaping](../process/shaping/README.md)에 보존한다.
-  - [src](../src/README.md)는 아직 workspace 안에서 수정할 원고만 소유한다. Current는 review를 마치고 workspace 밖 [발행글](../../../posts/2026-07-29-current-active-state-operation.md)이 됐으므로 이후 수정은 repo의 발행 원고 기준을 따른다. 이전 결과물은 각 shaping cycle 안에 두되, 현재 판단은 이 지도와 필요한 active-state 상세가 소유한다.
+  - [src](../src/README.md)는 아직 workspace 안에서 수정할 원고만 소유한다. Current는 review를 마치고 workspace 밖 [발행글](../../../../content/posts/2026-07-29-current-active-state-operation.md)이 됐으므로 이후 수정은 repo의 발행 원고 기준을 따른다. 이전 결과물은 각 shaping cycle 안에 두되, 현재 판단은 이 지도와 필요한 active-state 상세가 소유한다.
 
 - 다섯 글의 현재 그림
   - Current / active-state operation
     - 기록이 많아도 지금 무엇이 유효한지 다시 추론해야 했던 경험에서 시작해, 전체 생각지도와 현재 판단점 하나로 사람과 AI의 sync를 돕는 scaffolding을 다룬다.
     - 유튜버 Alex가 AX 인재전쟁에서 전체 문제 해결 과정을 외부화한 scaffolding을 보고, 기존 context 문제와 결합해 `전체 지도 + 현재 위치 하나`로 변형한 생성 계보에서 시작한다.
     - 첫 재진입과 research 수렴은 실제 사용 장면, Q1~Q5의 최근 맥락 편향과 terminal gap은 한계 장면, Cofathon의 문서 축소와 역할별 재진입 분리는 후속 재설계다. current 단독 효과나 전체 실패로 쓰지 않는다.
-    - 최종 품질 review와 발행 직전 3중 독립 판별을 거쳐 2026-07-29 [발행글](../../../posts/2026-07-29-current-active-state-operation.md)이 됐다.
+    - 최종 품질 review와 발행 직전 3중 독립 판별을 거쳐 2026-07-29 [발행글](../../../../content/posts/2026-07-29-current-active-state-operation.md)이 됐다.
     - 현재 material, 합의된 중심, 작업본 상태와 열린 판단은 [Current 글 active-state](./current-active-state-operation.md)가 소유한다.
   - Independent review and recovery
     - 독립성은 reviewer 수가 아니라 입력, 원자료 접근, 질문 수정, write·완료 권한, main의 회수 구조에서 만든다.
@@ -79,7 +79,7 @@
   - 후속 [기존 src 기반 전체 원고 개선 계획](../process/2026-08-01-ai-self-check-integrated-draft-improvement-plan.md)은 Texture 전용 계획을 넓혔다. Main이 인터뷰와 source로 저자·원고 지도를 만들고, 작성 worker가 완결본을 쓴다. 회차마다 fresh reviewer 한 명이 같은 원고를 Material·Shaping·Texture·Reader Flow 책임별로 나눠 보고하며, Main은 그 순서로 회수한다. Reviewer에게 사용자 인터뷰와 지도, 이전 report는 주지 않는다.
   - 위 계획을 [2026-08-02 통합 개선 cycle](../process/shaping/2026-08-02-ai-self-check-integrated-draft-loop/README.md)로 실행해 다섯 회차, Round 05 standalone fresh review, 최종 evidence regression까지 마쳤다. 먼저 받은 non-fresh diff regression은 독립 통과 판정으로 올리지 않고 실행 이력으로만 남겼다.
   - 2026-08-03 checkpoint는 전체 수용 대신 유형 정정(개발 글, 톤 전환)과 언어화되지 않은 잔여 아쉬움을 냈다. checkpoint 전에 별도로 받은 [standalone fresh review](../process/shaping/2026-08-03-ai-self-check-standalone-improvement-review/review.md)와 함께 [개발 글 정합 계획](../process/2026-08-03-ai-self-check-dev-article-refinement-plan.md)으로 이어진다.
-  - 다음 단일 cursor: AI self-check 원고를 2026-08-03 [발행글](../../../posts/2026-08-03-ai-self-check-diagnosis-and-recovery.md)로 승격했다. loop 종료 뒤 goal을 `기준 글`로 올린 texture 상향 회차, 결말 불만에 대한 informed 자문과 두 문단 종결, 격리를 복원한 texture 2차 회수를 거쳤다([cycle 기록](../process/shaping/2026-08-03-ai-self-check-dev-article-refinement/README.md)). evidence check는 raw 원천 대조로 P0·P1 없음을 확인했고 P2 5건은 저자 판단으로 이월했다([기록](../process/shaping/2026-08-03-ai-self-check-dev-article-refinement/08-prepublish-evidence-check.md)). GitHub main push로 Cloudflare Pages 배포까지 마쳤고, 배포 화면 실측에서 한글 advance가 라틴 1칸의 1.437배라 box-drawing 도식이 정렬될 수 없다는 사실을 확인해 도식을 정렬 비의존 형태로 교체했다. 남은 것은 이월한 P2 5건뿐이다. `*→ 지금*`
+  - 다음 단일 cursor: AI self-check 원고를 2026-08-03 [발행글](../../../../content/posts/2026-08-03-ai-self-check-diagnosis-and-recovery.md)로 승격했다. loop 종료 뒤 goal을 `기준 글`로 올린 texture 상향 회차, 결말 불만에 대한 informed 자문과 두 문단 종결, 격리를 복원한 texture 2차 회수를 거쳤다([cycle 기록](../process/shaping/2026-08-03-ai-self-check-dev-article-refinement/README.md)). evidence check는 raw 원천 대조로 P0·P1 없음을 확인했고 P2 5건은 저자 판단으로 이월했다([기록](../process/shaping/2026-08-03-ai-self-check-dev-article-refinement/08-prepublish-evidence-check.md)). GitHub main push로 Cloudflare Pages 배포까지 마쳤고, 배포 화면 실측에서 한글 advance가 라틴 1칸의 1.437배라 box-drawing 도식이 정렬될 수 없다는 사실을 확인해 도식을 정렬 비의존 형태로 교체했다. 남은 것은 이월한 P2 5건뿐이다. `*→ 지금*`
 
 - 작업 context 구조
   - 2026-07-28 backlog와 drafts를 workspace로 합치고 `core`, `active-state`, `sources`, `process`, `src`의 역할을 나눴다. 첫 결정과 원문 복구 경로는 [layering decision](../process/context-structure/2026-07-28-layering-decision.md)에 있다.
@@ -91,6 +91,6 @@
   - `[열림]` 원칙 층(계속 지켜야 할 계율)을 둘지, 둔다면 어떤 내용과 형태로 둘지는 사용자가 고민 중이다. 시도했던 원칙 3개의 문안은 보강 기록에 보존되어 있다.
 
 - 발행
-  - Current를 이 workspace의 첫 발행글로 정해 2026-07-29 [content/posts](../../../posts/2026-07-29-current-active-state-operation.md)로 승격했다. 제목 꼬리·tags·발행일 확정과 deterministic prepublish 통과까지 마쳤다.
-  - AI self-check를 두 번째 발행글로 정해 2026-08-03 [content/posts](../../../posts/2026-08-03-ai-self-check-diagnosis-and-recovery.md)로 승격했다. date·readTime·tags 정리(`retrospective` 제거)와 deterministic prepublish 통과를 마쳤고, `AI Native` 태그를 이어 붙여 시리즈 우산 후보를 유지했다.
+  - Current를 이 workspace의 첫 발행글로 정해 2026-07-29 [content/posts](../../../../content/posts/2026-07-29-current-active-state-operation.md)로 승격했다. 제목 꼬리·tags·발행일 확정과 deterministic prepublish 통과까지 마쳤다.
+  - AI self-check를 두 번째 발행글로 정해 2026-08-03 [content/posts](../../../../content/posts/2026-08-03-ai-self-check-diagnosis-and-recovery.md)로 승격했다. date·readTime·tags 정리(`retrospective` 제거)와 deterministic prepublish 통과를 마쳤고, `AI Native` 태그를 이어 붙여 시리즈 우산 후보를 유지했다.
   - `[열림]` 나머지 세 편의 발행 순서, 연결 또는 시리즈 여부는 아직 정하지 않았다. `AI Native`를 실제 시리즈로 묶을지도 그때 함께 본다.

@@ -33,7 +33,7 @@
 
 ## 준비 1 — 톤 전환 (2026-08-03)
 
-[src/ai-self-check.md](../../../src/ai-self-check.md) 전체를 했다체→합니다체, `나`→`저`(`내`→`제`)로 전환했다. register baseline은 [Current 발행글](../../../../../posts/2026-07-29-current-active-state-operation.md)이다.
+[src/ai-self-check.md](../../../src/ai-self-check.md) 전체를 했다체→합니다체, `나`→`저`(`내`→`제`)로 전환했다. register baseline은 [Current 발행글](../../../../../../content/posts/2026-07-29-current-active-state-operation.md)이다.
 
 - 제목과 소제목은 발행글 관례대로 했다체를 유지했다.
 - 본문 인용은 원문 그대로 뒀다: “AI는 보통 이렇다”, “이번 작업에서 내가 무엇을 했는가”, “맞다”, `원본 자료가 없다`, `일단 전진`. 인용 속 `내가`는 AI 자신을 가리키는 self-check 질문이므로 전환 대상이 아니다.
@@ -62,7 +62,7 @@
 
 ## 마감
 
-- 2026-08-03 [발행글](../../../../../posts/2026-08-03-ai-self-check-diagnosis-and-recovery.md)로 승격했다. `retrospective` 태그 제거, readTime 재산정(10 min), date 확정, 파일명 정합, deterministic prepublish 통과.
+- 2026-08-03 [발행글](../../../../../../content/posts/2026-08-03-ai-self-check-diagnosis-and-recovery.md)로 승격했다. `retrospective` 태그 제거, readTime 재산정(10 min), date 확정, 파일명 정합, deterministic prepublish 통과.
 - 승격 직전 [evidence check](./08-prepublish-evidence-check.md)에서 raw 원천 대조로 P0·P1 없음을 확인했다. P2 5건은 사용자 지시("큰 건 아니면 바로 발행")에 따라 미반영 상태로 저자 판단에 이월했다.
 - 텍스트 도식 정렬 결함은 발행 단계에서 계산으로 확인해 수정했다([07 회수 기록](./07-texture-round2-recovery.md) 무조치·이월 절).
 - 무조치로 닫은 항목: 문턱 기준 리스트화, 70~72행 위치, 도입 `재구성` 밀도, 동사 이중성(의도된 공명).

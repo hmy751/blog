@@ -34,7 +34,7 @@ Q1~Q5 사건은 `current`의 생성 이유나 글의 중심이 아니다. 이미
 
 ## 발행
 
-[content/posts/2026-07-29-current-active-state-operation.md](../../../posts/2026-07-29-current-active-state-operation.md)는 생성 계보를 다시 조사해 2026-07-28에 전면 재구성하고, 2026-07-29 focused shaping과 최종 품질 review, 발행 직전 3중 독립 판별을 거쳐 2026-07-29에 발행한 원고다.
+[content/posts/2026-07-29-current-active-state-operation.md](../../../../content/posts/2026-07-29-current-active-state-operation.md)는 생성 계보를 다시 조사해 2026-07-28에 전면 재구성하고, 2026-07-29 focused shaping과 최종 품질 review, 발행 직전 3중 독립 판별을 거쳐 2026-07-29에 발행한 원고다.
 
 - 해커톤 전부터 있던 context 문제와 AX 인재전쟁 참여를 출발점에 복구했다.
 - Alex 사례를 회사별 병렬 처리만을 위한 구조로 좁히지 않고 전체 문제 해결 과정을 외부화한 scaffolding으로 바로잡았다.

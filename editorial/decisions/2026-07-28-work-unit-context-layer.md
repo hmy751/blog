@@ -22,7 +22,7 @@ scope: long-running content work units
 - 실제 발행 후보를 선택하면 해당 원고를 `content/drafts/`로 승격하고 기존 prepublish 흐름을 따른다.
 - source collector는 workspace의 `sources/`를 직접 원천 입구로, `process/`를 파생 작업 이력으로 구분한다.
 
-첫 적용의 상세한 문제와 상태·review·main 권한 논의는 [작업 단위 판단 기록](../../content/workspaces/ai-native-topic-research-2026-07-20/process/context-structure/2026-07-28-layering-decision.md)에 둔다.
+첫 적용의 상세한 문제와 상태·review·main 권한 논의는 [작업 단위 판단 기록](../../_archive/workspaces/ai-native-topic-research-2026-07-20/process/context-structure/2026-07-28-layering-decision.md)에 둔다.
 
 ## 적용 범위
 
