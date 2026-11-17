@@ -1,0 +1,75 @@
+{
+  "captured_at": "2026-11-16T14:01:45.243504Z",
+  "git": {
+    "branch": "main",
+    "dirty_entries": [],
+    "head": "9f3b1819dcc9ad0dad4698420f152b4297c57307",
+    "status_porcelain_v1": ""
+  },
+  "instruction_files": [
+    {
+      "head_oid": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "index_oid": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "kind": "symlink",
+      "link_target": "CLAUDE.md",
+      "path": "AGENTS.md",
+      "sha256": "6ebdb617a8104a7756d0cf36578ab01103dc9f07e4dc6feb751296b9c402faf7",
+      "size": 9
+    },
+    {
+      "head_oid": "71f5f40713191e9935642d37bc54fb0c967d405e",
+      "index_oid": "71f5f40713191e9935642d37bc54fb0c967d405e",
+      "kind": "file",
+      "path": "CLAUDE.md",
+      "sha256": "72baa142bca8cc1d4e141e6b8c9ed2e8cec99a0824079000bd5424fba3a47a64",
+      "size": 8914
+    },
+    {
+      "head_oid": "88ca0428a2ece9629c50169d03a8bbf0f2989bc7",
+      "index_oid": "88ca0428a2ece9629c50169d03a8bbf0f2989bc7",
+      "kind": "file",
+      "path": "content/workspaces/ai-native-quality-core-research-2026-07-28/AGENTS.md",
+      "sha256": "5a33ed36f05fc0855829e7f22da07528af9b76b247eb3be05945aafe98390ae0",
+      "size": 3809
+    },
+    {
+      "head_oid": "2a85cb5c4721caa665502ed9bbc0a50218020de0",
+      "index_oid": "2a85cb5c4721caa665502ed9bbc0a50218020de0",
+      "kind": "file",
+      "path": "content/workspaces/ai-native-topic-research-2026-07-20/AGENTS.md",
+      "sha256": "b7f9d992299d0773fda9efbfc76cfd4061d4c263e3735358012a79b225ca8565",
+      "size": 2319
+    },
+    {
+      "head_oid": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      "index_oid": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      "kind": "symlink",
+      "link_target": "AGENTS.md",
+      "path": "content/workspaces/ai-native-topic-research-2026-07-20/CLAUDE.md",
+      "sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+      "size": 9
+    },
+    {
+      "head_oid": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "index_oid": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "kind": "symlink",
+      "link_target": "CLAUDE.md",
+      "path": "site/AGENTS.md",
+      "sha256": "6ebdb617a8104a7756d0cf36578ab01103dc9f07e4dc6feb751296b9c402faf7",
+      "size": 9
+    },
+    {
+      "head_oid": "3488615fb896732a082acfc580303ca1507c67be",
+      "index_oid": "3488615fb896732a082acfc580303ca1507c67be",
+      "kind": "file",
+      "path": "site/CLAUDE.md",
+      "sha256": "4d7cd1e3adb64918e8c74c2a0360ea941fe4f9732c81de77f8dd96194a0cd92f",
+      "size": 2808
+    }
+  ],
+  "project_root": "<blog 저장소 루트>",
+  "proof_ceiling": "This receipt captures observed paths and bytes during one local capture pass. It is not an atomic snapshot; concurrent changes may make fields internally inconsistent. It does not establish authorship, intent, or a pre-existing immutable history.",
+  "receipt_id": "78641badd44d431eb2bd7deacce37ffa",
+  "receipt_type": "context_harness_preflight",
+  "schema_version": 1
+}
