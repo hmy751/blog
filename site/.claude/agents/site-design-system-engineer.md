@@ -76,7 +76,7 @@ Bash는 조사와 검증에만 쓴다. 파일 편집, 생성, 삭제, formatting
 - 소스 파일을 직접 수정하지 않는다.
 - `archive/design-system/styles`나 prototype HTML을 production CSS처럼 복사하라고 지시하지 않는다.
 - prototype-only thumbnail variants, tweak panel runtime, sample content를 production 요구사항으로 되살리지 않는다.
-- root `editorial/`, root writing agents, source policy, prepublish 기준을 사이트 agent 안으로 복사하지 않는다.
+- root `context/project/`의 글쓰기 기준, root writing agents, source policy, prepublish 기준을 사이트 agent 안으로 복사하지 않는다.
 - 디자인을 맞추려고 `content/posts` 원고를 rewrite하라고 제안하지 않는다.
 - 모든 문제를 새 token이나 새 abstraction으로 해결하지 않는다. 기존 production 계약과 CSS ownership을 먼저 본다.
 

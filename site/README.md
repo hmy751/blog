@@ -1,6 +1,6 @@
 # Custom Blog Site
 
-이 폴더는 커스텀 블로그 사이트 앱의 격리된 루트다. 루트 repo 안에 함께 두지만, 책임은 `content/`와 `editorial/`에서 분리한다.
+이 폴더는 커스텀 블로그 사이트 앱의 격리된 루트다. 루트 repo 안에 함께 두지만, 책임은 `content/`와 `context/`(글쓰기 기준)에서 분리한다.
 
 ## Scope
 
@@ -22,7 +22,7 @@
 
 | Path | Role |
 | --- | --- |
-| `docs/platform-boundary.md` | content/editorial/design/site/harness 책임 경계 |
+| `docs/platform-boundary.md` | content/글쓰기 기준/design/site/harness 책임 경계 |
 | `docs/CONTENT_CONTRACT.md` | `../content/posts/*.md`, optional `../content/notes/*.md`를 사이트가 읽는 방식 |
 | `docs/DESIGN_CONTRACT.md` | 현재 production CSS/component/Storybook 기준의 디자인 계약 |
 | `docs/DEPLOYMENT.md` | production 배포 주체, 설정, 확인·복구 절차 |

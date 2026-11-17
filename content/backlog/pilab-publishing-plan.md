@@ -2,7 +2,7 @@
 작성일: 2026-04-09
 맥락: dev-hub `track/pilab/blog/메모/소재-후보.md`의 31개 후보 풀에서 대화를 통해 좁힌 발행 계획
 성격: 어떤 글을, 어떤 결로, 어떤 순서로 쓸지의 작업 문서. 글마다 출처/hook/골격/주의가 들어있어 본문 작업으로 바로 들어갈 수 있게 정리.
-관련: [CLAUDE.md](../../CLAUDE.md), [source-policy.md](../../editorial/guards/source-policy.md), dev-hub 원본 메모
+관련: [CLAUDE.md](../../CLAUDE.md), [공개 경계](../../context/project/common/public-boundary/INDEX.md), dev-hub 원본 메모
 ---
 
 # PI Lab 블로그 발행 계획

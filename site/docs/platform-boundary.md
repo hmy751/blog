@@ -8,8 +8,8 @@
   - [READER_BEHAVIOR_CONTRACT.md](READER_BEHAVIOR_CONTRACT.md) — reader behavior/heatmap/privacy boundary 구현 계약
   - [SEO_CONTRACT.md](SEO_CONTRACT.md) — metadata, sitemap/robots, structured data 구현 계약
   - [../decisions/2026-05-05-design-system-legacy-boundary.md](../decisions/2026-05-05-design-system-legacy-boundary.md) — archived design-system 보존/legacy 경계
-  - [../../editorial/guards/source-policy.md](../../editorial/guards/source-policy.md) — 공개 원고 source guard
-  - [../../editorial/guards/prepublish-check.md](../../editorial/guards/prepublish-check.md) — 발행 전 hard guard
+  - [../../context/project/common/public-boundary/INDEX.md](../../context/project/common/public-boundary/INDEX.md) — 공개 원고 source guard
+  - [../../context/project/guidance/prepublish-check.md](../../context/project/guidance/prepublish-check.md) — 발행 전 hard guard
 ---
 
 # Platform Boundary
@@ -25,14 +25,14 @@ content source -> editorial writing harness
               -> legacy design archive
 ```
 
-같은 repo 안에 있어도 `content/`, `editorial/`, `site/`는 서로 다른 레이어다. 사이트 앱은 `site/` 아래에만 둔다.
+같은 repo 안에 있어도 `content/`, `context/`, `site/`는 서로 다른 레이어다. 사이트 앱은 `site/` 아래에만 둔다.
 
 ## Layer Map
 
 | 층위 | 기본 위치 | 소유하는 것 | 소유하지 않는 것 |
 | --- | --- | --- | --- |
 | Content source | `../../content/posts/`, `../../content/drafts/`, `../../content/backlog/` | 공개 원고, 초안, 글감, frontmatter의 발행 기준 | 라우팅, 빌드, UI 컴포넌트, RSS 생성 구현 |
-| Editorial writing harness | `../../editorial/`, `../../.claude/`, `../../.codex/`, `../../.agents/` | 글쓰기 판단 기준, 공개 경계, 발행 준비, writing agent/skill dispatcher | 디자인 토큰 본문, 사이트 컴포넌트 구현, 프레임워크 설정 |
+| Editorial writing harness | `../../context/project/`, `../../.claude/`, `../../.codex/`, `../../.agents/` | 글쓰기 판단 기준, 공개 경계, 발행 준비, writing agent/skill dispatcher | 디자인 토큰 본문, 사이트 컴포넌트 구현, 프레임워크 설정 |
 | Site implementation | `../src`, `../src/styles`, `../src/components`, `../src/app`, `../src/lib` | 앱 코드, 라우팅, production CSS/component, Markdown renderer, RSS/sitemap, metadata, 사이트 검증 스크립트 | 원고의 editorial 판단, private source 해석, 글쓰기 workflow |
 | Storybook catalog | `../.storybook`, `../src/stories` | 현재 디자인 시스템 카탈로그, isolated component state, screen composition, production CSS contract 확인 | production route 등록, 실제 원고 수정 |
 | System preview | `../system-preview` | local-only route-level Markdown/rendering 결합 QA | production App Router route, 디자인 source of truth 단독 소유 |
@@ -58,7 +58,7 @@ content source -> editorial writing harness
 - `styles/`: legacy Node renderer CSS snapshot이다. production CSS로 다시 복사하지 않는다.
 - `fixtures/`: Storybook과 system-preview가 아직 공유하는 local-only QA asset bucket이다. 실제 원고나 public route data가 아니다.
 
-디자인 reference archive를 `editorial/`의 글쓰기 원칙으로 승격하지 않는다. Archive와 legacy CSS는 보존 자료이고, 현재 구현 판단은 production code와 Storybook을 통해 한다.
+디자인 reference archive를 `context/project/`의 글쓰기 원칙으로 승격하지 않는다. Archive와 legacy CSS는 보존 자료이고, 현재 구현 판단은 production code와 Storybook을 통해 한다.
 
 ## Site Implementation Contract
 
@@ -107,7 +107,7 @@ agent와 skill은 기준 저장소가 아니다.
 - root `.claude/agents/*.md`와 `.codex/agents/*.toml`은 writing report-only agents다.
 - 사이트 구현 agent나 디자인 agent가 필요하면 `site/.claude/agents/`, `site/.codex/agents/` 아래에 둔다.
 - 사이트 agent/skill은 `CONTENT_CONTRACT.md`, `DESIGN_CONTRACT.md`, build/check script를 참조한다.
-- 사이트 agent/skill에 `editorial/`의 voice, workflow, source policy 전문을 복사하지 않는다. 필요한 경우 링크로만 참조한다.
+- 사이트 agent/skill에 `context/project/`의 voice, workflow, source policy 전문을 복사하지 않는다. 필요한 경우 링크로만 참조한다.
 
 local agent/skill 역할을 바꾸면 Claude 정의와 Codex 정의의 의미를 같이 맞추고, 사이트 관련 결정은 `site/decisions/`에 배경을 남긴다.
 
@@ -123,12 +123,12 @@ local agent/skill 역할을 바꾸면 Claude 정의와 Codex 정의의 의미를
 6. Markdown renderer와 post detail page를 먼저 구현한다.
 7. home/articles를 실제 post 콘텐츠와 연결하고, note는 optional `content/notes` source에 연결한다. About은 site config의 공개 프로필 데이터로 `/about/` route에 등록한다.
 8. RSS, sitemap, metadata, responsive screenshot check를 붙인다.
-9. 원고 수정이 필요하면 root repo로 돌아와 `content/`와 editorial guard를 기준으로 고친다.
+9. 원고 수정이 필요하면 root repo로 돌아와 `content/`에서 공개 경계와 발행 전 확인을 기준으로 고친다.
 
 ## 멈춤 신호
 
-- 사이트 코드가 root `editorial/`, root `.claude/`, root `.codex/`, root `.agents/` 안에 섞인다.
-- 디자인 fixture의 임시 선택지가 editorial hard guard로 승격된다.
+- 사이트 코드가 root `context/`, root `.claude/`, root `.codex/`, root `.agents/` 안에 섞인다.
+- 디자인 fixture의 임시 선택지가 글쓰기의 공개 경계나 발행 전 확인으로 승격된다.
 - 사이트 앱이 원고를 조용히 rewrite하거나 frontmatter 기준을 독자적으로 바꾼다.
 - agent 파일이 자기 레이어 밖의 기준 본문을 소유하기 시작한다.
 - Markdown renderer 문제를 원고 HTML 증가로 해결한다.

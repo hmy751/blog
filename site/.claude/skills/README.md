@@ -6,4 +6,4 @@
 
 새 skill을 둘 때는 앱 구현, 디자인 계약, 콘텐츠 ingestion, 검증 스크립트처럼 `site/` 책임 안의 작업만 맡긴다.
 
-글쓰기 workflow, voice, source policy, prepublish 판단은 root `.claude/skills/blog-write`와 `editorial/`을 참조한다.
+글쓰기 workflow, voice, source policy, prepublish 판단은 root `.claude/skills/blog-write`와 `context/project/`를 참조한다.

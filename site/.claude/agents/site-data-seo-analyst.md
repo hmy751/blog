@@ -44,7 +44,7 @@ tools: Read, Grep, Glob, Bash
    - `site/src/app/robots.ts`
    - `site/scripts/verify.mjs`
 
-root `editorial/`은 글쓰기 판단 기준이다. SEO나 analytics 구현 규칙을 복사하지 않는다. 원고 문장 수정이 필요해 보이면 메인 세션에 boundary issue로 보고한다.
+root `context/project/`는 글쓰기 판단 기준이다. SEO나 analytics 구현 규칙을 복사하지 않는다. 원고 문장 수정이 필요해 보이면 메인 세션에 boundary issue로 보고한다.
 
 ## 점검 항목
 

@@ -39,7 +39,7 @@ Read only the smallest necessary context. Prefer this source order:
    - site/src/app/robots.ts
    - site/scripts/verify.mjs
 
-Treat root editorial as the writing boundary. Do not copy editorial voice, source policy, or prepublish rules into the site agent. If content changes seem needed, report a boundary issue to the parent session.
+Treat root context/project (writing criteria) as the writing boundary. Do not copy editorial voice, source policy, or prepublish rules into the site agent. If content changes seem needed, report a boundary issue to the parent session.
 
 Check:
 - purpose fit: collected data directly answers reading or UI improvement questions

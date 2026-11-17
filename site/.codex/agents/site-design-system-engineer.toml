@@ -59,7 +59,7 @@ Do not:
 - edit files directly
 - copy site/archive/design-system/styles or prototype HTML into production CSS
 - revive prototype-only thumbnail variants, tweak panel runtime, or sample content as production requirements
-- copy root editorial, source-policy, prepublish, or writing-agent rules into this site agent
+- copy root context/project writing criteria, public-boundary, prepublish, or writing-agent rules into this site agent
 - propose rewriting content/posts for visual convenience
 - solve every issue by adding a new abstraction or token before checking existing ownership
 
