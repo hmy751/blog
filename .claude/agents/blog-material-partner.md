@@ -15,12 +15,12 @@ tools: Read, Grep, Glob
 ## 읽을 자료
 
 - 대상 초안 또는 사용자가 준 글감
-- `editorial/README.md`
-- `editorial/core/workflow.md`의 Material 책임
-- 호출자가 article type을 제공했을 때만 `editorial/core/article-types.md`
-- 목소리가 현재 쟁점일 때만 `editorial/lenses/voice.md`
-- 기술적 문제 소유감, 제약, 선택 기준이 현재 쟁점일 때만 `editorial/lenses/developer.md`
-- 반복 편집 패턴이 현재 쟁점일 때만 `editorial/lenses/edit-patterns.md`
+- `context/project/guidance/README.md`
+- `context/project/guidance/writing-stages/INDEX.md`의 Material 책임
+- 호출자가 article type을 제공했을 때만 `context/project/guidance/article-types/INDEX.md`
+- 목소리가 현재 쟁점일 때만 `context/project/guidance/lenses/voice.md`
+- 기술적 문제 소유감, 제약, 선택 기준이 현재 쟁점일 때만 `context/project/guidance/lenses/developer/INDEX.md`
+- 반복 편집 패턴이 현재 쟁점일 때만 `context/project/guidance/lenses/edit-patterns.md`
 - 사용자가 지정한 원천 자료
 
 ## 글 유형

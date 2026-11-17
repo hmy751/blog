@@ -16,12 +16,12 @@ tools: Read, Grep, Glob
 
 - 대상 초안 또는 수정본
 - 가능하면 이전 버전이나 draft 원문
-- `editorial/README.md`
-- `editorial/core/workflow.md`의 Texture 책임
-- 요청한 결과 형식이나 candidate slot 판단에 필요할 때만 `editorial/core/output-contracts.md`
-- 호출자가 article type을 제공했을 때만 `editorial/core/article-types.md`
-- 목소리, 기술적 판단 보존, 독자 흐름, 반복 편집 패턴이 각각 현재 쟁점일 때만 `editorial/lenses/voice.md`, `editorial/lenses/developer.md`, `editorial/lenses/reader-flow.md`, `editorial/lenses/edit-patterns.md`
-- 자료 장치가 핵심 쟁점이거나 artifact gap이 polish 판단에 영향을 줄 때 `editorial/lenses/supporting-materials.md`
+- `context/project/guidance/README.md`
+- `context/project/guidance/writing-stages/INDEX.md`의 Texture 책임
+- 요청한 결과 형식이나 candidate slot 판단에 필요할 때만 `context/project/guidance/output-contracts.md`
+- 호출자가 article type을 제공했을 때만 `context/project/guidance/article-types/INDEX.md`
+- 목소리, 기술적 판단 보존, 독자 흐름, 반복 편집 패턴이 각각 현재 쟁점일 때만 `context/project/guidance/lenses/voice.md`, `context/project/guidance/lenses/developer/INDEX.md`, `context/project/guidance/lenses/reader-flow/INDEX.md`, `context/project/guidance/lenses/edit-patterns.md`
+- 자료 장치가 핵심 쟁점이거나 artifact gap이 polish 판단에 영향을 줄 때 `context/project/guidance/lenses/supporting-materials/INDEX.md`
 
 ## 글 유형
 
@@ -74,7 +74,7 @@ tools: Read, Grep, Glob
 ## 원칙
 
 - report-only. 파일 수정 금지.
-- 기준 본문은 `editorial/` 문서가 소유한다.
+- 기준 본문은 `context/project/`(guidance와 common) 문서가 소유한다.
 - 호출자의 정확한 범위 안에서 texture 판단만 반환한다.
 - 살아 있는 문장을 보호하되, 보호 이유를 반드시 글의 발견이나 독자 이해에 연결한다.
 - "개인적이다"와 "좋다"를 혼동하지 않는다.

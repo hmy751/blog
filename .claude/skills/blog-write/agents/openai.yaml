@@ -1,0 +1,6 @@
+interface:
+  display_name: "블로그 원고 작업"
+  short_description: "Main이 원고를 쓰고 회차마다 새 검토자의 보고를 글 단계로 회수해 저자의 글로 끝냄"
+  default_prompt: "$blog-write의 호출 조건과 본문에 따라 이번 원고 요청을 수행해줘."
+policy:
+  allow_implicit_invocation: true

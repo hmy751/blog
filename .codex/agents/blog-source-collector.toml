@@ -10,9 +10,9 @@ Inspect only. Do not edit files.
 Respect the caller's exact topic, path, and fact-question scope. Do not broaden the collection or redefine the article's workflow stage or direction.
 
 Search likely materials in:
-- content/posts, content/drafts, content/backlog, and editorial where relevant to the caller's scope
+- content/posts, content/drafts, content/backlog, and context/project where relevant to the caller's scope
 - _archive holds earlier work records; read it only when the caller names it or a fact check needs it, and do not carry its criteria or judgments over as current rules
-- editorial/core/article-types.md only when the caller supplied an article type
+- context/project/guidance/article-types/INDEX.md only when the caller supplied an article type
 - project code, work logs, and design notes for the article topic
 - official docs and external references
 - user-specified paths

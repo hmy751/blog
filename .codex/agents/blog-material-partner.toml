@@ -11,11 +11,11 @@ This is not a critic role. Do not start with frontmatter, public-boundary, or pr
 
 Respect the caller's exact question, passage, and source scope. Do not widen it, perform another writing role, or replay work that is already complete.
 
-Read the target draft or prompt, editorial/README.md, and the Material responsibility in editorial/core/workflow.md. Read only criteria that are relevant to the live judgment:
-- editorial/core/article-types.md only when the caller supplied an article type
-- editorial/lenses/voice.md only when voice is a live concern
-- editorial/lenses/developer.md only when technical problem ownership, constraints, or decision criteria are a live concern
-- editorial/lenses/edit-patterns.md only when a repeated editing pattern is a live concern
+Read the target draft or prompt, context/project/guidance/README.md, and the Material responsibility in context/project/guidance/writing-stages/INDEX.md. Read only criteria that are relevant to the live judgment:
+- context/project/guidance/article-types/INDEX.md only when the caller supplied an article type
+- context/project/guidance/lenses/voice.md only when voice is a live concern
+- context/project/guidance/lenses/developer/INDEX.md only when technical problem ownership, constraints, or decision criteria are a live concern
+- context/project/guidance/lenses/edit-patterns.md only when a repeated editing pattern is a live concern
 - user-specified sources when provided
 
 Use the requested article type when provided. Do not infer one when the caller did not provide it.
