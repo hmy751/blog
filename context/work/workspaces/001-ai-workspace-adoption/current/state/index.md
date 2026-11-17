@@ -2,7 +2,7 @@
 
 ## 현재 문제와 판단
 
-ai-workspace 1차 적용(Project·Work 구조, 기록·생성·논의 스킬, root routing, 이 Workspace의 기록, 독립 검토와 그 뒤의 수정)을 마친 뒤, 글쓰기 수행 스킬 `blog-write`를 회차 구조로 다시 썼고(`blog-harness-observer` 지적까지 처리), 이어 `editorial/`의 글쓰기 기준을 `context/project/`로 옮겼고(observer 지적까지 처리), 커밋 전에 사용자 요청으로 Reference의 형성 자료 정책(CONTENT-POLICY)을 들여 기준 여덟 개를 본문과 형성 자료로 나눴다. 이 마지막 변경의 observer 지적까지 처리했지만 결과는 아직 사용자에게 보고하지 않았다. 남은 것은 사용자의 결과 확인, 저장소 공개 여부 확인, 주제별 커밋 승인, 그리고 첫 글로 이 구조를 실제로 확인하는 일이다.
+ai-workspace 1차 적용(Project·Work 구조, 기록·생성·논의 스킬, root routing, 이 Workspace의 기록, 독립 검토와 그 뒤의 수정)을 마친 뒤, 글쓰기 수행 스킬 `blog-write`를 회차 구조로 다시 썼고(`blog-harness-observer` 지적까지 처리), 이어 `editorial/`의 글쓰기 기준을 `context/project/`로 옮겼고(observer 지적까지 처리), 커밋 전에 사용자 요청으로 Reference의 형성 자료 정책(CONTENT-POLICY)을 들여 기준 여덟 개를 본문과 형성 자료로 나눴다. 이 마지막 변경의 observer 지적까지 처리해 사용자에게 보고했고, 저장소가 공개라 로컬 경로를 식별자로 바꾼 뒤 사용자 승인으로 주제별로 커밋했다. 남은 것은 첫 글로 이 구조를 실제로 확인하는 일이다.
 
 `blog-write`를 다시 쓴 이유는 사용자의 세 번째 정정이다. 1차 결과를 도식으로 본 사용자는 "너무 대놓고 developement스킬을 따른것 같더라고"라며 editorial(지금의 Project guidance)의 글 단계와 기존 agent를 통합해야 한다고 했다. 이어 단계마다 agent가 필요한지 외부 조사를, Main의 통합에 관성이 남았는지 다른 모델(Fable, effort high)의 독립 검토를 요청했다. 외부 조사는 쓰는 쪽은 하나로 두고 작성 맥락을 모르는 검토자를 들이라는 방향을 줬다. 독립 검토는 7~8월 이 블로그의 실제 글 작업이 회차 반복이었다는 기록을 근거로, 척추를 바꿔 끼우는 대신 회차로 다시 세우라고 했다. Main은 이를 청사진 두 장으로 그렸고, 사용자는 "삭제보단 잘 archive에 저장"하라는 조건을 붙여 "청사진대로 한 번 진행해봐"라고 지시했다.
 
@@ -18,7 +18,7 @@ ai-workspace 1차 적용(Project·Work 구조, 기록·생성·논의 스킬, ro
 
 ## 확인 근거와 한계
 
-- **커밋 경계**: 보관만 `e5214e4`로 커밋했다. 그 위의 1차 적용, `blog-write` 재설계, editorial 이관, CONTENT-POLICY 도입은 모두 `harness/ai-workspace-context`에 커밋하지 않은 채 있다. `context/`는 아직 git에 추적되지 않는다.
+- **커밋 경계**: 보관은 `e5214e4`, 그 위의 변경은 2026-11-17 사용자 승인("그렇게 진행")으로 `harness/ai-workspace-context`에 주제별로 나눠 커밋했다: `1487927`(Project context·형성 자료), `f6db909`(Work·스킬), `676bcba`(blog-write 회차 구조), `58dd8ad`(site·content 경로), `4673fca`(이 Workspace 기록). push는 하지 않았다.
 - **링크(CONTENT-POLICY 뒤)**: Main의 검사에서 현재 Markdown 링크 962개 가운데 깨진 41개는 이전부터 있던 사이트 이미지 절대 경로 등이었고 anchor 오류는 0개였다. 001 안의 링크와 anchor는 기록 담당자가 다시 검사했고 모두 열렸다.
 - **observer(CONTENT-POLICY)**: 판정 adjust. 핵심 지적은 "여러 기준이나 skill·agent에 걸치면 decisions"라는 문장이 여섯 곳에 반복됐는데 records로 옮긴 15개 가운데 9개가 skill·agent도 함께 고친 기록이었다는 것이다. Main은 실제 이관 기준(기록이 주로 무엇의 의미를 형성했는가)을 CONTENT-POLICY의 [결정 기록을 둘 곳](../../../../../CONTENT-POLICY.md#결정-기록을-둘-곳) 한 곳에 적고 다른 문서는 그 절로 연결했다. 단일 파일 기준의 기록 위치, observer 정의의 records 위치, P3 대부분도 고쳤다. 001 current에 대한 지적은 기록 반영으로 이미 처리돼 있었다. 고친 뒤 현재 Markdown 링크 1016개 가운데 깨진 41개는 이전부터 있던 것이고 anchor 오류는 0개였다. 상세는 [도입 기록 6절](../../records/2026-11-17-06-content-policy-adoption.md#6-observer-점검과-처리).
 - **공개 여부(결정)**: 저장소는 공개다(사용자, 2026-11-17 "공개라서 어떻게 하면 좋을까?"). Main의 추천에 사용자가 "그렇게 진행"이라고 답해, 이번에 새로 쓴 형성 자료와 001 문서에서 로컬 경로·세션 파일 이름·사용자 이름이 든 경로를 세션 식별자(날짜·시각·ID 앞부분)로 바꾸고 사용자 발화 원문은 유지했다. 이미 커밋된 `_archive/workspaces/`(28개 파일)와 `content/backlog/pilab-publishing-plan.md`의 절대 경로는 git 이력에 남아 있어 이번 범위에서 손대지 않았다.
@@ -34,13 +34,10 @@ ai-workspace 1차 적용(Project·Work 구조, 기록·생성·논의 스킬, ro
 
 ## 다음 행동
 
-1. 사용자에게 결과를 보고한다. editorial 이관 뒤의 변경(CONTENT-POLICY 도입, 기준 여덟 개의 폴더화, 결정 기록 15개 이동, 결정 기록을 둘 곳의 기준, 미완료 기준)과 observer 처리가 포함돼야 한다. 사용자는 이 적용 결과를 아직 보지 않았다.
-2. 커밋 전에 저장소가 공개인지 사용자에게 확인한다. 공개라면 evidence의 사용자 원문 발화와 로컬 세션 경로, 그리고 1차부터 열려 있던 로컬 경로 문제를 어떻게 할지 사용자가 정한다.
-3. 주제별 커밋 승인을 받는다. 독립 검토는 observer 뒤 주제별로 나눠 커밋하자고 했다.
-4. 첫 글 Work를 연다([Ticket 04](../memory/tickets/04-first-article-application.md)). 어떤 글로 할지(후보: 보관 원고가 가장 많이 준비된 Independent review 글)와, 남은 원고 세 편을 한 시리즈 Work로 볼지 편마다 열지는 사용자가 정한다.
-5. 첫 글 뒤에 정한다: polish에 문장을 끌어올리는 일을 넣을지, Personal 층(옮길 첫 후보는 저자 개인에게 붙은 `edit-patterns` 렌즈). Project guidance·decisions 정리는 이관으로 사실상 끝났고, REFERENCE·MAINTENANCE 축소는 하지 않았다. 이관 결정 기록의 후속 점검(Project README → guidance로 기준을 찾을 수 있는지, 공개 원칙이 세 곳에서 반복되는 것, guidance 본문에 남은 영어 제목과 editorial 시절 서술)도 첫 글에서 본다. 회차 상한과 호출 조건, 중간 크기 `edit`의 무게, `edit-patterns`를 Main이 회수 때 대조하는 것이 맞았는지는 결정 기록의 후속 점검으로 본다. CONTENT-POLICY 결정의 후속 점검(원고 작업이 `INDEX.md`만으로 기준을 적용하는지, `_background`를 기본 입력처럼 읽게 되는지, 기준을 고칠 때 `context.md`도 함께 갱신되는지, "주로 무엇의 의미를 형성했는가"로 기록 위치를 가르기 쉬운지, `blog-source-collector`가 evidence의 원문을 공개 원천으로 가져오지 않는지)도 첫 글과 다음 기준 변경에서 본다. 미완료 기준의 형성 자료는 그 기준을 고칠 때 채우는 것이 Main의 잠정 기본값이다.
+1. 첫 글 Work를 연다([Ticket 04](../memory/tickets/04-first-article-application.md)). 어떤 글로 할지(후보: 보관 원고가 가장 많이 준비된 Independent review 글)와, 남은 원고 세 편을 한 시리즈 Work로 볼지 편마다 열지는 사용자가 정한다.
+2. 첫 글 뒤에 정한다: polish에 문장을 끌어올리는 일을 넣을지, Personal 층(옮길 첫 후보는 저자 개인에게 붙은 `edit-patterns` 렌즈). Project guidance·decisions 정리는 이관으로 사실상 끝났고, REFERENCE·MAINTENANCE 축소는 하지 않았다. 이관 결정 기록의 후속 점검(Project README → guidance로 기준을 찾을 수 있는지, 공개 원칙이 세 곳에서 반복되는 것, guidance 본문에 남은 영어 제목과 editorial 시절 서술)도 첫 글에서 본다. 회차 상한과 호출 조건, 중간 크기 `edit`의 무게, `edit-patterns`를 Main이 회수 때 대조하는 것이 맞았는지는 결정 기록의 후속 점검으로 본다. CONTENT-POLICY 결정의 후속 점검(원고 작업이 `INDEX.md`만으로 기준을 적용하는지, `_background`를 기본 입력처럼 읽게 되는지, 기준을 고칠 때 `context.md`도 함께 갱신되는지, "주로 무엇의 의미를 형성했는가"로 기록 위치를 가르기 쉬운지, `blog-source-collector`가 evidence의 원문을 공개 원천으로 가져오지 않는지)도 첫 글과 다음 기준 변경에서 본다. 미완료 기준의 형성 자료는 그 기준을 고칠 때 채우는 것이 Main의 잠정 기본값이다.
 
-사용자가 아직 답하지 않은 것이 있다. 서두를 일은 아니지만 커밋 보고나 첫 글 논의에서 함께 다룰 수 있다.
+사용자가 아직 답하지 않은 것이 있다. 서두를 일은 아니지만 첫 글 논의에서 함께 다룰 수 있다.
 
 - 글 Work의 Spec을 한 파일로 시작하게 한 Main의 결정과, Spec 번호를 글의 말로 바꾸자는 제안(적용하지 않음).
 - 1차 보고의 `work-discussion` 직접 호출 조건(추천: 유지)과, repo가 공개라면 로컬 경로를 줄일지.

@@ -23,7 +23,7 @@
 
 ## 현재 상태와 실제 결과
 
-작성과 observer 처리 끝, 사용자 보고 전, 커밋 전. 커밋 전에 저장소 공개 여부를 사용자가 확인해야 한다.
+완료. 저장소가 공개라 로컬 경로를 세션 식별자로 바꾼 뒤 `1487927` 등으로 커밋했다(push 전).
 
 - 정책: `context/CONTENT-POLICY.md`와 `context/_background/content-policy/`(README·context·evidence).
 - 폴더로 바꾼 기준 여덟 개: `guidance/writing-stages/`, `guidance/article-types/`, `guidance/reference-use/`(페이지 리듬 패턴을 `INDEX.technical-blog-page-cadence.md`로 합침, `reference-patterns/` 폴더 없앰), `guidance/lenses/reader-flow/`, `guidance/lenses/supporting-materials/`, `guidance/lenses/developer/`, `guidance/lenses/portfolio-signal/`, `common/public-boundary/`. 본문 내용은 바꾸지 않았다.
@@ -34,4 +34,4 @@
 - observer: 판정 adjust. P1-1(decisions와 records를 가르는 문장이 실제 이관 기준과 어긋남)은 CONTENT-POLICY의 새 절 [결정 기록을 둘 곳](../../../../../../CONTENT-POLICY.md#결정-기록을-둘-곳)에 "기록이 주로 무엇의 의미를 형성했는가"로 기준을 한 번 적고 다른 문서는 그 절로 연결해 처리했다. 단일 파일 기준의 기록 위치(P2)도 같은 절에 넣었고, observer 정의(Claude·Codex)에 records 위치와 CONTENT-POLICY 조건을 더했고, P3 대부분을 고쳤다. 001 current에 대한 지적은 기록 담당자의 반영으로 이미 처리돼 있었다. 상세는 [도입 기록 6절](../../../records/2026-11-17-06-content-policy-adoption.md#6-observer-점검과-처리).
 - 링크 검사(Main, observer 처리 뒤): 현재 Markdown 링크 1016개 가운데 깨진 41개는 이전부터 있던 것이고 anchor 오류는 0개였다.
 - 공개 여부(P3-10, 미정): 각 evidence에 사용자 원문 발화와 로컬 세션 경로가 들어 있다. 원격은 GitHub `hmy751/blog`이고 공개 여부는 Main이 확인하지 못했다(`gh` 응답 없음).
-- 남은 것: 사용자에게 결과 보고, 저장소 공개 여부와 evidence의 원문·경로 처리 확인, 주제별 커밋 승인.
+- 남은 것: 없음. 후속 점검은 첫 글과 다음 기준 변경에서 본다.
