@@ -1,0 +1,6 @@
+interface:
+  display_name: "Create Context Workspace"
+  short_description: "새 독립 Workspace의 현재 맥락·재개 안내를 구성하고 인수 확인"
+  default_prompt: "$create-context-workspace를 사용해 이 blog에서 요청한 새 독립 또는 후속 Workspace의 현재 맥락과 재개 안내를 구성하고 인수를 확인해줘."
+policy:
+  allow_implicit_invocation: true

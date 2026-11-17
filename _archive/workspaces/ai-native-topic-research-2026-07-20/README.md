@@ -11,7 +11,7 @@
 
 ## 시작점
 
-- AI 작업 규칙과 역할별 read path: [AGENTS.md](./AGENTS.md)
+- AI 작업 규칙과 역할별 read path: [AGENTS.archived.md](./AGENTS.archived.md)
 - 현재 전체 그림과 현재 위치: [active-state/index.md](./active-state/index.md)
 - 전체 작업 흐름: [core/workflow.md](./core/workflow.md)
 
