@@ -36,7 +36,7 @@
 - **결**: 시행착오 + 가설 검증 (실험 설계 축)
 - **출처**:
   - [experiment_analysis.md](/Users/hammyeong-yeon/Desktop/10_work/pilab/missions/pilab-2026-feb-sprint-1-aiml-basics/experiment_analysis.md)
-  - [성능개선-실험로그.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-01/1주차/성능개선-실험로그.md)
+  - [성능개선-실험로그.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-01/1주차/성능개선-실험로그.md)
 - **Hook**: "한 번에 한 변수만 바꿔라"는 머리로 다 아는 말인데, 6개 행 표를 직접 채우면서 그 말의 무게를 처음 실감했다.
 - **골격 (하이레벨)**:
   1. 처음 마주한 실험 표 — gap −0.127에서 출발
@@ -53,7 +53,7 @@
 ### 2편 — 프롬프트로는 안 됐다: 검색이 진짜 손잡이였다
 
 - **결**: 발견 + 파이프라인 설계 (책임 분리 축)
-- **출처**: [RAG-정리.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-02/복습노트/RAG-정리.md) (한 장 요약 1·2·3번)
+- **출처**: [RAG-정리.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-02/복습노트/RAG-정리.md) (한 장 요약 1·2·3번)
 - **Hook**: "노이즈를 무시해" 룰을 시스템 프롬프트에 넣었더니 점수가 *떨어졌다*. 검색에서 노이즈를 *애초에 안 넣는* 게 답이었다.
 - **골격 (하이레벨)**:
   1. 첫 RAG 만들고 환각이 나기 시작했다
@@ -70,8 +70,8 @@
 
 - **결**: 발견 + 평가/측정 시스템 축
 - **출처**:
-  - [멀티모달-RAG-정리.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-03/복습노트/멀티모달-RAG-정리.md) (한 장 요약 2·3번)
-  - [평가지표-개선방향-정리.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-03/2주차/평가지표-개선방향-정리.md)
+  - [멀티모달-RAG-정리.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-03/복습노트/멀티모달-RAG-정리.md) (한 장 요약 2·3번)
+  - [평가지표-개선방향-정리.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-03/2주차/평가지표-개선방향-정리.md)
 - **Hook**: 측정자가 틀리면 측정 대상은 결백해도 죄인이 된다.
 - **골격 (하이레벨)**:
   1. 멀티모달 RAG 6세트 실험을 돌렸다
@@ -107,7 +107,7 @@
 
 - **결**: 발견 + 디버깅 + 시스템 부채 인식
 - **출처**:
-  - [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) (§1.2~1.4)
+  - [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) (§1.2~1.4)
   - 위의 evals/ 5가지 부채
 - **Hook**: 결과 JSON엔 기록되는데, 실제 실행은 그 기록을 따라가지 않았다.
 - **골격 (하이레벨)**:
@@ -119,7 +119,7 @@
   6. 한 줄로 정리됨: **"기록과 제어가 분리되어 있다"**
   7. (마무리) 이 자각이 다음 결정을 어떻게 바꿀지 — 후속 글(B-2)로 연결
 - **주의**:
-  - PI Lab 미션 코드 노출 금지 ([dev-hub/track/pilab/CLAUDE.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/CLAUDE.md) "블로그 관리"). 본인 코드 인용은 일반화된 예시(`def f(x=CONFIG.foo)`)로.
+  - PI Lab 미션 코드 노출 금지 ([dev-hub/track/pilab/CLAUDE.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/CLAUDE.md) "블로그 관리"). 본인 코드 인용은 일반화된 예시(`def f(x=CONFIG.foo)`)로.
   - 본인 구체 파일/라인 번호는 글에서 빼고 "내가 만든 평가 시스템에서" 정도로.
 - **발행 시점 (TBD)**:
   - **(A) 페어 전 발행** — "결정 직전의 정직한 발견" 톤. 이 글의 본질이 *발견 자체*라 페어 전이 더 본인스러움.
@@ -132,8 +132,8 @@
 
 - **결**: 학습 정리 + 트레이드오프 + 의사결정
 - **출처**:
-  - [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) (§2, §3.x)
-  - [02-모듈과코드.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-04/1주차/페어이전/sprint4-준비분석/02-모듈과코드.md)
+  - [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) (§2, §3.x)
+  - [02-모듈과코드.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-04/1주차/페어이전/sprint4-준비분석/02-모듈과코드.md)
 - **Hook**: "Pydantic이 대세"라는 한 줄로 끝낼 수 없었다. 9개 라이브러리는 각자 다른 문제를 풀고 있었다.
 - **골격 (하이레벨)**:
   1. (B-1에서 이어짐) "기록과 제어 분리" 자각 → 어떻게 풀까
@@ -153,7 +153,7 @@
   7. (마무리) 결정 후 결과 — 어디까지 갔고 어디는 안 갔는지
 - **주의**:
   - 페어(혜진님) 합의 부분 크레딧 명시
-  - 9개 라이브러리 분석은 본인이 이미 [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) §3에 정리해둠 → 본문 작업이 자료 옮기기에 가까움
+  - 9개 라이브러리 분석은 본인이 이미 [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) §3에 정리해둠 → 본문 작업이 자료 옮기기에 가까움
   - 미션 코드 인용 금지 (B-1과 동일)
 - **발행 시점**: 페어 작업 마무리 후. "적용 결과"를 알아야 글이 닫힘.
 
@@ -213,6 +213,6 @@ Phase A 1~3편의 초기안과 v2 이전 기록은 dev-hub `track/pilab/blog/dra
 ## 관련 문서
 
 - dev-hub `track/pilab/blog/메모/소재-후보.md` — 후보 풀 (31개)
-- [dev-hub/track/pilab/CLAUDE.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/CLAUDE.md) — 블로그 운영 규칙, 평가 기준
+- [dev-hub/track/pilab/CLAUDE.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/CLAUDE.md) — 블로그 운영 규칙, 평가 기준
 - [blog-1year-retrospective.md](../posts/2026-02-03-blog-1year-retrospective.md) — 직전 회고 (이 시리즈의 prequel)
-- [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) — Phase B 본문의 핵심 원자료
+- [config-아키텍처-분석.md](/Users/hammyeong-yeon/Desktop/10_work/dev/dev-hub/track/pilab/sprint-04/1주차/페어이전/config-아키텍처-분석.md) — Phase B 본문의 핵심 원자료
