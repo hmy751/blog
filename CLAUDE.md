@@ -110,7 +110,7 @@
 ## 하네스 변경 기록
 
 - 새 렌즈, 새 축, 새 단계, writing agent/skill 역할 변경처럼 이후 글쓰기 방식에 영향을 주는 하네스 변경은 decision record를 남긴다. 그 기준의 `_background/records/`와 [context/project/decisions](context/project/decisions/README.md) 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](guides/BACKGROUND.md#결정-기록을-둘-곳)을 따른다. 기준의 의미를 바꾸면 그 기준의 `_background/context.md`도 함께 맞춘다.
-- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾸는 변경은 `context/project/decisions/`에 남긴다. `guides/`의 지침 하나의 뜻만 바꾸면 그 지침의 `_background/records/`에 둘 수 있다.
+- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾸는 변경은 `context/project/decisions/`에 남긴다. `guides/`의 지침 하나의 뜻만 바꾸면 그 지침의 `_background/records/`에 둔다.
 - 사이트 구현과 사이트 전용 agent/skill 변경은 [site/decisions](site/decisions)에 decision record를 남긴다.
 - 기록에는 배경, 기존 하네스가 놓친 문제, 결정, 적용 범위, 비목표, 근거, 후속 점검을 담는다.
 - writing 하네스 관련 수정 뒤 구조 드리프트가 의심되면 `blog-harness-observer`를 report-only로 호출해 제3자 관찰을 받는다. 이 agent는 normal writing flow에 끼지 않고, 하네스 내용을 자기 안에 누적하지 않는다.

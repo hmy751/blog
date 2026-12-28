@@ -69,10 +69,10 @@
 | 기준 | 형성 자료 | 남은 공백 |
 | --- | --- | --- |
 | [output-contracts](../../../context/project/guidance/output-contracts.md) | [context·evidence](../../../context/project/guidance/_background/output-contracts/README.md). 기록은 decisions·reader-flow·supporting-materials 연결 | `sync` 모드가 빠진 이유, 처음 모드 네 개를 나눈 이유는 찾지 못했다 |
-| [prepublish-check](../../../context/project/guidance/prepublish-check.md) | [context·evidence](../../../context/project/guidance/_background/prepublish-check/README.md) | 필드 누락을 경고가 아니라 오류로 넣은 이유는 찾지 못했다 |
+| [prepublish-check](../../../context/project/guidance/prepublish-check.md) | [context·evidence](../../../context/project/guidance/_background/prepublish-check/README.md) | 필드 누락을 경고와 오류 가운데 오류로 정한 이유는 찾지 못했다 |
 | [guidance README](../../../context/project/guidance/README.md) | [context·evidence](../../../context/project/guidance/_background/guidance-readme/README.md) | 결과 계약 가운데 후보 슬롯만 "반드시 지킨다"에 든 이유는 찾지 못했다 |
 | [블로그의 목적·독자·공개 원칙](../../../context/project/common/blog.md) | [context](../../../context/project/common/_background/blog/README.md). 발화는 다른 기준의 근거와 결정 기록 연결 | "AI와 함께 일하는 방식"을 다루는 영역에 넣은 이유, 절마다의 사용자 확인은 찾지 못했다 |
-| [voice](../../../context/project/guidance/lenses/voice.md) | [context·evidence](../../../context/project/guidance/lenses/_background/voice/README.md). 기록은 article-types·decisions 연결 | 2026-04-22에 화자 페르소나를 만든 대화가 남아 있지 않아 "오그라든 글"이 어느 글인지 모른다. 회고·회사 글에서 유형별 톤을 평가한 기록도 찾지 못했다 |
+| [voice](../../../context/project/guidance/lenses/voice.md) | [context·evidence](../../../context/project/guidance/lenses/_background/voice/README.md). 기록은 article-types·decisions 연결 | 2026-04-22에 화자 페르소나를 만든 대화가 남아 있지 않다. "오그라든 글"의 후보인 2026-01-28 메모는 찾았지만 같은 일인지는 확인하지 못했다. 회고·회사 글에서 유형별 톤을 평가한 기록도 찾지 못했다 |
 | [edit-patterns](../../../context/project/guidance/lenses/edit-patterns.md) | [context·evidence](../../../context/project/guidance/lenses/_background/edit-patterns/README.md). 기록은 reader-flow·supporting-materials·decisions 연결 | 2026-04-22의 편집 대화가 없어 표현마다 몇 번 거부됐는지 모른다 |
 | [CONTENT-POLICY](../../../context/CONTENT-POLICY.md), [BACKGROUND](../../BACKGROUND.md) | 이 폴더 | 없음 |
 

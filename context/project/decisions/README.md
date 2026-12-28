@@ -24,7 +24,7 @@
 - 새 렌즈, 새 축, 새 단계, 새 writing agent 역할을 더한다.
 - `writing-stages`, `output-contracts`, `article-types`, `reference-use`, `developer`·`portfolio-signal`·`voice` 렌즈처럼 여러 글에 영향을 주는 기준을 바꾼다.
 - Claude·Codex writing agent 정의나 writing skill의 흐름을 바꾼다.
-- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾼다. `guides/`의 지침 하나의 뜻만 바꾸는 기록은 그 지침의 `_background/records/`에 둘 수 있다.
+- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾼다. `guides/`의 지침 하나의 뜻만 바꾸는 기록은 그 지침의 `_background/records/`에 둔다.
 - 사용자 피드백이나 발행글 분석에서 반복된 문제를 일반 기준으로 올린다.
 - 이유를 잃으면 다음 작업이 같은 논쟁을 되풀이할 선택이거나, 특정 신호가 나타나면 다시 판단해야 하는 선택이다.
 
