@@ -3,7 +3,7 @@ date: 2026-11-16
 status: accepted
 scope: repo-level context structure, Work units, writing execution skill
 supersedes: 2026-07-28-work-unit-context-layer, 2026-07-28-blog-write-dispatcher-boundary
-partially_superseded_by: 2026-11-17-blog-write-round-loop (blog-write 역할 구조, "사용자 확인 전" 절, blog-write 세부); 2026-11-17-editorial-into-project-context (guidance·decisions의 정본 위치와 "editorial을 옮기지 않는다"는 비목표); 2026-11-17-content-policy-adoption (CONTENT-POLICY·_background를 들이지 않은 선택)
+partially_superseded_by: 2026-11-17-blog-write-round-loop (blog-write 역할 구조, "사용자 확인 전" 절, blog-write 세부); 2026-11-17-editorial-into-project-context (guidance·decisions의 정본 위치와 "editorial을 옮기지 않는다"는 비목표); 2026-11-17-content-policy-adoption (CONTENT-POLICY·_background를 들이지 않은 선택); 2026-12-28-work-to-threads (Work 층, Spec·Ticket, record-work·create-context-workspace·work-discussion)
 ---
 
 # ai-workspace 구조를 기준으로 Project·Work 맥락과 글쓰기 수행 스킬을 둔다
@@ -12,7 +12,7 @@ partially_superseded_by: 2026-11-17-blog-write-round-loop (blog-write 역할 구
 
 `editorial/`에는 글쓰기 단계, 결과 계약, 글 유형, lens, guard가 충실하게 쌓여 있었다. 그런데 글 한 편을 끝까지 쓰는 작업은 매번 다른 방식으로 운영됐다. 2026-07에 `content/workspaces/`에 두 작업 단위를 만들었지만 구성이 서로 달랐고, 한 문서가 목표·기준·상태를 함께 담았다. AI self-check 글(2026-08-01~03)에서는 작성 worker가 완결본을 쓰고 회차마다 새 reviewer가 보고하고 Main이 회수하는 흐름을 실제로 돌렸지만, 그 절차는 한 workspace의 계획 문서와 `core/`에만 있었다.
 
-같은 시기에 별도 저장소 ai-workspace가 같은 문제를 다루며 Project·Work·Workspace 구조와 기록·생성·논의·개발 수행 스킬을 다듬었다. 이번 작업은 그 Reference(commit `eb27d21a`)를 blog에 적용한 것이다. 분석과 사용자 판단의 과정은 [001 Workspace 기록](../../work/workspaces/001-ai-workspace-adoption/records/README.md)에 있다.
+같은 시기에 별도 저장소 ai-workspace가 같은 문제를 다루며 Project·Work·Workspace 구조와 기록·생성·논의·개발 수행 스킬을 다듬었다. 이번 작업은 그 Reference(commit `eb27d21a`)를 blog에 적용한 것이다. 분석과 사용자 판단의 과정은 [001 Workspace 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/README.md)에 있다.
 
 ## 문제
 

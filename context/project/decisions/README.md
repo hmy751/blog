@@ -17,14 +17,14 @@
 
 ## 언제 기록을 남기나
 
-이 폴더와 각 기준의 `_background/records/` 가운데 어디에 둘지는 [CONTENT-POLICY의 결정 기록을 둘 곳](../../CONTENT-POLICY.md#결정-기록을-둘-곳)을 따른다. 어느 쪽이든 아래 조건과 형식은 같다.
+이 폴더와 각 기준의 `_background/records/` 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](../../../guides/BACKGROUND.md#결정-기록을-둘-곳)을 따른다. 어느 쪽이든 아래 조건과 형식은 같다.
 
 모든 변경에 기록을 만들지는 않는다. 다음 중 하나에 해당하면 남긴다.
 
 - 새 렌즈, 새 축, 새 단계, 새 writing agent 역할을 더한다.
 - `writing-stages`, `output-contracts`, `article-types`, `reference-use`, `developer`·`portfolio-signal`·`voice` 렌즈처럼 여러 글에 영향을 주는 기준을 바꾼다.
 - Claude·Codex writing agent 정의나 writing skill의 흐름을 바꾼다.
-- `context/` 구조, Work 운영 기준, 기록·생성·논의 skill의 역할을 바꾼다.
+- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾼다.
 - 사용자 피드백이나 발행글 분석에서 반복된 문제를 일반 기준으로 올린다.
 - 이유를 잃으면 다음 작업이 같은 논쟁을 되풀이할 선택이거나, 특정 신호가 나타나면 다시 판단해야 하는 선택이다.
 
@@ -38,6 +38,7 @@
 
 ## 최근 기록
 
+- [2026-12-28 Work를 `_threads`로 가볍게 바꾸고 형성 자료 지침을 따로 둔다](2026-12-28-work-to-threads.md)
 - [2026-11-17 본문과 형성 자료를 나누는 CONTENT-POLICY를 들인다](2026-11-17-content-policy-adoption.md)
 - [2026-11-17 editorial을 context/project로 옮긴다](2026-11-17-editorial-into-project-context.md)
 - [2026-11-17 blog-write를 Main이 쓰고 회차마다 새 눈으로 끌어올리는 구조로 바꾼다](2026-11-17-blog-write-round-loop.md)

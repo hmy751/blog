@@ -6,4 +6,4 @@
 
 [형성 자료](_background/README.md)는 왜 기술 블로그에 이 렌즈가 따로 필요했는지, 개념 설명이 튜토리얼처럼 떠 버리는 문제에서 "이해와 판단의 연결"을 왜 더했는지를 보존한다. 이 렌즈가 보는 것을 바꿀 때 읽는다. [portfolio-signal](../portfolio-signal/INDEX.md)과 함께 만들어진 부분이 있어 두 형성 자료가 서로를 연결한다.
 
-이 폴더의 구성·보존·갱신은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를 따른다.
+이 폴더의 본문 구성은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를, `_background/`를 읽고 남기는 법은 [BACKGROUND 지침](../../../../../guides/BACKGROUND.md)을 따른다.

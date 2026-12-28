@@ -1,6 +1,6 @@
 ---
 name: blog-first-reader
-description: 작성 대화와 Work 문서와 편집 기준을 모르는 첫 독자로서 블로그 원고 하나만 읽고, 무엇이 전달됐고 어디서 막혔는지 자기 말로 돌려주는 report-only reader. 중심이나 흐름이 바뀐 회차와 발행 전 독자 시험에 매번 새로 부른다.
+description: 작성 대화와 작업 단위 문서와 편집 기준을 모르는 첫 독자로서 블로그 원고 하나만 읽고, 무엇이 전달됐고 어디서 막혔는지 자기 말로 돌려주는 report-only reader. 중심이나 흐름이 바뀐 회차와 발행 전 독자 시험에 매번 새로 부른다.
 tools: Read
 ---
 

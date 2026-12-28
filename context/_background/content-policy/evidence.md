@@ -14,13 +14,19 @@ Main은 Reference의 정책과 `_background` 예시, blog의 지금 상태를 �
 
 이 승인은 위 적용안에 대한 것이다. SYSTEM-GUIDANCE·WRITING-FORMAT 도입이나 Work 적용까지 승인한 것으로 넓히지 않는다.
 
+## 형성 자료 지침을 나누자는 요청
+
+2026-12-28, dev-reference의 `_background`·`_threads` 규격을 blog에 적용할지 비교한 뒤의 사용자 답이다(Claude Code 세션 ID `a08ac072`). AI는 blog의 `_background`에 이미 같은 원칙이 있으니 그대로 두자고 제안했었다.
+
+> 스펙 티켓은 빼는데 recover, source 등 이런건 남기면 좋게고 background에 대한 지침은 나누며 좋겠어 기존에 있더라도 명확하게 보이게
+
 ## 2026-11-16에 이 정책을 뺀 기록
 
-첫 적용 때 Main이 남긴 적용 표(001 Workspace [적용 기록](../../work/workspaces/001-ai-workspace-adoption/records/2026-11-16-02-application.md) L33)의 해당 행:
+첫 적용 때 Main이 남긴 적용 표(001 Workspace [적용 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-02-application.md) L33)의 해당 행:
 
 > | `context/CONTENT-POLICY.md`, `_background/` | 없음 | 제외 | blog는 선택 이유를 decision 기록과 Work records에 남긴다 |
 
-같은 Workspace의 제약 Spec(`current/memory/spec/05-constraints-design-assumptions.md` L16)도 "Reference의 형성 자료 정책(`_background`, CONTENT-POLICY)과 SYSTEM-GUIDANCE·WRITING-FORMAT은 들이지 않았다"고 적었다. 두 기록 어디에도 이 제외를 사용자가 정했다는 발화는 없다. 그날 사용자가 정한 것은 이전 workspace를 보관하는 것과, 표면이 아니라 각 요소가 왜 생겼는지로 보라는 방향이었다([그날의 분석 기록](../../work/workspaces/001-ai-workspace-adoption/records/2026-11-16-01-analysis-and-decisions.md)).
+같은 Workspace의 제약 Spec(`current/memory/spec/05-constraints-design-assumptions.md` L16)도 "Reference의 형성 자료 정책(`_background`, CONTENT-POLICY)과 SYSTEM-GUIDANCE·WRITING-FORMAT은 들이지 않았다"고 적었다. 두 기록 어디에도 이 제외를 사용자가 정했다는 발화는 없다. 그날 사용자가 정한 것은 이전 workspace를 보관하는 것과, 표면이 아니라 각 요소가 왜 생겼는지로 보라는 방향이었다([그날의 분석 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-01-analysis-and-decisions.md)).
 
 ## 적용 직전 blog의 형성 자료 상태
 

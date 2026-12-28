@@ -16,7 +16,8 @@ Use when a change adds or modifies a lens, axis, agent, skill guard, decision re
 Read only the relevant changed files plus the smallest necessary context:
 - CLAUDE.md
 - .claude/skills/blog-write/SKILL.md
-- when the context/ structure, Work rules, or record/create/discussion skills changed: context/README.md, context/work/CLAUDE.md, and the affected .claude/skills/<name>/SKILL.md
+- context/README.md when the context/ structure changed
+- guides/THREADS.md when the layout or operation of _threads/ units changed
 - context/project/README.md when the Project layer placement (common, current, guidance, decisions) changed
 - context/project/guidance/README.md
 - context/project/guidance/writing-stages/INDEX.md
@@ -25,7 +26,7 @@ Read only the relevant changed files plus the smallest necessary context:
 - relevant lens documents under context/project/guidance/lenses/
 - context/project/decisions/README.md
 - the decision record for the change (in context/project/decisions/ or the changed criterion's _background/records/)
-- context/CONTENT-POLICY.md when a criterion folder or _background layout changed
+- context/CONTENT-POLICY.md when a criterion folder layout changed; guides/BACKGROUND.md when _background or decision record placement changed
 - affected .claude/agents/*.md files
 - affected .codex/agents/*.toml files
 
@@ -37,7 +38,7 @@ Check:
 - whether one article's temporary need or one conversation's phrasing has been over-promoted into a general rule
 - whether reference-derived criteria were translated through context/project/guidance/reference-use/INDEX.md instead of hardcoding a file name, platform, article title, or surface detail as an active rule
 - whether a lens has grown into an execution protocol, or an agent has become a storage place for harness rules
-- whether the decision record sits where context/CONTENT-POLICY.md "결정 기록을 둘 곳" places it, includes background, problem, decision, scope, non-goals, evidence, and follow-up checks, and whether the changed criterion's _background/context.md was updated when its meaning changed
+- whether the decision record sits where guides/BACKGROUND.md "결정 기록을 둘 곳" places it, includes background, problem, decision, scope, non-goals, evidence, and follow-up checks, and whether the changed criterion's _background/context.md was updated when its meaning changed
 - whether Claude .md agent definitions and Codex .toml definitions still match in meaning
 - whether skill bridges and project guide mentions are discoverable but not bloated
 

@@ -3,6 +3,7 @@ date: 2026-11-17
 status: accepted
 scope: writing execution skill, writing agents, article Work Spec·Ticket
 partially_supersedes: 2026-11-16-ai-workspace-context-adoption (blog-write 역할 구조와 "사용자 확인 전" 절)
+partially_superseded_by: 2026-12-28-work-to-threads (글 Work의 Spec·Ticket에 합의와 회차를 두는 부분)
 ---
 
 # blog-write를 Main이 쓰고 회차마다 새 눈으로 끌어올리는 구조로 바꾼다
@@ -61,7 +62,7 @@ Main은 외부 자료를 조사했고, 사용자 요청으로 Main의 통합안�
 
 - 보관된 2026-08-03 계획(`_archive/workspaces/ai-native-topic-research-2026-07-20/process/2026-08-03-ai-self-check-dev-article-refinement-plan.md`): 회차마다 교체하는 fresh reviewer, 이전 원고·review·main의 가설을 주지 않는 입력, Material → Shaping → Texture 순 회수, 연속 두 reviewer의 blocker 없음과 사용자 수용이라는 종료 조건, 최대 3회, "fresh reviewer가 Texture까지 보므로 별도 tone-critic 호출은 기본에 없다". 일직선 단계를 loop로 바꾼 것은 사용자의 정정이었다("근데 pahse 는 뭐야? 루프 아니고?").
 - 보관된 2026-08-01 논의: 중심을 미리 고정하지 않고, 회차의 판정을 층 이름으로 남겼다.
-- 외부 조사의 결론: agent는 작업 단계가 아니라 분리할 이유(새 눈, 맥락 분리, 병렬, 도구 제한)로 나누고, 쓰기는 한 주체가 이어 가며, 검토자는 작성 맥락을 공유하지 않아야 한다. 모델이 자기 글을 더 좋게 평가하는 경향도 보고돼 있다. 조사 출처와 독립 검토의 원문은 [001 Workspace 기록](../../work/workspaces/001-ai-workspace-adoption/records/README.md)에 남긴다.
+- 외부 조사의 결론: agent는 작업 단계가 아니라 분리할 이유(새 눈, 맥락 분리, 병렬, 도구 제한)로 나누고, 쓰기는 한 주체가 이어 가며, 검토자는 작성 맥락을 공유하지 않아야 한다. 모델이 자기 글을 더 좋게 평가하는 경향도 보고돼 있다. 조사 출처와 독립 검토의 원문은 [001 Workspace 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/README.md)에 남긴다.
 - 독립 검토는 Main의 통합안에도 관성이 있다고 짚었다. 중심을 미리 하나 고르는 것, 다른 눈을 세 지점에 한 번씩만 둔 것(실제 작업에서는 회차마다 새 눈이 들어왔고, 사실 대조도 회수로 문장이 바뀔 때마다 있었다), Spec 칸을 단계마다 채우는 것이다. 이번 결정은 세 가지를 모두 걷어 냈다.
 
 ## 이전 결정과의 관계

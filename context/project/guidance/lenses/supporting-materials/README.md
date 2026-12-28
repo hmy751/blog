@@ -6,4 +6,4 @@
 
 [형성 자료](_background/README.md)는 이 기준이 reader-flow에서 왜 떨어져 나왔고, 그 뒤 "자료 장치는 기본값이 아니다"라는 가드가 반대로 글을 빈약하게 만든 문제를 artifact gap으로 어떻게 다뤘는지 보존한다. 자료 장치를 언제 적극적으로 쓰는지의 기준을 바꿀 때 읽는다.
 
-이 폴더의 구성·보존·갱신은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를 따른다.
+이 폴더의 본문 구성은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를, `_background/`를 읽고 남기는 법은 [BACKGROUND 지침](../../../../../guides/BACKGROUND.md)을 따른다.

@@ -2,7 +2,7 @@
 
 공개 블로그 원고, 글쓰기/발행 하네스, 격리된 커스텀 블로그 사이트 구현을 함께 관리하는 작업 공간이다.
 
-원고는 root `content/`, 글쓰기 기준과 작업 맥락은 `context/`가 소유하고, 사이트 앱 구현은 `site/` 안에만 둔다.
+원고는 root `content/`, 글쓰기 기준과 블로그 맥락은 `context/`, 진행 중인 일은 `_threads/`가 소유하고, 사이트 앱 구현은 `site/` 안에만 둔다.
 
 ## Structure
 
@@ -16,11 +16,12 @@
 | `context/project/current/` | 지금의 발행 현황과 사이트가 원고에 거는 제약 |
 | `context/project/guidance/` | 글쓰기 단계, 결과 계약, 글 유형, 판단 렌즈, 레퍼런스 사용, 발행 전 확인 |
 | `context/project/decisions/` | 글쓰기 기준·skill·agent·context 구조를 바꾼 이유 |
-| `context/work/` | 작업 단위별 현재 의미·기록·재개 안내 |
+| `_threads/` | 여러 세션에 걸치는 일의 작업 단위 |
+| `guides/` | 저장소 운영 지침. 작업 단위(`THREADS.md`), 형성 자료(`BACKGROUND.md`) |
 | `site/` | 커스텀 블로그 사이트 앱의 격리된 구현 루트 |
 | `site/docs/` | 사이트 구현 경계, content/design contract |
 | `site/decisions/` | 사이트 구현과 사이트 전용 하네스 변경 기록 |
-| `.claude/` | Claude Code용 skill(글쓰기 수행, 작업 기록·생성·논의)과 writing agent |
+| `.claude/` | Claude Code용 글쓰기 skill과 writing agent |
 | `.codex/` | Codex용 writing agent |
 | `.agents/` | Codex skill bridge |
 | `scripts/` | 글쓰기 운영 보조 스크립트 |
@@ -59,7 +60,7 @@
 - 이 repo의 root는 콘텐츠와 글쓰기 운영 기준의 본거지다.
 - 사이트 앱 코드는 `site/` 아래에만 둔다.
 - `context/`는 공식 Claude/Codex 폴더가 아니라, skill과 agent가 참조하는 블로그 맥락과 글쓰기 기준이다. 2026-11-17 이전의 `editorial/` 판본은 `_archive/editorial-2026-11-17/`에 있다.
-- root `.claude/`, `.codex/`, `.agents/`는 글쓰기·발행 하네스와 작업 기록·생성·논의 스킬 전용이다.
+- root `.claude/`, `.codex/`, `.agents/`는 글쓰기·발행 하네스 전용이다.
 - 사이트 전용 agent/skill이 필요하면 `site/.claude/`, `site/.codex/`, `site/.agents/` 아래에 둔다.
 - `dev-hub`와 `pilab` 자료는 read-only source로 참조한다.
 - 공개 글에는 내부 경로, 코드 원문, 면접 피드백 원문을 옮기지 않는다.

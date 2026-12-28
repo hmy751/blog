@@ -7,4 +7,4 @@
 
 [형성 자료](_background/README.md)는 레퍼런스를 왜 active rule이 아니라 pattern source로 다루게 됐는지, 페이지 리듬 패턴을 왜 특정 파일과 떼어 보존했는지를 보존한다. 이 원칙이나 패턴의 의미를 바꿀 때 읽는다.
 
-이 폴더의 구성·보존·갱신은 [CONTENT-POLICY](../../../CONTENT-POLICY.md)를 따른다.
+이 폴더의 본문 구성은 [CONTENT-POLICY](../../../CONTENT-POLICY.md)를, `_background/`를 읽고 남기는 법은 [BACKGROUND 지침](../../../../guides/BACKGROUND.md)을 따른다.

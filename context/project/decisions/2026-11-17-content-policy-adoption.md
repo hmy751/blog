@@ -3,6 +3,7 @@ date: 2026-11-17
 status: accepted
 scope: context의 본문·형성 자료 구성, guidance·common 일부 기준의 폴더 단위 재배치, 문서별 결정 기록의 위치
 partially_supersedes: 2026-11-16-ai-workspace-context-adoption (CONTENT-POLICY·_background를 들이지 않은 선택)
+partially_superseded_by: 2026-12-28-work-to-threads (형성 자료 원칙을 CONTENT-POLICY 한 문서에 둔 것, Work 적용 보류)
 ---
 
 # 본문과 형성 자료를 나누는 CONTENT-POLICY를 들인다
@@ -28,7 +29,7 @@ Main의 분석과 적용안을 보고 사용자가 승인했다. 근거 원문�
 - **`context/CONTENT-POLICY.md`를 blog에 맞게 들인다.** 적용 대상은 Project 본문과 context 공통 설명이다. Work는 Reference처럼 보류한다. skill·agent 정의와 사이트 계약은 대상이 아니다. Reference에서 바꾼 부분은 [정책의 형성 맥락](../../_background/content-policy/context.md#reference에서-가져온-것과-바꾼-것)에 있다.
 - **형성 자료를 찾을 수 있는 기준부터 폴더 단위(`README.md`·`INDEX.md`·`_background/`)로 바꾼다.** 이번에 바꾼 것: `guidance/writing-stages/`, `guidance/article-types/`, `guidance/reference-use/`, `guidance/lenses/reader-flow/`, `guidance/lenses/supporting-materials/`, `guidance/lenses/developer/`, `guidance/lenses/portfolio-signal/`, `common/public-boundary/`. 본문 내용은 바꾸지 않고 위치와 머리 문단의 연결만 고쳤다.
 - **기술 글 페이지 리듬 패턴은 reference-use의 나눈 본문으로 둔다.** `guidance/reference-patterns/technical-blog-page-cadence.md`를 `guidance/reference-use/INDEX.technical-blog-page-cadence.md`로 옮기고 `reference-patterns/` 폴더는 없앴다. 이 패턴은 레퍼런스 사용 원칙을 적용해 뽑은 결과이고 형성 자료도 같다.
-- **기준 하나의 의미를 주로 형성한 결정 기록은 그 기준의 `_background/records/`로 옮긴다.** skill·agent를 함께 고친 기록이라도 그 수정이 이 기준을 적용하기 위한 연결에 그쳤으면 records로 보냈다. 이 판단 기준은 [CONTENT-POLICY의 결정 기록을 둘 곳](../../CONTENT-POLICY.md#결정-기록을-둘-곳)에 적었다. reader-flow 10개, supporting-materials 1개, article-types 3개, developer 1개를 옮겼다. 파일 이름과 본문은 그대로이고 링크만 고쳤다. 여러 기준이나 skill·agent·context 구조에 걸친 기록(editorial 층위 재정리, harness observer, blog-write dispatcher, 작업 단위 context, 2026-11-16 적용, 2026-11-17 회차 구조, editorial 이관, 이 기록)은 `decisions/`에 남긴다. 각 `_background`는 이 기록들을 복제하지 않고 연결한다.
+- **기준 하나의 의미를 주로 형성한 결정 기록은 그 기준의 `_background/records/`로 옮긴다.** skill·agent를 함께 고친 기록이라도 그 수정이 이 기준을 적용하기 위한 연결에 그쳤으면 records로 보냈다. 이 판단 기준은 [CONTENT-POLICY의 결정 기록을 둘 곳](../../../guides/BACKGROUND.md#결정-기록을-둘-곳)에 적었다. reader-flow 10개, supporting-materials 1개, article-types 3개, developer 1개를 옮겼다. 파일 이름과 본문은 그대로이고 링크만 고쳤다. 여러 기준이나 skill·agent·context 구조에 걸친 기록(editorial 층위 재정리, harness observer, blog-write dispatcher, 작업 단위 context, 2026-11-16 적용, 2026-11-17 회차 구조, editorial 이관, 이 기록)은 `decisions/`에 남긴다. 각 `_background`는 이 기록들을 복제하지 않고 연결한다.
 - **각 `_background/context.md`와 `evidence.md`를 원천에서 복원한다.** 원천은 결정 기록, 커밋 본문, 2026-05-01 감사 기록, Codex 세션 기록(2026-05-02~05-09)이다. 찾지 못한 경위는 그렇다고 적는다.
 - **옛 경로는 남기지 않는다.** 옮긴 본문을 가리키던 root `CLAUDE.md`, guidance·common·Project README, skill, Claude·Codex agent 정의, Work 지침, site 문서의 링크와 경로 문장을 같은 변경에서 새 위치로 고쳤다. 결정 기록과 Work records 본문에 평문으로 적힌 옛 경로는 그때의 위치로 둔다.
 

@@ -12,26 +12,33 @@
 | `content/backlog/` | 발행 계획, 시리즈 후보, 글감 목록. |
 | `_archive/` | 지금 구조에서 쓰지 않는 이전 작업 기록 보관소. 기록과 원천으로만 읽고 새 작업을 쓰지 않는다. 보관 이유와 읽는 방법은 `_archive/README.md`를 따른다. |
 | `context/project/` | 블로그 수준의 맥락. 목적·독자·공개 경계(`common/`), 발행 현황(`current/`), 글쓰기 기준(`guidance/`), 여러 기준·skill·agent·context 구조에 걸친 결정(`decisions/`). 한 기준에 속하는 형성 자료는 그 기준 폴더의 `_background/`에 있다. 진입은 `context/project/README.md`. |
-| `context/work/` | 작업 단위별 현재 의미·기록·재개 안내. 진입은 `context/work/CLAUDE.md`. |
+| `_threads/` | 여러 세션에 걸치는 일의 작업 단위. 재개 안내, 지금 상태, 근거, 결과 위치, 지난 기록. 목록은 `_threads/README.md`. |
+| `guides/` | 저장소 운영 지침. 작업 단위(`THREADS.md`)와 형성 자료(`BACKGROUND.md`). 글쓰기 기준은 여기가 아니라 `context/project/guidance/`에 있다. |
 | `site/` | 커스텀 블로그 사이트 앱의 격리된 구현 루트. 앱 코드, 라우팅, Markdown renderer, RSS/sitemap, 사이트 검증을 둔다. |
 | `site/docs/` | 사이트 구현 경계, content/design contract. |
 | `site/decisions/` | 사이트 구현과 사이트 전용 하네스 변경의 decision record. |
-| `.claude/skills/` | Claude Code용 skill 원천. 글쓰기 수행(`blog-write`)과 작업 기록·생성·논의(`record-work`, `create-context-workspace`, `work-discussion`). |
+| `.claude/skills/` | Claude Code용 skill 원천. 글쓰기 수행(`blog-write`). |
 | `.agents/skills/` | Codex가 읽을 수 있는 skill 브릿지. 원천은 `.claude/skills/`. |
 | `.claude/agents/` | Claude Code용 writing report-only agents. 재료를 찾는 agent(source-collector, material-partner), 회차마다 새로 읽는 눈(improvement-reviewer, first-reader), 확인용 agent(evidence-checker, texture-keeper), 하네스 observer로 나뉜다. |
 | `.codex/agents/` | Codex용 writing report-only agents. Claude agent와 의미를 맞추되 포맷은 따로 둔다. |
 
 같은 관심사를 전역 문서와 대상 경로의 로컬 `AGENTS.md`/`CLAUDE.md`가 모두 정의하고 충돌하면 대상 경로에 가장 가까운 로컬 guide를 우선한다. `_archive/` 아래에 남은 이전 지침은 여기서 말하는 로컬 guide가 아니다. 로컬 guide가 다루지 않은 관심사는 전역 owner 문서를 따른다.
 
+## 운영 지침
+
+아래 일을 하기 전에 해당 지침을 끝까지 읽는다. 원고에 기준을 적용하기만 할 때는 읽지 않는다.
+
+| 지침 | 맡는 것 | 읽는 때 |
+| --- | --- | --- |
+| [guides/THREADS.md](guides/THREADS.md) | `_threads/` 작업 단위를 열고, 이어 가고, 닫는 법과 단위 안의 구성 | 여러 세션에 걸칠 일을 시작할 때, 사용자가 "이어서 하자"고 하거나 단위 번호·이름을 말할 때, 진행을 기록할 때 |
+| [guides/BACKGROUND.md](guides/BACKGROUND.md) | `_background/`에 무엇을 두고 언제 읽고 고치는지, 결정 기록을 둘 곳 | 글쓰기 기준이나 저장소 구조의 뜻을 바꾸기 전, 왜 이렇게 정했는지 찾거나 남길 때 |
+| [context/CONTENT-POLICY.md](context/CONTENT-POLICY.md) | 기준 본문을 어떤 파일로 구성하고 옮기는지 | 기준 문서를 새로 만들거나 나누고 옮길 때 |
+
 ## 작업 단위와 맥락
 
-- 진행 중인 작업을 이어가거나 `context/work/`의 Workspace 문서를 읽고 고치기 전에 [context/work/CLAUDE.md](context/work/CLAUDE.md)를 끝까지 읽는다. Work 운영 규칙과 기록 담당 연결은 그 파일이 소유한다.
-- 작업 단위의 종류는 고정하지 않는다. 글 한 편, 주제 탐색, 하네스 개선, 사이트 기능은 예시다. 같은 목표는 같은 Workspace에서 잇는다. 독립된 목표를 따로 관리하자는 요청이 있으면 새 Workspace를 연다([생성·전환 계약](context/work/workspaces/CREATE-AND-TRANSITION.md)). 맥락이 자명한 작은 수정은 Workspace 없이 처리한다.
-- 새 독립 Workspace를 열거나 기존 작업을 후속 Workspace로 나눌 때는 [create-context-workspace](.claude/skills/create-context-workspace/SKILL.md)를 쓴다. 기존 Workspace의 재진입·수정에는 쓰지 않는다.
-- 작업 기록 요청이나 작업·논의 정리에는 [record-work](.claude/skills/record-work/SKILL.md)를 쓴다. 같은 대화의 기록 담당자를 재사용하며 원문 판단과 Work 직접 갱신을 맡긴다.
-- 사용자가 `/work-discussion`(Codex는 `$work-discussion`)으로 직접 부르면 [work-discussion](.claude/skills/work-discussion/SKILL.md)으로 쓰기 전에 원하는 결과와 지킬 경계를 맞춰 Spec에 잇는다. 일반 대화나 자연어 의도만으로는 시작하지 않는다.
+- 맥락이 자명한 작은 수정은 작업 단위 없이 처리한다.
 - 블로그의 목적·독자·공개 원칙과 현재 발행 현실은 [context/project/README.md](context/project/README.md)에서 질문별로 고르고, 맥락의 선택·대조·재사용은 [context/USAGE.md](context/USAGE.md)를 따른다. 이미 확보한 맥락으로 충분하면 전체를 다시 읽지 않는다.
-- Project 본문을 고칠 때는 [관리 계약](context/project/MAINTENANCE.md)을 직접 적용한다. record-work는 Project 본문을 고치지 않는다.
+- Project 본문을 고칠 때는 [관리 계약](context/project/MAINTENANCE.md)을 직접 적용한다.
 - `_archive/`는 이전 구조의 기록이다. 근거로 읽을 수 있지만 그 안의 기준·상태를 현재 기준으로 옮기지 않는다.
 
 ## 사이트 구현 경계
@@ -41,7 +48,7 @@
 - `site/`는 앱 코드, UI 컴포넌트, Markdown renderer, RSS/sitemap, metadata, 배포/검증 스크립트를 소유한다.
 - `context/project/guidance/`는 글쓰기 기준에 집중하고, 사이트 디자인 토큰이나 구현 계약을 소유하지 않는다.
 - 사이트 구현 문서는 [site/docs/platform-boundary.md](site/docs/platform-boundary.md), [site/docs/CONTENT_CONTRACT.md](site/docs/CONTENT_CONTRACT.md), [site/docs/DESIGN_CONTRACT.md](site/docs/DESIGN_CONTRACT.md)를 따른다.
-- root `.claude/`, `.codex/`, `.agents/`는 글쓰기·발행 하네스와 작업 기록·생성·논의 스킬 전용이다.
+- root `.claude/`, `.codex/`, `.agents/`는 글쓰기·발행 하네스 전용이다.
 - 사이트 전용 agent/skill이 필요하면 `site/.claude/`, `site/.codex/`, `site/.agents/` 아래에 둔다.
 - 사이트는 `content/posts`를 source로 읽을 수 있지만 원고를 직접 rewrite하지 않는다. 원고 수정은 root `content/`에서 [공개 경계](context/project/common/public-boundary/INDEX.md)와 [발행 전 확인](context/project/guidance/prepublish-check.md)을 기준으로 처리한다.
 
@@ -70,7 +77,7 @@
 - `guidance/lenses/`는 voice, developer, portfolio signal, reader flow, supporting materials, edit patterns의 판단 기준을 소유한다. 렌즈는 단계가 아니다.
 - 원천의 공개 경계는 `common/public-boundary/`, 발행 전 확인은 `guidance/prepublish-check.md`가 소유한다.
 - 레퍼런스에서 추출한 재사용 가능한 패턴은 `guidance/reference-use/`의 나눈 본문(`INDEX.<패턴>.md`)으로 둔다.
-- 폴더로 둔 기준(`README.md` + `INDEX.md` + `_background/`)에서 지금 적용할 내용은 `INDEX.md`에 있고, `_background/`는 그 기준을 만든 의도·선택·근거를 보존한다. 기준의 의미를 바꿀 때만 읽는다. 구성 원칙은 [CONTENT-POLICY](context/CONTENT-POLICY.md)를 따른다.
+- 폴더로 둔 기준(`README.md` + `INDEX.md` + `_background/`)에서 지금 적용할 내용은 `INDEX.md`에 있고, `_background/`는 그 기준을 만든 의도·선택·근거를 보존한다. 기준의 의미를 바꿀 때만 읽는다.
 - 각 기준의 상세 내용은 해당 소유 문서에서 읽고 root guide, skill, agent에 반복하지 않는다.
 - 2026-11-17 이전의 `editorial/` 판본은 `_archive/editorial-2026-11-17/`에 있다. 현재 기준으로 읽지 않는다.
 - 참고 기준은 글을 템플릿에 끼우는 규칙이 아니라 현재 원고를 판단하는 점검 기준으로 사용한다.
@@ -102,8 +109,8 @@
 
 ## 하네스 변경 기록
 
-- 새 렌즈, 새 축, 새 단계, writing agent/skill 역할 변경처럼 이후 글쓰기 방식에 영향을 주는 하네스 변경은 decision record를 남긴다. 기준 폴더의 `_background/records/`와 [context/project/decisions](context/project/decisions/README.md) 가운데 어디에 둘지는 [CONTENT-POLICY의 결정 기록을 둘 곳](context/CONTENT-POLICY.md#결정-기록을-둘-곳)을 따른다. 기준의 의미를 바꾸면 그 폴더의 `_background/context.md`도 함께 맞춘다.
-- `context/` 구조, Work 운영 기준, 작업 기록·생성·논의 skill의 역할을 바꾸는 변경은 `context/project/decisions/`에 남긴다.
+- 새 렌즈, 새 축, 새 단계, writing agent/skill 역할 변경처럼 이후 글쓰기 방식에 영향을 주는 하네스 변경은 decision record를 남긴다. 기준 폴더의 `_background/records/`와 [context/project/decisions](context/project/decisions/README.md) 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](guides/BACKGROUND.md#결정-기록을-둘-곳)을 따른다. 기준의 의미를 바꾸면 그 폴더의 `_background/context.md`도 함께 맞춘다.
+- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾸는 변경은 `context/project/decisions/`에 남긴다.
 - 사이트 구현과 사이트 전용 agent/skill 변경은 [site/decisions](site/decisions)에 decision record를 남긴다.
 - 기록에는 배경, 기존 하네스가 놓친 문제, 결정, 적용 범위, 비목표, 근거, 후속 점검을 담는다.
 - writing 하네스 관련 수정 뒤 구조 드리프트가 의심되면 `blog-harness-observer`를 report-only로 호출해 제3자 관찰을 받는다. 이 agent는 normal writing flow에 끼지 않고, 하네스 내용을 자기 안에 누적하지 않는다.

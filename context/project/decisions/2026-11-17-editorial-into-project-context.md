@@ -41,7 +41,7 @@ partially_supersedes: 2026-11-16-ai-workspace-context-adoption (guidance·decisi
 
 `context/project/` 전체(README, MAINTENANCE, REFERENCE, common, guidance, decisions), `context/README.md`·`USAGE.md`, `context/work/`의 지침과 운영 문서, root `CLAUDE.md`·`README.md`, `.claude/skills/`, `.claude/agents/`, `.codex/agents/`, `content/drafts/README.md`, `content/backlog/pilab-publishing-plan.md`, `site/`의 CLAUDE·README·docs·agent·skill 안내 가운데 `editorial/` 경로 문장, `_archive/`.
 
-진행 중인 [001 Workspace](../../work/workspaces/001-ai-workspace-adoption/README.md)의 current 문서는 새 경로에 맞추고, 날짜별 records 안의 `editorial/` 링크는 그때 가리킨 판본인 보관본으로 돌렸다.
+진행 중인 [001 Workspace](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/README.md)의 current 문서는 새 경로에 맞추고, 날짜별 records 안의 `editorial/` 링크는 그때 가리킨 판본인 보관본으로 돌렸다.
 
 ## 비목표
 

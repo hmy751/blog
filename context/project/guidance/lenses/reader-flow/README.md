@@ -6,4 +6,4 @@
 
 [형성 자료](_background/README.md)는 이 렌즈가 2026-05-03~05-08에 열 번 고쳐지며 어떻게 지금 모습이 되었는지 보존한다. 처음 "가독성"으로 출발해 자료 장치 체크리스트처럼 커졌다가 덜어 낸 과정, 적용 순서를 낮춘 이유, 레퍼런스 의존을 끊은 이유가 있다. 렌즈의 목적·권한·점검 항목을 바꿀 때 읽는다.
 
-이 폴더의 구성·보존·갱신은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를 따른다.
+이 폴더의 본문 구성은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를, `_background/`를 읽고 남기는 법은 [BACKGROUND 지침](../../../../../guides/BACKGROUND.md)을 따른다.

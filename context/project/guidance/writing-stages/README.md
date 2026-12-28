@@ -6,4 +6,4 @@
 
 [형성 자료](_background/README.md)는 이 단계 모델이 왜 이 네 단계이고, 왜 렌즈와 agent를 단계와 구별했으며, 2026-11-17에 회차 구조와 어떻게 이어졌는지를 보존한다. 단계의 책임이나 수를 바꾸거나, 지금 문장만으로 의도를 확신하기 어려울 때 읽는다. 지금 기준을 적용하는 데 필요한 문서는 아니다.
 
-이 폴더의 구성·보존·갱신은 [CONTENT-POLICY](../../../CONTENT-POLICY.md)를 따른다.
+이 폴더의 본문 구성은 [CONTENT-POLICY](../../../CONTENT-POLICY.md)를, `_background/`를 읽고 남기는 법은 [BACKGROUND 지침](../../../../guides/BACKGROUND.md)을 따른다.

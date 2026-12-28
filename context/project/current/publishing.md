@@ -18,7 +18,7 @@
 
 ## 진행 중이거나 멈춘 원고
 
-- `_archive/workspaces/ai-native-topic-research-2026-07-20/src/`: Independent review, Judgment order, Product flow scope control 세 편의 원고. 2026-08-03 이후 멈췄다. 이어 쓰려면 새 Work를 열고 이 원고와 원천을 그 Work의 source로 가리킨다. 그때의 합의는 새 Work에서 다시 정한다.
+- `_archive/workspaces/ai-native-topic-research-2026-07-20/src/`: Independent review, Judgment order, Product flow scope control 세 편의 원고. 2026-08-03 이후 멈췄다. 이어 쓰려면 새 작업 단위를 열고 이 원고와 원천을 그 단위의 `source/index.md`에서 가리킨다. 그때의 합의는 새 단위에서 다시 정한다.
 - `content/drafts/pilab/`: PI Lab sprint-04 원고 세 편. 같은 주제의 글이 2026-05-08에 `content/posts/`로 발행됐다. drafts 쪽 판본을 남길지 정리할지는 정하지 않았다.
 - `content/backlog/`: PI Lab 발행 계획과 sprint-04 글감 후보
 - AI self-check 글: 발행 전 근거 대조에서 P0·P1은 없었고, P2 5건은 저자 판단으로 미뤄 두었다([보관 기록](../../../_archive/workspaces/ai-native-topic-research-2026-07-20/process/shaping/2026-08-03-ai-self-check-dev-article-refinement/08-prepublish-evidence-check.md)). 이어 고칠지는 정하지 않았다.

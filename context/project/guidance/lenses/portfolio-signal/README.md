@@ -6,4 +6,4 @@
 
 [형성 자료](_background/README.md)는 공개 글의 독자에 채용 맥락의 개발자가 들어간다는 판단을 이 렌즈가 왜 "얇게" 반영했는지 보존한다. 이 렌즈의 독자 정의나 신호를 바꿀 때 읽는다.
 
-이 폴더의 구성·보존·갱신은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를 따른다.
+이 폴더의 본문 구성은 [CONTENT-POLICY](../../../../CONTENT-POLICY.md)를, `_background/`를 읽고 남기는 법은 [BACKGROUND 지침](../../../../../guides/BACKGROUND.md)을 따른다.

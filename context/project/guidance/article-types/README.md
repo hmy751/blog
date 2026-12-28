@@ -6,4 +6,4 @@
 
 [형성 자료](_background/README.md)는 왜 유형별 재료를 따로 정의했는지, PI Lab 시리즈 메모를 왜 낮췄다가 지우고 `learning-experiment`로 흡수했는지를 보존한다. 유형을 더하거나 material signature를 바꿀 때 읽는다.
 
-이 폴더의 구성·보존·갱신은 [CONTENT-POLICY](../../../CONTENT-POLICY.md)를 따른다.
+이 폴더의 본문 구성은 [CONTENT-POLICY](../../../CONTENT-POLICY.md)를, `_background/`를 읽고 남기는 법은 [BACKGROUND 지침](../../../../guides/BACKGROUND.md)을 따른다.

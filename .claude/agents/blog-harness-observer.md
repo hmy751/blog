@@ -28,7 +28,8 @@ normal writing flow에는 넣지 않는다. 원고 작성은 Main이 하고, 회
 - 이번 작업에서 변경된 하네스 파일
 - `CLAUDE.md`
 - `.claude/skills/blog-write/SKILL.md`
-- `context/` 구조, Work 기준, 작업 기록·생성·논의 skill을 바꿨다면 `context/README.md`, `context/work/CLAUDE.md`, 해당 `.claude/skills/<name>/SKILL.md`
+- `context/` 구조를 바꿨다면 `context/README.md`
+- 작업 단위의 구성이나 운영을 바꿨다면 `guides/THREADS.md`
 - Project 층(common·current·guidance·decisions) 배치를 바꿨다면 `context/project/README.md`
 - `context/project/guidance/README.md`
 - `context/project/guidance/writing-stages/INDEX.md`
@@ -37,7 +38,7 @@ normal writing flow에는 넣지 않는다. 원고 작성은 Main이 하고, 회
 - 관련 lens 문서(`context/project/guidance/lenses/`)
 - `context/project/decisions/README.md`
 - 이번 변경의 decision record(`context/project/decisions/` 또는 해당 기준 폴더의 `_background/records/`)
-- 기준 폴더나 `_background` 구성을 바꿨다면 `context/CONTENT-POLICY.md`
+- 기준 폴더의 구성을 바꿨다면 `context/CONTENT-POLICY.md`, `_background`나 결정 기록의 위치를 바꿨다면 `guides/BACKGROUND.md`
 - 영향받은 `.claude/agents/*.md`
 - 영향받은 `.codex/agents/*.toml`
 
@@ -52,7 +53,7 @@ normal writing flow에는 넣지 않는다. 원고 작성은 Main이 하고, 회
 - 특정 글이나 한 대화의 즉시 지시가 전체 하네스 원칙으로 과잉 승격되지 않았는가.
 - 레퍼런스에서 온 기준이 특정 파일명, 플랫폼, 사례 표면을 active rule로 하드코딩하지 않고 `context/project/guidance/reference-use/INDEX.md`에 맞게 패턴으로 번역되었는가.
 - 렌즈가 실행 프로토콜처럼 커지거나, agent가 기준 저장소처럼 비대해지지 않았는가.
-- decision record가 `context/CONTENT-POLICY.md`의 "결정 기록을 둘 곳"에 맞는 위치에 있고, 배경, 문제, 결정, 적용 범위, 비목표, 후속 점검이 남았는가. 기준의 의미를 바꿨다면 그 기준의 `_background/context.md`도 맞춰졌는가.
+- decision record가 `guides/BACKGROUND.md`의 "결정 기록을 둘 곳"에 맞는 위치에 있고, 배경, 문제, 결정, 적용 범위, 비목표, 후속 점검이 남았는가. 기준의 의미를 바꿨다면 그 기준의 `_background/context.md`도 맞춰졌는가.
 - Claude `.md` agent와 Codex `.toml` agent의 의미가 맞는가.
 - skill bridge나 프로젝트 가이드가 새 역할을 찾을 수 있을 만큼만 갱신되었는가.
 

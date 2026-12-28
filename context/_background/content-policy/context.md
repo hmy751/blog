@@ -1,6 +1,6 @@
 # 관리 정책을 들인 이유와 적용 현황
 
-[CONTENT-POLICY](../../CONTENT-POLICY.md)를 blog에 왜 들였고, Reference에서 무엇을 바꿨으며, 지금 어디까지 적용했는지 설명한다. 근거 원문은 [evidence](evidence.md)에, 결정과 기각한 대안은 [2026-11-17 결정 기록](../../project/decisions/2026-11-17-content-policy-adoption.md)에 있다.
+[CONTENT-POLICY](../../CONTENT-POLICY.md)와 거기서 떼어 낸 [BACKGROUND 지침](../../../guides/BACKGROUND.md)의 원칙을 blog에 왜 들였고, Reference에서 무엇을 바꿨으며, 지금 어디까지 적용했는지 설명한다. 근거 원문은 [evidence](evidence.md)에, 결정과 기각한 대안은 [2026-11-17 결정 기록](../../project/decisions/2026-11-17-content-policy-adoption.md)에 있다.
 
 ## 처음에 왜 빠졌고 왜 다시 들였나
 
@@ -10,6 +10,14 @@
 
 2026-11-17 커밋 전에 사용자가 이 정책을 다시 보자고 했고, Main의 적용안을 승인했다. 정책이 채우는 빈자리는 결정 기록이 아니라 지금 이해를 설명하는 `context.md`와, 판단을 다시 볼 수 있게 하는 원문 발췌(`evidence.md`)다.
 
+## 왜 형성 자료 지침을 떼어 냈나
+
+처음에는 본문 구성 원칙과 형성 자료 원칙을 `CONTENT-POLICY.md` 한 문서에 두었다. 문서 이름에서 `_background/` 이야기가 드러나지 않았고, 본문 파일 구성, 옮기는 법, 형성 자료를 읽는 때가 섞여 있어 필요한 규칙을 찾기 어려웠다. 2026-12-28에 사용자가 이미 있는 규칙이더라도 명확히 보이게 나누자고 했다. [근거](evidence.md#형성-자료-지침을-나누자는-요청)
+
+그래서 읽는 때가 다른 둘을 갈랐다. 기준의 뜻을 바꾸거나 이유를 남길 때는 `guides/BACKGROUND.md`를, 본문 파일을 만들거나 옮길 때는 `CONTENT-POLICY.md`를 읽는다. 원칙의 뜻과 `_background/` 안의 배치는 그대로다. 표현을 다듬고 "두는 곳과 두지 않는 곳" 표를 더하면서 dev-reference 저장소의 `background` 규격을 참고했다.
+
+같은 날 Work가 `_threads/`로 바뀌면서, 논의를 미뤄 두었던 Work와 형성 자료의 관계도 정했다. 작업 단위는 `current/`와 `records/`가 지금 상태와 지난 경과를 이미 가르므로 `_background/`를 만들지 않는다.
+
 ## Reference에서 가져온 것과 바꾼 것
 
 가져온 것:
@@ -18,7 +26,7 @@
 - 맥락·기록·근거의 책임 구별
 - 찾지 못한 경위를 꾸미지 않는 원칙
 - 옛 파일을 연결 안내로 남기지 않는 원칙
-- Work 적용 보류
+- Work 적용 보류(2026-12-28까지)
 - 갱신 범위 표
 
 바꾼 것:
@@ -31,7 +39,7 @@
 
 ## 적용 현황
 
-2026-11-17 기준이다. 폴더로 바꾸고 형성 맥락을 구성한 기준:
+2026-11-17 기준이다. 2026-12-28에는 정책을 둘로 나눴을 뿐 적용한 기준은 늘지 않았다. 폴더로 바꾸고 형성 맥락을 구성한 기준:
 
 | 기준 | 형성 자료 | 남은 공백 |
 | --- | --- | --- |
@@ -57,7 +65,7 @@
 | `common/blog.md`, `current/publishing.md` | 2026-11-16 [적용 결정](../../project/decisions/2026-11-16-ai-workspace-context-adoption.md)과 001 Workspace records | 2026-11-16에 새로 쓴 문서다. 형성 이유는 그 결정과 Work records에 있고 가까이 옮기지 않았다 |
 | Project README·MAINTENANCE·REFERENCE, context README·USAGE | Reference 원본(commit `eb27d21a`), 2026-11-16·11-17 결정 | 같은 이유. 관리 진입 문서의 재편은 Reference도 미뤄 두었다 |
 
-**적용하지 않은 영역.** `context/work/` 전체(정책상 보류), skill·agent 정의, `site/`.
+**적용하지 않는 영역.** `_threads/`의 작업 단위, skill·agent 정의, `guides/`의 지침, `site/`. 이유를 남기는 곳은 [BACKGROUND 지침](../../../guides/BACKGROUND.md#두는-곳과-두지-않는-곳)에 있다.
 
 ## 열린 판단
 

@@ -17,7 +17,7 @@
 | [lenses/](#렌즈는-단계가-아니다) | 원고를 볼 때 켜는 판단 렌즈 여섯 개 |
 | [prepublish-check](prepublish-check.md) | `content/drafts/`에서 `content/posts/`로 옮기기 전 확인 목록과 검사 스크립트 |
 
-원천을 공개 문장으로 바꾸는 경계는 원고 작업만이 아니라 원천 수집, Work 기록, 사이트 문서에서도 읽는 블로그 전체의 제약이라 [common/public-boundary](../common/public-boundary/INDEX.md)에 두었다. 이 폴더의 문서는 원고 작업에서 그 경계를 언제 적용하는지를 다루고, 발행 전 확인도 그 경계를 기준으로 한다.
+원천을 공개 문장으로 바꾸는 경계는 원고 작업만이 아니라 원천 수집, 작업 기록, 사이트 문서에서도 읽는 블로그 전체의 제약이라 [common/public-boundary](../common/public-boundary/INDEX.md)에 두었다. 이 폴더의 문서는 원고 작업에서 그 경계를 언제 적용하는지를 다루고, 발행 전 확인도 그 경계를 기준으로 한다.
 
 ### 폴더로 둔 기준과 형성 자료
 
@@ -66,8 +66,8 @@
 
 ## 이 기준을 누가 어떻게 쓰는가
 
-원고 작업에서 Main이 이 기준을 언제 적용하고 어떤 agent를 부르는지는 [blog-write](../../../.claude/skills/blog-write/SKILL.md)가 정한다. agent 정의는 필요한 기준의 위치를 가리킬 뿐 기준 본문을 갖지 않는다. 글 하나의 Work에서는 이 가운데 그 글에 필요한 문서를 골라 Workspace의 `project-context.md`에 이유와 함께 둔다.
+원고 작업에서 Main이 이 기준을 언제 적용하고 어떤 agent를 부르는지는 [blog-write](../../../.claude/skills/blog-write/SKILL.md)가 정한다. agent 정의는 필요한 기준의 위치를 가리킬 뿐 기준 본문을 갖지 않는다. 글 하나의 작업 단위에서는 이 가운데 그 글에 필요한 문서를 골라 `recover.md`에 이유와 함께 가리킨다.
 
 ## 기준을 고칠 때
 
-새 렌즈, 새 단계, 결과 계약이나 글 유형처럼 여러 글에 영향을 주는 기준을 바꾸면 기록을 남기고, 이 표와 영향받는 skill·agent의 안내를 함께 맞춘다. 기록을 그 기준 폴더의 `_background/records/`와 [decisions](../decisions/README.md) 가운데 어디에 둘지는 [CONTENT-POLICY의 결정 기록을 둘 곳](../../CONTENT-POLICY.md#결정-기록을-둘-곳)을 따르고, 기준의 의미를 바꾸면 `_background/context.md`의 설명도 함께 고친다. 아직 단일 파일인 기준도 같은 곳의 규칙을 따른다. 오타, 링크, 이미 합의한 기준의 표현만 다듬는 변경은 기록하지 않아도 된다. 고친 뒤 구조가 어긋났는지 보고 싶으면 `blog-harness-observer`를 report-only로 부른다.
+새 렌즈, 새 단계, 결과 계약이나 글 유형처럼 여러 글에 영향을 주는 기준을 바꾸면 기록을 남기고, 이 표와 영향받는 skill·agent의 안내를 함께 맞춘다. 기록을 그 기준 폴더의 `_background/records/`와 [decisions](../decisions/README.md) 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](../../../guides/BACKGROUND.md#결정-기록을-둘-곳)을 따르고, 기준의 의미를 바꾸면 `_background/context.md`의 설명도 함께 고친다. 아직 단일 파일인 기준도 같은 곳의 규칙을 따른다. 오타, 링크, 이미 합의한 기준의 표현만 다듬는 변경은 기록하지 않아도 된다. 고친 뒤 구조가 어긋났는지 보고 싶으면 `blog-harness-observer`를 report-only로 부른다.
