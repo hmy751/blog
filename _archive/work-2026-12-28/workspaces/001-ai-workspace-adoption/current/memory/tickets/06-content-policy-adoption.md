@@ -14,7 +14,7 @@
 
 ## 완료 조건과 확인 방법
 
-- 정책 본문과 정책 자체의 형성 자료가 있고, 적용한 기준·미완료 기준·적용하지 않은 영역이 [적용 현황](../../../../../../../context/_background/content-policy/context.md#적용-현황)에 드러난다.
+- 정책 본문과 정책 자체의 형성 자료가 있고, 적용한 기준·미완료 기준·적용하지 않은 영역이 [적용 현황](../../../../../../../guides/_background/background/context.md#적용-현황)에 드러난다.
 - 폴더로 바꾼 기준마다 README가 두 층의 역할을 설명하고, `INDEX.md`가 본문이며, `_background/`에 context·evidence(기록이 있으면 records)가 있다. 형식을 채우려는 빈 파일이 없다.
 - 옛 경로의 파일이 연결 안내로 남지 않고, 현재 문서·skill·agent의 링크가 새 위치를 가리킨다.
 - `blog-harness-observer`의 점검 결과를 Main이 처리했다.

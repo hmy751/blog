@@ -11,9 +11,9 @@
 | `content/drafts/` | 공개 전 초안. 원천 자료에서 가져온 글도 먼저 여기에 둔다. |
 | `content/backlog/` | 발행 계획, 시리즈 후보, 글감 목록. |
 | `_archive/` | 지금 구조에서 쓰지 않는 이전 작업 기록 보관소. 기록과 원천으로만 읽고 새 작업을 쓰지 않는다. 보관 이유와 읽는 방법은 `_archive/README.md`를 따른다. |
-| `context/project/` | 블로그 수준의 맥락. 목적·독자·공개 경계(`common/`), 발행 현황(`current/`), 글쓰기 기준(`guidance/`), 여러 기준·skill·agent·context 구조에 걸친 결정(`decisions/`). 한 기준에 속하는 형성 자료는 그 기준 폴더의 `_background/`에 있다. 진입은 `context/project/README.md`. |
+| `context/project/` | 블로그 수준의 맥락. 목적·독자·공개 경계(`common/`), 발행 현황(`current/`), 글쓰기 기준(`guidance/`), 여러 기준·skill·agent·context 구조에 걸친 결정(`decisions/`). 한 기준에 속하는 형성 자료는 그 기준 곁의 `_background/`에 있다. 진입은 `context/project/README.md`. |
 | `_threads/` | 여러 세션에 걸치는 일의 작업 단위. 재개 안내, 지금 상태, 근거, 결과 위치, 지난 기록. 목록은 `_threads/README.md`. |
-| `guides/` | 저장소 운영 지침. 작업 단위(`THREADS.md`)와 형성 자료(`BACKGROUND.md`). 글쓰기 기준은 여기가 아니라 `context/project/guidance/`에 있다. |
+| `guides/` | 저장소 운영 지침. 작업 단위(`THREADS.md`)와 형성 자료(`BACKGROUND.md`). 지침이 왜 그런지는 `guides/_background/`나 `context/project/decisions/`에 있다. 글쓰기 기준은 여기가 아니라 `context/project/guidance/`에 있다. |
 | `site/` | 커스텀 블로그 사이트 앱의 격리된 구현 루트. 앱 코드, 라우팅, Markdown renderer, RSS/sitemap, 사이트 검증을 둔다. |
 | `site/docs/` | 사이트 구현 경계, content/design contract. |
 | `site/decisions/` | 사이트 구현과 사이트 전용 하네스 변경의 decision record. |
@@ -77,7 +77,7 @@
 - `guidance/lenses/`는 voice, developer, portfolio signal, reader flow, supporting materials, edit patterns의 판단 기준을 소유한다. 렌즈는 단계가 아니다.
 - 원천의 공개 경계는 `common/public-boundary/`, 발행 전 확인은 `guidance/prepublish-check.md`가 소유한다.
 - 레퍼런스에서 추출한 재사용 가능한 패턴은 `guidance/reference-use/`의 나눈 본문(`INDEX.<패턴>.md`)으로 둔다.
-- 폴더로 둔 기준(`README.md` + `INDEX.md` + `_background/`)에서 지금 적용할 내용은 `INDEX.md`에 있고, `_background/`는 그 기준을 만든 의도·선택·근거를 보존한다. 기준의 의미를 바꿀 때만 읽는다.
+- 폴더로 둔 기준(`README.md` + `INDEX.md` + `_background/`)에서 지금 적용할 내용은 `INDEX.md`에 있고, `_background/`는 그 기준을 만든 의도·선택·근거를 보존한다. 파일 하나로 둔 기준은 그 파일이 본문이고, 형성 자료는 상위 폴더의 `_background/<문서 이름>/`에 있다. 형성 자료는 기준의 의미를 바꿀 때만 읽는다.
 - 각 기준의 상세 내용은 해당 소유 문서에서 읽고 root guide, skill, agent에 반복하지 않는다.
 - 2026-11-17 이전의 `editorial/` 판본은 `_archive/editorial-2026-11-17/`에 있다. 현재 기준으로 읽지 않는다.
 - 참고 기준은 글을 템플릿에 끼우는 규칙이 아니라 현재 원고를 판단하는 점검 기준으로 사용한다.
@@ -109,8 +109,8 @@
 
 ## 하네스 변경 기록
 
-- 새 렌즈, 새 축, 새 단계, writing agent/skill 역할 변경처럼 이후 글쓰기 방식에 영향을 주는 하네스 변경은 decision record를 남긴다. 기준 폴더의 `_background/records/`와 [context/project/decisions](context/project/decisions/README.md) 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](guides/BACKGROUND.md#결정-기록을-둘-곳)을 따른다. 기준의 의미를 바꾸면 그 폴더의 `_background/context.md`도 함께 맞춘다.
-- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾸는 변경은 `context/project/decisions/`에 남긴다.
+- 새 렌즈, 새 축, 새 단계, writing agent/skill 역할 변경처럼 이후 글쓰기 방식에 영향을 주는 하네스 변경은 decision record를 남긴다. 그 기준의 `_background/records/`와 [context/project/decisions](context/project/decisions/README.md) 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](guides/BACKGROUND.md#결정-기록을-둘-곳)을 따른다. 기준의 의미를 바꾸면 그 기준의 `_background/context.md`도 함께 맞춘다.
+- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾸는 변경은 `context/project/decisions/`에 남긴다. `guides/`의 지침 하나의 뜻만 바꾸면 그 지침의 `_background/records/`에 둘 수 있다.
 - 사이트 구현과 사이트 전용 agent/skill 변경은 [site/decisions](site/decisions)에 decision record를 남긴다.
 - 기록에는 배경, 기존 하네스가 놓친 문제, 결정, 적용 범위, 비목표, 근거, 후속 점검을 담는다.
 - writing 하네스 관련 수정 뒤 구조 드리프트가 의심되면 `blog-harness-observer`를 report-only로 호출해 제3자 관찰을 받는다. 이 agent는 normal writing flow에 끼지 않고, 하네스 내용을 자기 안에 누적하지 않는다.

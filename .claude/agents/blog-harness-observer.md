@@ -37,7 +37,7 @@ normal writing flow에는 넣지 않는다. 원고 작성은 Main이 하고, 회
 - 레퍼런스 관련 변경이면 `context/project/guidance/reference-use/INDEX.md`
 - 관련 lens 문서(`context/project/guidance/lenses/`)
 - `context/project/decisions/README.md`
-- 이번 변경의 decision record(`context/project/decisions/` 또는 해당 기준 폴더의 `_background/records/`)
+- 이번 변경의 decision record(`context/project/decisions/` 또는 해당 기준의 `_background/records/`)
 - 기준 폴더의 구성을 바꿨다면 `context/CONTENT-POLICY.md`, `_background`나 결정 기록의 위치를 바꿨다면 `guides/BACKGROUND.md`
 - 영향받은 `.claude/agents/*.md`
 - 영향받은 `.codex/agents/*.toml`

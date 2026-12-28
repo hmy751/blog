@@ -4,6 +4,8 @@
 
 함께 보는 문서: [writing-stages](writing-stages/INDEX.md)(기본 단계), [reference-use](reference-use/INDEX.md)(레퍼런스 번역 원칙), [reader-flow](lenses/reader-flow/INDEX.md)(독자 흐름 렌즈), [supporting-materials](lenses/supporting-materials/INDEX.md)(자료 장치 처방).
 
+작업 모드가 어디서 왔고 왜 결과물을 계약으로 정했는지는 [형성 자료](_background/output-contracts/README.md)에 있다. 모드나 남겨야 할 결과를 바꿀 때 읽는다.
+
 좋은 하네스는 글의 모양을 강제하지 않지만, 작업이 끝났을 때 무엇이 남아야 하는지는 분명해야 한다.
 
 ## 기본 모드

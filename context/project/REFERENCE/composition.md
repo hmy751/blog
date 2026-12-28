@@ -2,7 +2,7 @@
 
 Project context를 작성·복원하거나 기존 본문을 합치고 나눌 때 읽는다. 목적은 조사 결과를 빠짐없이 쌓는 것이 아니라, 다음 관련 작업이 블로그의 의미·기준·현재 현실을 다시 추론하지 않고 판단할 수 있게 하는 것이다. 구조·권위는 [Project README](../README.md), 변경 권한과 갱신 절차는 [관리 계약](../MAINTENANCE.md)을 따른다.
 
-본문과 그 형성 자료(의도·배경·선택·근거)는 [BACKGROUND 지침](../../../guides/BACKGROUND.md)에 따라 나누어 두고, 파일 구성은 [CONTENT-POLICY](../../CONTENT-POLICY.md)를 따른다. 한 기준의 선택 이유는 그 기준 폴더의 `_background/`에, 여러 기준에 걸친 선택은 decision 기록에 남기며, 형식을 맞추기 위한 분할이나 빈 형성 자료를 만들지 않는다. 저자 개인의 글쓰기 취향은 Project의 공통 원칙으로 자동 승격하지 않는다.
+본문과 그 형성 자료(의도·배경·선택·근거)는 [BACKGROUND 지침](../../../guides/BACKGROUND.md)에 따라 나누어 두고, 파일 구성은 [CONTENT-POLICY](../../CONTENT-POLICY.md)를 따른다. 한 기준의 선택 이유는 그 기준의 `_background/`에, 여러 기준에 걸친 선택은 decision 기록에 남기며, 형식을 맞추기 위한 분할이나 빈 형성 자료를 만들지 않는다. 저자 개인의 글쓰기 취향은 Project의 공통 원칙으로 자동 승격하지 않는다.
 
 ## 다음 작업이 반복해서 물을 질문에서 시작한다
 

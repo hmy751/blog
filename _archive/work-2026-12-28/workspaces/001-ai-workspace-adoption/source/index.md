@@ -44,7 +44,7 @@
 
 - 위치: 사용자 로컬의 Codex 세션 기록(2026-05-01~05-09, blog 세션 50개와 cwd가 blog가 아니었던 05-01·05-04 세션, 그리고 dispatcher 결정의 근거인 2026-07-27 세션), blog의 editorial 관련 커밋 본문, `_archive/editorial-2026-11-17/audits/`의 2026-05-01 감사 기록. voice·edit-patterns의 전신은 dev-hub 저장소에 있다.
 - 고른 이유: CONTENT-POLICY를 들이며 각 기준의 `_background/evidence.md`에 사용자 원문을 복원하는 데 썼다. 2026-05 결정 기록 대부분이 사용자 발화를 요약만 했기 때문이다.
-- 다루는 방법: 핵심 발췌는 각 evidence에 옮겼으므로 이 Workspace는 위치만 남긴다. 저장소 밖 기록이라 사라질 수 있다. 원천별 확인 범위와 미완료는 [적용 현황](../../../../../context/_background/content-policy/context.md#적용-현황)에 있다.
+- 다루는 방법: 핵심 발췌는 각 evidence에 옮겼으므로 이 Workspace는 위치만 남긴다. 저장소 밖 기록이라 사라질 수 있다. 원천별 확인 범위와 미완료는 [적용 현황](../../../../../guides/_background/background/context.md#적용-현황)에 있다.
 
 ## 함께 적용한 전역 기준
 

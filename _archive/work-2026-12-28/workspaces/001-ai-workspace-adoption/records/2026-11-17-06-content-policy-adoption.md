@@ -2,7 +2,7 @@
 
 editorial 이관을 보고받은 사용자가 커밋 전에 ai-workspace의 `_background` 구조와 CONTENT-POLICY를 보고 context에 반영하자고 했다. Main은 분석과 적용안을 보고했고, 사용자가 그 안을 승인했다. Main은 정책을 blog에 맞게 들이고, 기준 여덟 개를 본문과 형성 자료로 나눈 폴더로 바꾸고, 결정 기록 15개를 각 기준 옆으로 옮기고, 2026-05의 Codex 세션 기록에서 사용자 원문을 찾아 형성 자료를 다시 구성했다. 이 기록은 요청과 승인의 원문, 적용안과 실제 결과의 차이, 판단의 지위, 확인 범위를 남긴다.
 
-현재 결정의 정본은 [결정 기록](../../../../../context/project/decisions/2026-11-17-content-policy-adoption.md), 정책 본문은 [`context/CONTENT-POLICY.md`](../../../../../context/CONTENT-POLICY.md), 왜 들였고 어디까지 적용했는지는 [정책의 형성 자료](../../../../../context/_background/content-policy/README.md)(특히 [적용 현황](../../../../../context/_background/content-policy/context.md#적용-현황))에 있다. 여기서는 그 내용을 되풀이하지 않고 이 Work의 흐름에서 필요한 부분만 적는다.
+현재 결정의 정본은 [결정 기록](../../../../../context/project/decisions/2026-11-17-content-policy-adoption.md), 정책 본문은 [`context/CONTENT-POLICY.md`](../../../../../context/CONTENT-POLICY.md), 왜 들였고 어디까지 적용했는지는 [정책의 형성 자료](../../../../../guides/_background/background/README.md)(특히 [적용 현황](../../../../../guides/_background/background/context.md#적용-현황))에 있다. 여기서는 그 내용을 되풀이하지 않고 이 Work의 흐름에서 필요한 부분만 적는다.
 
 ## 읽는 방법
 
@@ -37,7 +37,7 @@ Main은 사과하고 같은 내용을 한국어로 다시 보고했다(L4080). �
 
 보고의 수치 두 개는 실제 결과와 다르다.
 
-- "22개 가운데 사용자 발화 원문이 남은 기록은 3개뿐"은 인용 블록 기준의 수였다. 2026-07-28 dispatcher 기록과 2026-05 기록 몇 개는 발화 일부를 따옴표로 문장 안에 넣었다. Main이 정책의 [근거 문서](../../../../../context/_background/content-policy/evidence.md#적용-직전-blog의-형성-자료-상태)에서 이를 바로잡았다.
+- "22개 가운데 사용자 발화 원문이 남은 기록은 3개뿐"은 인용 블록 기준의 수였다. 2026-07-28 dispatcher 기록과 2026-05 기록 몇 개는 발화 일부를 따옴표로 문장 안에 넣었다. Main이 정책의 [근거 문서](../../../../../guides/_background/background/evidence.md#적용-직전-blog의-형성-자료-상태)에서 이를 바로잡았다.
 - "22개 가운데 9개가 reader-flow"였지만, 실제로 reader-flow `_background/records/`로 옮긴 기록은 10개다. 결정 기록과 정책 근거도 10개로 적는다. 원문에는 이 차이의 설명이 없다. 기록 후속 요청에서 Main은 분석 때의 9는 대략 센 수였고, 실제로 옮길 때 리듬 편집 기록(`rhythm-editing-protocol`)과 레퍼런스 독립 기록(`reference-independent-reader-flow`)까지 reader-flow의 형성 기록으로 분류해 10개가 됐다고 전했다.
 
 ## 3. 승인

@@ -4,6 +4,8 @@
 
 함께 보는 문서: [developer](developer/INDEX.md)(기술 블로그다운 문제 정의와 판단 기준), [edit-patterns](edit-patterns.md)(반복 편집 패턴), [public-boundary](../../common/public-boundary/INDEX.md)(공개 경계와 원천 사용 기준).
 
+이 기준이 왜 지금 모습이 되었는지는 [형성 자료](_background/voice/README.md)에 있다. 기준의 뜻을 바꾸거나 이 문서만으로 의도를 확신하기 어려울 때 읽고, 원고를 쓰고 검토할 때는 읽지 않아도 된다.
+
 이 블로그는 기술 블로그다. PI Lab 글, 프로젝트 구현기, 회사 작업 복기, 제품/아키텍처 글, 개인 회고가 함께 들어올 수 있다.
 
 따라서 voice는 하나의 페르소나를 모든 글에 강제하지 않는다. 먼저 글 유형을 정하고, 공통 기준 위에 필요한 톤 변형을 얹는다.

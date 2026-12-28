@@ -12,7 +12,7 @@
 
 현재 작업 단위와 요청에 필요한 source·record·output, 관련 guidance·site 문서와 원고·사이트 코드만 대조한다. 일시적인 방법·후보 전체·실행 이력은 작업 단위에 남기고, 계속 필요한 의미는 기존 주제의 본문에 통합한다.
 
-과거 자료는 현재 뜻과 대체 관계를 확인하는 근거다. `_archive/`·source·날짜별 record의 원문을 현재 답으로 덮어쓰지 않는다. 중요한 선택 이유를 별도로 남길지와 어디에 둘지는 [decisions 안내](decisions/README.md)를 따른다. 폴더로 둔 기준의 의미를 바꾸면 그 `_background/context.md`도 같은 변경에서 맞춘다.
+과거 자료는 현재 뜻과 대체 관계를 확인하는 근거다. `_archive/`·source·날짜별 record의 원문을 현재 답으로 덮어쓰지 않는다. 중요한 선택 이유를 별도로 남길지와 어디에 둘지는 [decisions 안내](decisions/README.md)를 따른다. `_background/`가 있는 기준의 의미를 바꾸면 그 `context.md`도 같은 변경에서 맞춘다.
 
 ## 근거와 결정 권한
 

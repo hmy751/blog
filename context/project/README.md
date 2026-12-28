@@ -11,7 +11,7 @@
 - 원천을 공개 글로 바꿀 때 무엇을 드러내지 않는지: [원천을 공개 글로 바꾸는 경계](common/public-boundary/INDEX.md)
 - 글을 쓰고 고치고 검토하고 발행을 준비할 때의 기준(단계, 결과 계약, 글 유형, 렌즈, 레퍼런스, 발행 전 확인): [guidance 안내](guidance/README.md)에서 상황별로 고른다. 원고 작업에서 이 기준을 언제 적용하고 누구를 부르는지는 [blog-write](../../.claude/skills/blog-write/SKILL.md)가 정한다.
 - 사이트를 구현·배포할 때의 계약: `site/docs/`. 사이트가 원고에 거는 제약 가운데 글쓰기 판단을 바꾸는 것은 [현재 발행 현황](current/publishing.md)에 요약했다.
-- 지금 기준이 왜 이렇게 정해졌는지 다시 볼 때: 폴더로 둔 기준은 그 폴더의 `_background/README.md`, 아직 단일 파일인 기준은 [적용 현황](../_background/content-policy/context.md#적용-현황)의 원천 목록, 여러 기준이나 skill·agent·context 구조에 걸친 선택은 [decisions 안내](decisions/README.md)
+- 지금 기준이 왜 이렇게 정해졌는지 다시 볼 때: 폴더로 둔 기준은 그 폴더의 `_background/README.md`, 파일 하나로 둔 기준은 상위 폴더의 `_background/<문서 이름>/README.md`, 여러 기준이나 skill·agent·context 구조에 걸친 선택은 [decisions 안내](decisions/README.md). 어느 기준의 이유가 어디 있는지는 [적용 현황](../../guides/_background/background/context.md#적용-현황)에 모았다.
 
 본문이 추가되거나 책임이 옮겨지면 이 주제별 경로도 실제 Owner에 맞춘다. 없는 가이드를 이미 있는 것처럼 연결하지 않는다.
 
@@ -48,7 +48,7 @@ context/project/
 
 ### `decisions/`
 
-여러 글쓰기 기준 사이의 책임 배치, writing skill·agent의 역할, `context/` 구조를 바꾼 결정의 이유·기각안·재검토 신호를 보존한다. 한 기준의 의미를 주로 형성한 기록과 형성 맥락은 그 기준 폴더의 `_background/`에 있다([결정 기록을 둘 곳](../../guides/BACKGROUND.md#결정-기록을-둘-곳)). 사이트 결정은 `site/decisions/`에 있다.
+여러 글쓰기 기준 사이의 책임 배치, writing skill·agent의 역할, `context/` 구조를 바꾼 결정의 이유·기각안·재검토 신호를 보존한다. 한 기준의 의미를 주로 형성한 기록과 형성 맥락은 그 기준의 `_background/`에 있다([결정 기록을 둘 곳](../../guides/BACKGROUND.md#결정-기록을-둘-곳)). 사이트 결정은 `site/decisions/`에 있다.
 
 ## Authority와 작업 경계
 

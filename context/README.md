@@ -20,4 +20,4 @@ Project 본문의 갱신 시점·권한·완료 확인은 [관리 계약](projec
 
 ## 본문과 형성 자료
 
-Project 본문과 이 폴더의 공통 설명은 지금 적용할 본문과, 그 본문이 왜 이렇게 됐는지 보여 주는 형성 자료(`_background/`)를 나누어 둔다. 평소에는 본문만 읽는다. 형성 자료를 언제 읽고 어떻게 남기는지는 [BACKGROUND 지침](../guides/BACKGROUND.md), 본문을 어떤 파일로 구성하는지는 [CONTENT-POLICY](CONTENT-POLICY.md)가 맡는다. 어디까지 적용했는지는 [적용 현황](_background/content-policy/context.md#적용-현황)에 있다.
+Project 본문과 이 폴더의 공통 설명은 지금 적용할 본문과, 그 본문이 왜 이렇게 됐는지 보여 주는 형성 자료(`_background/`)를 나누어 둔다. 평소에는 본문만 읽는다. 형성 자료를 언제 읽고 어떻게 남기는지는 [BACKGROUND 지침](../guides/BACKGROUND.md), 본문을 어떤 파일로 구성하는지는 [CONTENT-POLICY](CONTENT-POLICY.md)가 맡는다. 어디까지 적용했는지는 [적용 현황](../guides/_background/background/context.md#적용-현황)에 있다.

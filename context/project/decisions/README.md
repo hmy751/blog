@@ -2,7 +2,7 @@
 
 이 폴더는 여러 글쓰기 기준에 걸치거나, 기준을 적용하는 skill·agent, `context/` 구조를 바꾼 결정의 이유를 보존한다. 무엇을 골랐고 왜 골랐는지, 기각한 대안과 다시 볼 신호를 남긴다. 현재 답은 각 본문(`common/`, `current/`, `guidance/`)이 소유하며, 결정 기록이 현재 기준을 대신하지 않는다.
 
-한 기준에만 속하는 결정 기록은 그 기준 폴더의 `_background/records/`에 있다. 2026-11-17에 [CONTENT-POLICY](../../CONTENT-POLICY.md)를 들이면서 이 폴더에 있던 기록 15개를 해당 기준 옆으로 옮겼다. 파일 이름과 본문은 그대로이고 링크만 고쳤다.
+한 기준에만 속하는 결정 기록은 그 기준의 `_background/records/`에 있다. 2026-11-17에 [CONTENT-POLICY](../../CONTENT-POLICY.md)를 들이면서 이 폴더에 있던 기록 15개를 해당 기준 옆으로 옮겼다. 파일 이름과 본문은 그대로이고 링크만 고쳤다.
 
 | 옮긴 기록 | 지금 위치 |
 | --- | --- |
@@ -24,7 +24,7 @@
 - 새 렌즈, 새 축, 새 단계, 새 writing agent 역할을 더한다.
 - `writing-stages`, `output-contracts`, `article-types`, `reference-use`, `developer`·`portfolio-signal`·`voice` 렌즈처럼 여러 글에 영향을 주는 기준을 바꾼다.
 - Claude·Codex writing agent 정의나 writing skill의 흐름을 바꾼다.
-- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾼다.
+- `context/`·`guides/`·`_threads/`의 구조와 운영 기준을 바꾼다. `guides/`의 지침 하나의 뜻만 바꾸는 기록은 그 지침의 `_background/records/`에 둘 수 있다.
 - 사용자 피드백이나 발행글 분석에서 반복된 문제를 일반 기준으로 올린다.
 - 이유를 잃으면 다음 작업이 같은 논쟁을 되풀이할 선택이거나, 특정 신호가 나타나면 다시 판단해야 하는 선택이다.
 
@@ -38,6 +38,7 @@
 
 ## 최근 기록
 
+- [2026-12-28 지침과 단일 파일 기준의 형성 자료를 둘 곳을 정한다](2026-12-28-background-placement.md)
 - [2026-12-28 Work를 `_threads`로 가볍게 바꾸고 형성 자료 지침을 따로 둔다](2026-12-28-work-to-threads.md)
 - [2026-11-17 본문과 형성 자료를 나누는 CONTENT-POLICY를 들인다](2026-11-17-content-policy-adoption.md)
 - [2026-11-17 editorial을 context/project로 옮긴다](2026-11-17-editorial-into-project-context.md)

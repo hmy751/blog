@@ -4,7 +4,7 @@
 
 본문이 왜 지금 모습인지 남기는 형성 자료(`_background/`)와 결정 기록의 위치는 [BACKGROUND 지침](../guides/BACKGROUND.md)이 맡는다. 본문의 뜻을 바꾸는 작업이면 그 지침도 함께 읽는다.
 
-이 원칙은 ai-workspace Reference(commit `eb27d21a`)의 `context/CONTENT-POLICY.md`를 blog에 맞게 옮긴 것이다. 2026-12-28에 형성 자료 부분을 별도 지침으로 떼어 냈다. 들인 이유와 바꾼 점은 [정책의 형성 자료](_background/content-policy/README.md)에 있다.
+이 원칙은 ai-workspace Reference(commit `eb27d21a`)의 `context/CONTENT-POLICY.md`를 blog에 맞게 옮긴 것이다. 2026-12-28에 형성 자료 부분을 별도 지침으로 떼어 냈다. 들인 이유와 바꾼 점은 BACKGROUND 지침과 함께 쓰는 [형성 자료](../guides/_background/background/README.md)에 있다. 이 원칙의 뜻을 바꿀 때 읽는다.
 
 ## 적용 대상
 
@@ -15,7 +15,7 @@ Project 본문(`common/`, `current/`, `guidance/`)과 `context/`의 공통 설�
 - skill·agent 정의(`.claude/`, `.codex/`, `.agents/`)와 사이트 문서(`site/`)는 대상이 아니다.
 - 단순한 파일 목록과 경로 안내, 일시적인 상태, 보존한 원자료와 과거 기록은 그 역할대로 둔다. README라도 지속적인 기준이 들어 있으면 파일 이름만으로 빼지 않는다.
 
-적용 작업에서는 요청받은 영역을 살펴 적용한 것, 다른 구성을 유지한 것, 미완료를 구별한다. 자료가 갖춰진 문서만 고르고 전체에 적용했다고 보고하지 않는다. 지금 적용한 범위는 [적용 현황](_background/content-policy/context.md#적용-현황)에 있다.
+적용 작업에서는 요청받은 영역을 살펴 적용한 것, 다른 구성을 유지한 것, 미완료를 구별한다. 자료가 갖춰진 문서만 고르고 전체에 적용했다고 보고하지 않는다. 지금 적용한 범위는 [적용 현황](../guides/_background/background/context.md#적용-현황)에 있다.
 
 ## 관리 단위는 본문이 맡는 내용으로 정한다
 
@@ -39,6 +39,10 @@ Project 본문(`common/`, `current/`, `guidance/`)과 `context/`의 공통 설�
 - 진입 문서가 이미 실질 기준을 담고 있으면 그 파일이 계속 본문을 소유한다. README를 INDEX로 일괄 바꾸지 않는다.
 
 단위를 합치거나 나눌 때는 본문을 읽고 고치는 데 어떤 차이가 생기는지 이유를 밝힌다. 지금의 배치를 모든 문서의 최종 분류로 고정하지 않는다.
+
+### 파일 하나로 둔 본문
+
+본문이 파일 하나로 충분하면 그대로 둔다. 형성 자료가 있다는 이유만으로 폴더로 감싸지 않아도 되며, 그때 형성 자료는 상위 폴더의 `_background/<문서 이름>/`에 둔다. 본문을 나누어 두거나 읽기 안내를 따로 두는 편이 읽고 고치기에 나아지면 위 구성의 폴더로 바꾸고, 형성 자료도 그 폴더 안으로 옮긴다.
 
 ## 링크는 읽는 목적에 맞는 곳을 가리킨다
 

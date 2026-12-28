@@ -2,6 +2,8 @@
 
 이 문서는 원고를 `content/drafts/`에서 `content/posts/`로 옮기기 전 마지막 확인 목록과 검사 스크립트를 소유한다. 공개 경계의 상세 기준은 [원천을 공개 글로 바꾸는 경계](../common/public-boundary/INDEX.md)가 맡고, 누가 언제 이 확인을 하는지는 [blog-write의 발행 전 점검](../../../.claude/skills/blog-write/SKILL.md#발행-전-점검은-회차-밖에서-한-번-한다)이 정한다.
 
+각 항목이 왜 들어왔고 스크립트가 어디까지만 보는지는 [형성 자료](_background/prepublish-check/README.md)에 있다. 확인 항목이나 스크립트를 바꿀 때 읽는다.
+
 ## Draft -> Post 승격 기준
 
 - `content/drafts/`의 초안은 발행 후보일 뿐이며, `content/posts/`로 옮길 때 이 문서를 적용한다.

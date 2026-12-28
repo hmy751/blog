@@ -23,7 +23,7 @@
 
 `writing-stages/`, `article-types/`, `reference-use/`, `lenses/` 아래 일부 렌즈는 폴더로 두었다. 폴더 안의 `INDEX.md`가 지금 적용할 기준 본문이고, `README.md`는 그 폴더의 구성과 읽기 안내다. `_background/`는 그 기준이 왜 지금 모습이 되었는지(의도·배경·선택·근거)를 보존한다. 원고를 쓰고 검토할 때는 `INDEX.md`만 읽는다. 기준의 의미를 바꾸거나 지금 문장만으로 의도를 확신하기 어려울 때 `_background/README.md`에서 필요한 자료를 고른다. 구성 원칙은 [CONTENT-POLICY](../../CONTENT-POLICY.md)를 따른다.
 
-아직 단일 파일인 기준(`output-contracts.md`, `prepublish-check.md`, voice·edit-patterns 렌즈)은 형성 맥락을 다 구성하지 못한 것이다. 형성 자료가 없다는 뜻이 아니다. 남은 범위는 [적용 현황](../../_background/content-policy/context.md#적용-현황)에 있다.
+파일 하나로 둔 기준은 그 파일이 본문이고, 형성 자료는 상위 폴더의 `_background/<문서 이름>/`에 둔다. 이 폴더에서는 [output-contracts](_background/output-contracts/README.md)와 [prepublish-check](_background/prepublish-check/README.md)가 그렇고, 파일 하나로 둔 렌즈의 형성 자료는 `lenses/_background/`에 둔다. 이 README가 왜 지킬 것과 비춰 볼 것을 가르고 렌즈를 단계와 구별하는지는 [guidance-readme](_background/guidance-readme/README.md)에 있다. 이 자료도 기준의 뜻을 바꿀 때만 읽는다. 기준마다 어디까지 구성했는지는 [적용 현황](../../../guides/_background/background/context.md#적용-현황)에 있다.
 
 ## 언제 무엇을 읽는가
 
@@ -70,4 +70,4 @@
 
 ## 기준을 고칠 때
 
-새 렌즈, 새 단계, 결과 계약이나 글 유형처럼 여러 글에 영향을 주는 기준을 바꾸면 기록을 남기고, 이 표와 영향받는 skill·agent의 안내를 함께 맞춘다. 기록을 그 기준 폴더의 `_background/records/`와 [decisions](../decisions/README.md) 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](../../../guides/BACKGROUND.md#결정-기록을-둘-곳)을 따르고, 기준의 의미를 바꾸면 `_background/context.md`의 설명도 함께 고친다. 아직 단일 파일인 기준도 같은 곳의 규칙을 따른다. 오타, 링크, 이미 합의한 기준의 표현만 다듬는 변경은 기록하지 않아도 된다. 고친 뒤 구조가 어긋났는지 보고 싶으면 `blog-harness-observer`를 report-only로 부른다.
+새 렌즈, 새 단계, 결과 계약이나 글 유형처럼 여러 글에 영향을 주는 기준을 바꾸면 기록을 남기고, 이 표와 영향받는 skill·agent의 안내를 함께 맞춘다. 기록을 그 기준의 `_background/records/`와 [decisions](../decisions/README.md) 가운데 어디에 둘지는 [BACKGROUND의 결정 기록을 둘 곳](../../../guides/BACKGROUND.md#결정-기록을-둘-곳)을 따르고, 기준의 의미를 바꾸면 `_background/context.md`의 설명도 함께 고친다. 파일 하나로 둔 기준도 같은 곳의 규칙을 따른다. 오타, 링크, 이미 합의한 기준의 표현만 다듬는 변경은 기록하지 않아도 된다. 고친 뒤 구조가 어긋났는지 보고 싶으면 `blog-harness-observer`를 report-only로 부른다.
