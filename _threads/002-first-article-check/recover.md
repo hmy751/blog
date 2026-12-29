@@ -12,7 +12,7 @@
 
 | 상황 | 자료 |
 | --- | --- |
-| 어떤 글로 할지 고른다 | [현재 발행 현황](../../context/project/current/publishing.md)의 멈춘 원고, [backlog](../../content/backlog/) |
+| 어떤 글로 할지 고른다 | [현재 발행 현황](../../context/current/publishing.md)의 멈춘 원고, [backlog](../../content/backlog/) |
 | 글을 쓰기 시작한다 | [blog-write](../../.claude/skills/blog-write/SKILL.md), [THREADS 지침](../../guides/THREADS.md) |
 | 이전 글 작업과 견준다 | [source/index.md](source/index.md)의 7~8월 글 작업 기록 |
-| 회차 구조나 작업 단위 구성을 고친다 | [회차 구조 결정](../../context/project/decisions/2026-11-17-blog-write-round-loop.md), [작업 단위 결정](../../context/project/decisions/2026-12-28-work-to-threads.md) |
+| 회차 구조나 작업 단위 구성을 고친다 | [회차 구조 결정](../../context/decisions/2026-11-17-blog-write-round-loop.md), [작업 단위 결정](../../context/decisions/2026-12-28-work-to-threads.md) |

@@ -7,8 +7,8 @@
 | 처음에 왜 빠졌고 왜 다시 들였나 | [맥락](context.md#처음에-왜-빠졌고-왜-다시-들였나), [사용자 요청과 승인](evidence.md#사용자의-요청과-승인) |
 | Reference와 무엇이 다른가 | [맥락](context.md#reference에서-가져온-것과-바꾼-것) |
 | 어떤 기준에 적용했고, 형성 자료가 따로 없는 기준의 이유는 어디 있나 | [적용 현황](context.md#적용-현황) |
-| 처음 들인 결정과 기각한 대안 | [2026-11-17 결정 기록](../../../context/project/decisions/2026-11-17-content-policy-adoption.md) |
-| 왜 형성 자료 지침을 떼어 냈나 | [맥락](context.md#왜-형성-자료-지침을-떼어-냈나), [2026-12-28 결정 기록](../../../context/project/decisions/2026-12-28-work-to-threads.md) |
-| 이 자료는 왜 `guides/` 아래에 있고, 단일 파일 기준은 왜 폴더로 감싸지 않아도 되나 | [맥락](context.md#왜-위치를-다시-정했나), [사용자 발화](evidence.md#위치가-정리됐는지-묻고-고치게-한-요청), [2026-12-28 위치 결정 기록](../../../context/project/decisions/2026-12-28-background-placement.md) |
+| 처음 들인 결정과 기각한 대안 | [2026-11-17 결정 기록](../../../context/decisions/2026-11-17-content-policy-adoption.md) |
+| 왜 형성 자료 지침을 떼어 냈나 | [맥락](context.md#왜-형성-자료-지침을-떼어-냈나), [2026-12-28 결정 기록](../../../context/decisions/2026-12-28-work-to-threads.md) |
+| 이 자료는 왜 `guides/` 아래에 있고, 단일 파일 기준은 왜 폴더로 감싸지 않아도 되나 | [맥락](context.md#왜-위치를-다시-정했나), [사용자 발화](evidence.md#위치가-정리됐는지-묻고-고치게-한-요청), [2026-12-28 위치 결정 기록](../../../context/decisions/2026-12-28-background-placement.md) |
 
 이 결정 기록들은 여러 기준이나 저장소 구조를 함께 바꿨기 때문에 decisions에 두고 여기서 연결한다. 그래서 이 폴더에는 records를 두지 않았다.

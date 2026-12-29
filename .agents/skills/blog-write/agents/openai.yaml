@@ -1,0 +1,6 @@
+interface:
+  display_name: "블로그 글쓰기"
+  short_description: "저자를 인터뷰해 설계하고, AI가 초고를 쓴 뒤 네 층으로 편집해 저자의 글로 끝냄"
+  default_prompt: "$blog-write의 호출 조건과 본문에 따라 이번 원고 요청을 수행해줘."
+policy:
+  allow_implicit_invocation: true

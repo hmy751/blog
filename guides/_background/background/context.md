@@ -1,6 +1,6 @@
 # 형성 자료 지침과 본문 구성 원칙이 지금 모습이 된 이유와 적용 현황
 
-[CONTENT-POLICY](../../../context/CONTENT-POLICY.md)와 거기서 떼어 낸 [BACKGROUND 지침](../../BACKGROUND.md)의 원칙을 blog에 왜 들였고, Reference에서 무엇을 바꿨으며, 지금 어디까지 적용했는지 설명한다. 근거 원문은 [evidence](evidence.md)에, 결정과 기각한 대안은 [2026-11-17 결정 기록](../../../context/project/decisions/2026-11-17-content-policy-adoption.md)에 있다.
+[CONTENT-POLICY](../../../context/CONTENT-POLICY.md)와 거기서 떼어 낸 [BACKGROUND 지침](../../BACKGROUND.md)의 원칙을 blog에 왜 들였고, Reference에서 무엇을 바꿨으며, 지금 어디까지 적용했는지 설명한다. 근거 원문은 [evidence](evidence.md)에, 결정과 기각한 대안은 [2026-11-17 결정 기록](../../../context/decisions/2026-11-17-content-policy-adoption.md)에 있다.
 
 ## 처음에 왜 빠졌고 왜 다시 들였나
 
@@ -28,7 +28,7 @@
 - `guides/`의 지침도 곁에 이유를 둘 수 있다. 여러 구조에 걸친 결정은 계속 decisions에 둔다.
 - 단일 파일 기준은 폴더로 바꾸지 않고도 상위 폴더의 `_background/<문서 이름>/`에 형성 자료를 둘 수 있다. 전에는 기록이 처음 생기면 폴더로 바꾸게 했다. 이유를 남기려고 본문의 경로까지 바꾸면 skill·agent·사이트 문서의 링크를 모두 고쳐야 하는데, 본문을 읽는 데 나아지는 것은 없었다.
 
-기각한 안과 범위는 [위치 결정 기록](../../../context/project/decisions/2026-12-28-background-placement.md)에 있다.
+기각한 안과 범위는 [위치 결정 기록](../../../context/decisions/2026-12-28-background-placement.md)에 있다.
 
 ## Reference에서 가져온 것과 바꾼 것
 
@@ -51,45 +51,59 @@
 
 ## 적용 현황
 
-2026-12-28 기준이다. 폴더로 바꾸고 그 안에 형성 자료를 둔 기준:
+2026-12-29 기준이다. 현재 폴더로 두고 그 안에 형성 자료를 둔 기준:
 
 | 기준 | 형성 자료 | 남은 공백 |
 | --- | --- | --- |
-| [writing-stages](../../../context/project/guidance/writing-stages/README.md) | context·evidence. 기록은 decisions 연결 | 2026-11-17 회차 구조의 원 세션 발화는 결정 기록 인용만 확인 |
-| [article-types](../../../context/project/guidance/article-types/README.md) | context·records 3·evidence | 없음 |
-| [reference-use](../../../context/project/guidance/reference-use/README.md)(페이지 리듬 포함) | context·evidence. 기록은 decisions·reader-flow 연결 | 없음 |
-| [reader-flow](../../../context/project/guidance/lenses/reader-flow/README.md) | context·records 10·evidence | 없음 |
-| [supporting-materials](../../../context/project/guidance/lenses/supporting-materials/README.md) | context·records 1·evidence | 없음 |
-| [developer](../../../context/project/guidance/lenses/developer/README.md) | context·records 1·evidence | 없음 |
-| [portfolio-signal](../../../context/project/guidance/lenses/portfolio-signal/README.md) | context·evidence | 없음 |
-| [public-boundary](../../../context/project/common/public-boundary/README.md) | context·evidence | 2026-11-17 이동의 원 세션 발화는 결정 기록 인용만 확인 |
+| [원고의 기준 (guidance)](../../../context/guidance/INDEX.md) (`voice`·`visuals`·`publish`) | [context](../../../context/guidance/_background/README.md). 2026-12-29 이전 경위·발화는 보관된 이전 형성 자료 연결 | 2026-08 이후 새 발행 글을 말투 참고본에 넣을 기준과, 새 기준으로 글을 끝까지 써 본 경험은 아직 없다 |
+| [public-boundary](../../../context/common/public-boundary/README.md) | context·evidence | 2026-11-17 이동의 원 세션 발화는 결정 기록 인용만 확인 |
 
-본문은 파일 하나로 두고, 상위 폴더의 `_background/<문서 이름>/`에 형성 자료를 둔 기준과 지침:
+현재 본문은 파일 하나로 두고, 상위 폴더의 `_background/<문서 이름>/`에 형성 자료를 둔 기준과 지침:
 
 | 기준 | 형성 자료 | 남은 공백 |
 | --- | --- | --- |
-| [output-contracts](../../../context/project/guidance/output-contracts.md) | [context·evidence](../../../context/project/guidance/_background/output-contracts/README.md). 기록은 decisions·reader-flow·supporting-materials 연결 | `sync` 모드가 빠진 이유, 처음 모드 네 개를 나눈 이유는 찾지 못했다 |
-| [prepublish-check](../../../context/project/guidance/prepublish-check.md) | [context·evidence](../../../context/project/guidance/_background/prepublish-check/README.md) | 필드 누락을 경고와 오류 가운데 오류로 정한 이유는 찾지 못했다 |
-| [guidance README](../../../context/project/guidance/README.md) | [context·evidence](../../../context/project/guidance/_background/guidance-readme/README.md) | 결과 계약 가운데 후보 슬롯만 "반드시 지킨다"에 든 이유는 찾지 못했다 |
-| [블로그의 목적·독자·공개 원칙](../../../context/project/common/blog.md) | [context](../../../context/project/common/_background/blog/README.md). 발화는 다른 기준의 근거와 결정 기록 연결 | "AI와 함께 일하는 방식"을 다루는 영역에 넣은 이유, 절마다의 사용자 확인은 찾지 못했다 |
-| [voice](../../../context/project/guidance/lenses/voice.md) | [context·evidence](../../../context/project/guidance/lenses/_background/voice/README.md). 기록은 article-types·decisions 연결 | 2026-04-22에 화자 페르소나를 만든 대화가 남아 있지 않다. "오그라든 글"의 후보인 2026-01-28 메모는 찾았지만 같은 일인지는 확인하지 못했다. 회고·회사 글에서 유형별 톤을 평가한 기록도 찾지 못했다 |
-| [edit-patterns](../../../context/project/guidance/lenses/edit-patterns.md) | [context·evidence](../../../context/project/guidance/lenses/_background/edit-patterns/README.md). 기록은 reader-flow·supporting-materials·decisions 연결 | 2026-04-22의 편집 대화가 없어 표현마다 몇 번 거부됐는지 모른다 |
+| [블로그의 목적·독자·공개 원칙](../../../context/common/blog.md) | [context](../../../context/common/_background/blog/README.md). 발화는 다른 기준의 근거와 결정 기록 연결 | "AI와 함께 일하는 방식"을 다루는 영역에 넣은 이유, 절마다의 사용자 확인은 찾지 못했다 |
 | [CONTENT-POLICY](../../../context/CONTENT-POLICY.md), [BACKGROUND](../../BACKGROUND.md) | 이 폴더 | 없음 |
+
+**2026-12-29 개편으로 보관한 이전 guidance 형성 자료.** 2026-12-28까지 `context/project/guidance/` 아래에 두었던 12개 기준과 형성 자료는 `guidance/`를 영구 원고 기준 세 개로 줄이면서 [`_archive/guidance-2026-12-29/`](../../../_archive/guidance-2026-12-29/README.md)로 옮겼다. 당시 확인한 형성 자료와 공백은 그대로 보존된다.
+
+폴더로 두었던 이전 기준:
+
+| 기준 | 형성 자료 | 남은 공백 |
+| --- | --- | --- |
+| [writing-stages](../../../_archive/guidance-2026-12-29/writing-stages/README.md) | context·evidence. 기록은 decisions 연결 | 2026-11-17 회차 구조의 원 세션 발화는 결정 기록 인용만 확인 |
+| [article-types](../../../_archive/guidance-2026-12-29/article-types/README.md) | context·records 3·evidence | 없음 |
+| [reference-use](../../../_archive/guidance-2026-12-29/reference-use/README.md)(페이지 리듬 포함) | context·evidence. 기록은 decisions·reader-flow 연결 | 없음 |
+| [reader-flow](../../../_archive/guidance-2026-12-29/lenses/reader-flow/README.md) | context·records 10·evidence | 없음 |
+| [supporting-materials](../../../_archive/guidance-2026-12-29/lenses/supporting-materials/README.md) | context·records 1·evidence | 없음 |
+| [developer](../../../_archive/guidance-2026-12-29/lenses/developer/README.md) | context·records 1·evidence | 없음 |
+| [portfolio-signal](../../../_archive/guidance-2026-12-29/lenses/portfolio-signal/README.md) | context·evidence | 없음 |
+
+파일 하나로 두고 상위 폴더의 `_background/<문서 이름>/`에 두었던 이전 기준:
+
+| 기준 | 형성 자료 | 남은 공백 |
+| --- | --- | --- |
+| [output-contracts](../../../_archive/guidance-2026-12-29/output-contracts.md) | [context·evidence](../../../_archive/guidance-2026-12-29/_background/output-contracts/README.md). 기록은 decisions·reader-flow·supporting-materials 연결 | `sync` 모드가 빠진 이유, 처음 모드 네 개를 나눈 이유는 찾지 못했다 |
+| [prepublish-check](../../../_archive/guidance-2026-12-29/prepublish-check.md) | [context·evidence](../../../_archive/guidance-2026-12-29/_background/prepublish-check/README.md) | 필드 누락을 경고와 오류 가운데 오류로 정한 이유는 찾지 못했다 |
+| [guidance README](../../../_archive/guidance-2026-12-29/README.md) | [context·evidence](../../../_archive/guidance-2026-12-29/_background/guidance-readme/README.md) | 결과 계약 가운데 후보 슬롯만 "반드시 지킨다"에 든 이유는 찾지 못했다 |
+| [voice](../../../_archive/guidance-2026-12-29/lenses/voice.md) | [context·evidence](../../../_archive/guidance-2026-12-29/lenses/_background/voice/README.md). 기록은 article-types·decisions 연결 | 2026-04-22에 화자 페르소나를 만든 대화가 남아 있지 않다. "오그라든 글"의 후보인 2026-01-28 메모는 찾았지만 같은 일인지는 확인하지 못했다. 회고·회사 글에서 유형별 톤을 평가한 기록도 찾지 못했다 |
+| [edit-patterns](../../../_archive/guidance-2026-12-29/lenses/edit-patterns.md) | [context·evidence](../../../_archive/guidance-2026-12-29/lenses/_background/edit-patterns/README.md). 기록은 reader-flow·supporting-materials·decisions 연결 | 2026-04-22의 편집 대화가 없어 표현마다 몇 번 거부됐는지 모른다 |
 
 **형성 자료를 따로 만들지 않은 문서.** 이유가 이미 다른 곳에 있고, 새 폴더를 만들면 같은 내용을 옮겨 적게 된다. 그 문서만의 경위가 생기면 그때 만든다.
 
 | 문서 | 이유가 있는 곳 | 따로 만들지 않은 까닭 |
 | --- | --- | --- |
-| [THREADS](../../THREADS.md) | [2026-12-28 결정 기록](../../../context/project/decisions/2026-12-28-work-to-threads.md) | 들인 이유, 규격과 다르게 한 점, 기각한 안이 그 기록에 모두 있다 |
-| [현재 발행 현황](../../../context/project/current/publishing.md) | 문서를 둔 이유는 [2026-11-16 적용 결정](../../../context/project/decisions/2026-11-16-ai-workspace-context-adoption.md)의 문제 절, 처음 판을 고친 까닭은 [독립 검토 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-03-independent-review.md), 도식 제약의 실측은 커밋 `d0ed6f5` | 기준이 아니라 지금의 사실을 적는 문서다. 사실이 바뀌면 본문을 고치면 되고, 지킬 만한 선택의 경위가 따로 없다 |
-| [Project README](../../../context/project/README.md), [MAINTENANCE](../../../context/project/MAINTENANCE.md), [REFERENCE](../../../context/project/REFERENCE/README.md), [context README](../../../context/README.md), [USAGE](../../../context/USAGE.md) | Reference 원본(commit `eb27d21a`)에서 무엇을 옮기고 바꿨는지는 [적용 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-02-application.md)의 대응표, 구조를 택하고 바꾼 이유는 2026-11-16부터 2026-12-28까지의 결정 기록([context README](../../../context/README.md#본문을-관리할-때)가 연결) | 다섯 문서가 한 구조를 나누어 설명하므로 이유도 구조 결정에 함께 있다. 문서마다 고유한 경위는 찾지 못했다 |
+| [THREADS](../../THREADS.md) | [2026-12-28 결정 기록](../../../context/decisions/2026-12-28-work-to-threads.md) | 들인 이유, 규격과 다르게 한 점, 기각한 안이 그 기록에 모두 있다 |
+| [GUIDANCE-BOUNDARY](../../GUIDANCE-BOUNDARY.md) | [decisions](../../../context/decisions/README.md)와 [원고 기준 형성 자료](../../../context/guidance/_background/context.md) | 2026-12-29 하네스 개편과 함께 들인 경계 지침이라 개편 결정에 이유가 함께 있다 |
+| [현재 발행 현황](../../../context/current/publishing.md) | 문서를 둔 이유는 [2026-11-16 적용 결정](../../../context/decisions/2026-11-16-ai-workspace-context-adoption.md)의 문제 절, 처음 판을 고친 까닭은 [독립 검토 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-03-independent-review.md), 도식 제약의 실측은 커밋 `d0ed6f5` | 기준이 아니라 지금의 사실을 적는 문서다. 사실이 바뀌면 본문을 고치면 되고, 지킬 만한 선택의 경위가 따로 없다 |
+| [context README](../../../context/README.md), [MAINTENANCE](../../../context/MAINTENANCE.md), [REFERENCE](../../../context/REFERENCE/README.md), [USAGE](../../../context/USAGE.md) | Reference 원본(commit `eb27d21a`)에서 무엇을 옮기고 바꿨는지는 [적용 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-02-application.md)의 대응표, 구조를 택하고 바꾼 이유는 2026-11-16부터 2026-12-28까지의 결정 기록([context README](../../../context/README.md#본문을-관리할-때)가 연결) | 네 문서가 한 구조를 나누어 설명하므로 이유도 구조 결정에 함께 있다. 문서마다 고유한 경위는 찾지 못했다 |
 
 **적용하지 않는 영역.** `_threads/`의 작업 단위, skill·agent 정의, `site/`. 이유를 남기는 곳은 [BACKGROUND 지침](../../BACKGROUND.md#두는-곳과-두지-않는-곳)에 있다. `guides/`의 지침은 2026-12-28부터 곁에 둘 수 있다.
 
 ## 열린 판단
 
 - 2026-12-28에 새로 채운 여섯 기준의 맥락은 세션 기록과 커밋을 보고 AI가 다시 구성한 것이다. 사용자가 읽고 확인하지는 않았다. 기억과 다르면 발췌한 원문부터 대조한다.
-- `edit-patterns`의 등재 조건(같은 거부가 세 번 이상 쌓인 표현)과 실제로 올린 경로가 다르다. 사용자가 분명히 청한 사례를 한 번만으로도 올릴지는 [그 형성 자료](../../../context/project/guidance/lenses/_background/edit-patterns/context.md)에 열린 판단으로 남겼다.
+- 이전 `edit-patterns`의 등재 조건(같은 거부가 세 번 이상 쌓인 표현)과 실제로 올린 경로가 다르다. 사용자가 분명히 청한 사례를 한 번만으로도 올릴지는 [보관된 형성 자료](../../../_archive/guidance-2026-12-29/lenses/_background/edit-patterns/context.md)에 열린 판단으로 남겼다(2026-12-29 개편에서 `edit-patterns`는 보관됐고 말투 기준은 `voice`, 임시 문장 가드레일은 `blog-write`로 갈렸다).
 - 2026-05 기록의 원천인 Codex 세션 기록은 저장소 밖, 사용자 로컬에 있다. 핵심 발췌를 각 evidence에 옮겼으므로 그 기록이 사라져도 판단의 근거는 남는다. 다만 맥락 전체를 다시 확인할 수는 없게 된다.
 - 기준 하나를 고칠 때 `_background/context.md`까지 함께 갱신하는 습관이 생길지는 다음 하네스 변경에서 확인해야 한다. 날짜별 기록만 쌓이면 이번 문제가 다시 생긴다.
 - 단일 파일 기준의 형성 자료는 본문과 한 단계 떨어진 폴더에 있다. 기준을 고칠 때 이 자리를 놓치는지, 본문 첫머리의 링크로 충분한지 본다. 자주 놓치면 폴더로 바꾸는 쪽을 다시 견준다.

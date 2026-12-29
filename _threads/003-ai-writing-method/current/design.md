@@ -1,46 +1,43 @@
-# 새 글쓰기 흐름
+# 반영한 글쓰기 구조
 
-2026-12-28에 사용자가 이 정도로 생각하자고 한 방향이다. 아직 `blog-write`에 반영하지 않았고 실제 글로 써 보지도 않았다. 어떤 말이 오가며 정해졌는지는 [논의 기록](../records/2026-12-28-design-discussion.md)에 있다.
+2026-12-29에 저장소에 반영한 구조의 요약이다. 실제로 따를 내용은 아래 링크가 가리키는 문서가 갖고, 왜 이렇게 정했는지는 [결정 기록](../../../context/decisions/2026-12-29-writing-harness-overhaul.md)에 있다. 이 구조로 글을 써 본 적은 아직 없다.
 
 ```text
-인터뷰 → 설계 → 초고 → 편집(내용 → 흐름 → 문장 → 질감 확인) → 발행 확인
+인터뷰 → 설계 → 초고 + 저자 첫 읽기 → [세션을 새로 연다] → 편집(내용 → 흐름·감량 → 문장 → 질감) → 발행
 ```
 
-## 단계
+## 무엇이 어디에 있나
 
-| 단계 | 하는 일 | 쓰는 가이던스 | 끝나는 때 |
-| --- | --- | --- | --- |
-| 인터뷰 | AI가 되묻고 반박하며 재료를 모은다. 사실은 AI가 찾고, 저자는 두서없이 답해도 된다. 저자의 말은 원문으로 모은다 | [writing-stages](../../../context/project/guidance/writing-stages/INDEX.md)의 Material 질문, [article-types](../../../context/project/guidance/article-types/INDEX.md)의 유형별 재료 | 하려는 말이 한 문장으로 나올 때 |
-| 설계 | 하려는 말, 독자, 도입부 후보 2~3개, 절 순서, 절마다 쓸 재료를 한 장에 적는다 | writing-stages의 Shaping 질문, [developer](../../../context/project/guidance/lenses/developer/INDEX.md), [reader-flow](../../../context/project/guidance/lenses/reader-flow/INDEX.md) | 저자가 승인할 때 |
-| 초고 | AI가 저자의 말과 설계로 처음부터 끝까지 한 번 쓴다. 저자가 먼저 읽고, 필요하면 설계를 다시 연다 | [voice](../../../context/project/guidance/lenses/voice.md), [edit-patterns](../../../context/project/guidance/lenses/edit-patterns.md) | 저자가 읽고 편집으로 넘길 때 |
-| 편집 | 아래 네 단계로 나눠 고친다 | 아래 표 | 저자가 자기 글로 받아들일 때 |
-| 발행 확인 | 사실, 공개 경계, 발행 정보를 본다 | [prepublish-check](../../../context/project/guidance/prepublish-check.md), [공개 경계](../../../context/project/common/public-boundary/INDEX.md) | 저자가 발행을 정할 때 |
+| 맡는 것 | 실제 위치 |
+| --- | --- |
+| 저장소에 무엇이 있고 언제 쓰는지 | [CLAUDE.md](../../../CLAUDE.md)의 「여기서 쓰는 것」 표 |
+| 글쓰기 흐름, 저자가 정하는 것, 상태 네 가지 | [blog-write](../../../.agents/skills/blog-write/SKILL.md). 단계별 방법과 AI 티 목록은 스킬 안의 닫힌 문서에 있다. `.claude/skills/blog-write`는 이 정본을 가리키는 symlink다 |
+| 새 세션에 맡기는 일의 약속 | [장면 찾기](../../../.agents/skills/blog-write/references/scene-collect.md), [첫 독자로 읽기](../../../.agents/skills/blog-write/references/first-read.md), [깎인 질감 대조](../../../.agents/skills/blog-write/references/texture-check.md) |
+| 어떤 흐름으로 쓰든 남는 기준 | [voice, visuals, publish](../../../context/guidance/INDEX.md) |
+| 전용 agent | `blog-first-reader`, `blog-evidence-checker`. Claude(`.claude/agents/`)와 Codex(`.codex/agents/`)의 포인터가 `.agents/agents/reference/`의 같은 닫힌 문서를 읽는다 |
+| 글을 두는 자리와 읽고 멈추는 경계 | [GUIDANCE-BOUNDARY](../../../guides/GUIDANCE-BOUNDARY.md), `.claude/hooks/guide-router.py`(Claude Code만) |
+| 코드로 막는 것 | [발행 전 검사 스크립트](../../../scripts/blog-prepublish-check.mjs)의 `repo`, `draft`, `publish` 모드 |
+| 이전 기준과 agent | [guidance 보관본](../../../_archive/guidance-2026-12-29/README.md), `_archive/harness/2026-12-29-writing-harness-overhaul/` |
 
-설계 한 장이 Spec, 그 안의 절 목록이 Ticket 역할을 한다. Ticket 파일은 따로 만들지 않는다.
+## 지키려는 것
 
-## 초고에서 지킬 것
+- **저자의 말을 앞에서 모아 끝까지 잇는다.** 인터뷰에서 붙인 `[앵커-N]`을 설계에 원문으로 넣고, 초고에 쓰고, 편집 끝에서 남아 있는지 본다.
+- **전체 구조를 세 안으로 견준다.** 저자가 고르거나 섞는다.
+- **쓰는 세션은 하나, 읽는 세션은 따로 둔다.** 다른 세션은 보고만 한다.
+- **편집은 네 층을 한 번씩 돈다.** 통과할 때까지 되풀이하지 않는다. 도입, 전환, 결말, 저자가 짚은 구간은 세 버전을 내고 저자가 고른다.
+- **오래 남을 기준과 지금 모델의 버릇을 막는 목록을 섞지 않는다.** 뒤의 것은 걷어 낼 수 있어야 한다.
+- **예외가 없는 것만 코드로 막는다.** AI 티는 세지 않고 읽어서 판단한다.
 
-- 저자에게 초고를 쓰게 강제하지 않는다. 직접 쓰고 싶은 대목은 언제든 쓸 수 있다.
-- 왜 만들었고 무엇을 판단했는지는 인터뷰에서 저자가 한 말에서 가져온다. 매끈한 일반론으로 바꾸지 않는다.
-- 저자의 생각이 비는 곳은 지어내지 않고 원고에 질문으로 남긴다.
-- AI 검토를 돌리기 전에 저자가 먼저 읽는다.
+## 초안에서 달라진 것
 
-## 편집 네 단계
+[proposal/](proposal/blog-write.md)은 2026-12-28에 만든 초안이며 기록으로만 남겼다. 지금 따를 문서가 아니다.
 
-| 단계 | 고치는 것 | 건드리지 않는 것 | 쓰는 가이던스 |
-| --- | --- | --- | --- |
-| 1. 내용 | 주장, 근거, 절 순서, 빠진 판단 | 저자가 하지 않은 생각을 지어내지 않는다 | writing-stages의 Shaping, developer |
-| 2. 흐름 | 도입, 소제목, 문단 역할, 표와 그림 | 주장과 판단 | reader-flow, [supporting-materials](../../../context/project/guidance/lenses/supporting-materials/INDEX.md) |
-| 3. 문장 | 말투, 반복되는 어미, 상투적인 표현 | 뜻, 순서, 보호할 문장 | voice, edit-patterns |
-| 4. 질감 확인 | 다듬다가 깎인 장면과 판단을 되살린다 | 새로 다듬지 않는다 | writing-stages의 Texture |
-
-- 앞 단계의 문제를 뒤 단계에서 덮지 않는다. 소제목이 모두 같은 어미로 끝나면 어미를 바꾸기 전에 절들이 같은 역할을 하는지 본다.
-- 편집을 시작하기 전에 보호할 문장을 정한다. 저자가 인터뷰에서 한 말과 판단이 바뀐 장면이 후보이며, 질감 확인에서 남아 있는지 대조한다.
-- 저자는 두 번 본다. 내용 편집 뒤에 하려던 말이 맞는지, 질감 확인 뒤에 최종본을 읽는다. 흐름과 문장은 AI가 이어서 고치고 바꾼 것을 알린다.
-- 새 agent는 1단계(처음 읽는 독자)와 4단계(이전 판본과 비교)에만 부른다.
-- 단계마다 한 번씩만 도는 것이 기본이다.
-- 가볍게 다듬는 요청은 3단계와 4단계만 한다.
-
-## 개편 범위
-
-가이던스의 내용은 지키고 `blog-write`, agent, 둘을 잇는 방식을 새로 짠다. 내용은 실제 글을 써 보며 고친다.
+| 초안 | 반영한 것 |
+| --- | --- |
+| 문서 여덟 개. `blog-write`만 스킬에, 일곱 개는 `guidance/`에 | 절차는 스킬 안으로, `guidance/`에는 영구 기준 세 개만 |
+| `sentences` 하나에 말투와 AI 티 | 말투는 `voice`, AI 티는 스킬 안의 임시 목록 |
+| agent 넷 | 전용 agent 둘. 장면 찾기와 질감 대조는 스킬 안에서 새 세션에 맡김 |
+| 도입만 두세 안 | 전체 구조 세 안을 고른 뒤 도입 |
+| 질감은 편집 앞뒤를 비교 | 인터뷰 원문까지 셋을 비교 |
+| 내용 편집 뒤 늘 저자 확인 | 주제, 도입, 순서, 저자의 생각이 달라질 때만 확인 |
+| 한글 도식 제약, 유형을 섞지 않는 선, 말투 참고본의 기간이 빠짐 | `visuals`와 `voice`에 되살림 |

@@ -4,19 +4,19 @@
 
 **핵심:** 평소 일할 때 읽는 본문과, 그 본문이 왜 이렇게 됐는지 보여 주는 형성 자료를 가른다. 형성 자료는 그 본문 곁의 `_background/`에 둔다. 본문만 읽고도 기준을 맞게 적용할 수 있어야 한다.
 
-본문 자체를 어떤 파일로 구성하는지는 [CONTENT-POLICY](../context/CONTENT-POLICY.md)가, 진행 중인 일은 [THREADS](THREADS.md)가 맡는다.
+글의 자리와 열린 면·닫힌 면(`*.internal.md`) 경계는 [GUIDANCE-BOUNDARY](GUIDANCE-BOUNDARY.md)가, Project 본문 파일 구성은 [CONTENT-POLICY](../context/CONTENT-POLICY.md)가, 진행 중인 일은 [THREADS](THREADS.md)가 맡는다.
 
 ## 두는 곳과 두지 않는 곳
 
 | 대상 | 이유를 남기는 곳 |
 | --- | --- |
-| Project 본문(`context/project/`의 `common/`·`current/`·`guidance/`), `context/`의 공통 설명 | 그 본문 곁의 `_background/`, 여러 기준에 걸치면 [decisions](../context/project/decisions/README.md) |
-| `guides/`의 지침 | 그 지침 곁의 `guides/_background/<이름>/`, 여러 구조에 걸치면 [decisions](../context/project/decisions/README.md) |
-| skill·agent 정의, `context/`·`guides/`·`_threads/`의 구조 | [decisions](../context/project/decisions/README.md) |
+| Project 본문(`context/`의 `common/`·`current/`·`guidance/`), `context/`의 공통 설명 | 그 본문 곁의 `_background/`, 여러 기준에 걸치면 [decisions](../context/decisions/README.md) |
+| `guides/`의 지침 | 그 지침 곁의 `guides/_background/<이름>/`, 여러 구조에 걸치면 [decisions](../context/decisions/README.md) |
+| skill·agent 정의, `context/`·`guides/`·`_threads/`의 구조 | [decisions](../context/decisions/README.md) |
 | 사이트 계약과 구현(`site/`) | `site/decisions/` |
 | `_threads/`의 작업 단위 | `_background/`를 만들지 않는다. 지금 상태는 `current/`, 지난 경과는 `records/`가 맡는다 |
 
-지침의 이유가 이미 decisions 기록에 충분하면 `guides/_background/`에 같은 내용을 다시 만들지 않는다. [THREADS](THREADS.md)의 이유는 [2026-12-28 결정 기록](../context/project/decisions/2026-12-28-work-to-threads.md)에 있다.
+지침의 이유가 이미 decisions 기록에 충분하면 `guides/_background/`에 같은 내용을 다시 만들지 않는다. [THREADS](THREADS.md)의 이유는 [2026-12-28 결정 기록](../context/decisions/2026-12-28-work-to-threads.md)에 있다.
 
 어떤 기준에 `_background/`가 있고, 없는 기준의 이유는 어디에 있는지는 [적용 현황](_background/background/context.md#적용-현황)에 있다.
 
@@ -46,13 +46,13 @@
     └── evidence.md            판단을 가른 발화·관찰·출처의 원문
 ```
 
-폴더로 두지 않는 낱개 문서는 상위 폴더의 `_background/<문서 이름>/`에 같은 구성을 둔다. 예를 들어 `guidance/output-contracts.md`의 형성 자료는 `guidance/_background/output-contracts/`에 있다. README처럼 이름만으로 어느 문서인지 알기 어려우면 `guidance-readme`처럼 폴더 이름을 앞에 붙인다.
+폴더로 두지 않는 낱개 문서는 상위 폴더의 `_background/<문서 이름>/`에 같은 구성을 둔다. 예를 들어 `context/guidance/voice.md`의 형성 자료는 `context/guidance/_background/voice/`에 둔다. README처럼 이름만으로 어느 문서인지 알기 어려우면 `guidance-readme`처럼 폴더 이름을 앞에 붙인다.
 
 `README.md`와 `context.md`를 기본으로 두고, `records/`와 `evidence.md`는 담을 것이 있을 때 만든다. 빈 파일과 빈 폴더는 만들지 않는다.
 
 - **`README.md`:** "알고 싶은 것 → 읽을 곳"으로 안내한다. 파일 목록만 나열하지 않는다. 지난 기록에는 채택하지 않은 제안도 있으므로 지금 적용할 내용은 본문에서 찾게 한다.
 - **`context.md`:** 이루려는 것, 필요해진 문제, 지금 선택이 남은 이유, 중요한 방향 전환, 아직 열린 판단을 이어서 설명한다. 본문의 요약이나 기록 목록으로 대신하지 않는다.
-- **`records/`:** 결정마다 `<날짜>-<주제>.md` 하나를 둔다. 당시 문제와 조건, 견준 안, 정한 것과 까닭, 반영한 범위를 적는다. 모든 대화와 편집을 쌓지 않는다. 형식은 [decisions의 기록 형식](../context/project/decisions/README.md#무엇을-남기나)을 쓸 수 있다.
+- **`records/`:** 결정마다 `<날짜>-<주제>.md` 하나를 둔다. 당시 문제와 조건, 견준 안, 정한 것과 까닭, 반영한 범위를 적는다. 모든 대화와 편집을 쌓지 않는다. 형식은 [decisions의 기록 형식](../context/decisions/README.md#무엇을-남기나)을 쓸 수 있다.
 - **`evidence.md`:** 정확한 문구나 뉘앙스가 판단 근거면 링크만 두지 않고 최소 발췌를 남긴다. 시점과 확인 한계를 함께 적는다.
 
 기록은 새 결론에 맞춰 고치거나 지우지 않는다. 뒤집혔으면 상태와 대체한 기록의 링크만 붙인다. 파일을 옮겨 경로가 바뀐 링크를 고치거나, 잘못 옮긴 발췌를 원자료와 대조해 바로잡는 것은 괜찮다. 바로잡았으면 무엇을 고쳤는지 남긴다.
@@ -64,7 +64,7 @@
 기록이 무엇의 뜻을 주로 바꿨는지로 가른다. 함께 고친 파일 수로 가르지 않는다.
 
 - **그 기준의 `_background/records/`:** 기준이나 지침 하나의 의미나 적용 조건을 주로 바꾼 기록. skill·agent나 다른 기준의 문장을 함께 고쳤더라도 이 기준을 연결하기 위한 수정이었다면 여기에 둔다. 다른 기준에도 영향을 줬으면 한쪽에만 두고 다른 쪽 `context.md`에서 링크한다.
-- **[Project decisions](../context/project/decisions/README.md):** 여러 기준 사이의 책임 배치, skill·agent의 역할, `context/`·`guides/`·`_threads/`의 구조를 바꾼 기록.
+- **[Project decisions](../context/decisions/README.md):** 여러 기준 사이의 책임 배치, skill·agent의 역할, `context/`·`guides/`·`_threads/`의 구조를 바꾼 기록.
 - **단일 파일인 기준:** 기록이나 형성 자료가 생겼다는 이유만으로 폴더로 바꾸지 않아도 된다. 파일은 그대로 두고 상위 폴더의 `_background/<문서 이름>/`에 둘 수 있다. 본문을 폴더로 바꿀지는 [CONTENT-POLICY](../context/CONTENT-POLICY.md#파일-하나로-둔-본문)로 정한다. 어느 쪽이든 `_background/`를 처음 만들 때는 찾을 수 있는 원천으로 `context.md`를 쓰고, 채우지 못한 부분은 공백으로 밝힌다.
 
 2026-11-17 이전 기록은 본문을 고치지 않고 옮겨서 첫머리에 대상 본문 링크가 없다. 대상은 각 `_background/README.md`가 안내한다.

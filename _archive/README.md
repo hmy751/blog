@@ -13,9 +13,13 @@
 
 ## work-2026-12-28/
 
-2026-11-16부터 쓰던 `context/work/` 전체다. Spec·Ticket·기록 담당을 둔 작업 단위 구조와, 그 구조로 진행한 유일한 단위 `001-ai-workspace-adoption`이 들어 있다. 2026-12-28에 가벼운 `_threads/`로 바꾸며 옮겼다([결정 기록](../context/project/decisions/2026-12-28-work-to-threads.md)). 진행 중인 일의 규칙은 [THREADS 지침](../guides/THREADS.md)에 있다.
+2026-11-16부터 쓰던 `context/work/` 전체다. Spec·Ticket·기록 담당을 둔 작업 단위 구조와, 그 구조로 진행한 유일한 단위 `001-ai-workspace-adoption`이 들어 있다. 2026-12-28에 가벼운 `_threads/`로 바꾸며 옮겼다([결정 기록](../context/decisions/2026-12-28-work-to-threads.md)). 진행 중인 일의 규칙은 [THREADS 지침](../guides/THREADS.md)에 있다.
 
 옮기며 고친 것은 상대 링크의 대상뿐이다. `CLAUDE.md`는 자동으로 읽히지 않도록 `CLAUDE.archived.md`로 이름을 바꿨고, 이를 가리키던 symlink `AGENTS.md`는 없앴다.
+
+## guidance-2026-12-29/
+
+2026-12-29 글쓰기 하네스 개편 직전의 `context/project/guidance/` 전체다. 글쓰기 단계(`writing-stages/`), 결과 계약(`output-contracts.md`), 글 유형(`article-types/`), 여섯 렌즈(`lenses/`), 레퍼런스 사용(`reference-use/`), 발행 전 확인(`prepublish-check.md`)과 각 형성 자료(`_background/`)가 들어 있다. 영구 원고 기준 세 가지(`voice`, `visuals`, `publish`)만 [현재 guidance](../context/guidance/INDEX.md)에 남기고 절차와 임시 가드레일을 [blog-write](../.agents/skills/blog-write/SKILL.md)로 옮기며 통째로 보관했다. 이전 판본의 색인은 [guidance-2026-12-29/README.md](guidance-2026-12-29/README.md)에 있다.
 
 ## harness/
 
@@ -25,6 +29,7 @@
 | --- | --- |
 | `2026-11-17-blog-write-round-loop/` | `blog-write` 1판과 상세 네 개, 내린 agent 셋(`blog-structure-critic`, `blog-shaping-editor`, `blog-tone-critic`)의 Claude·Codex 정의 |
 | `2026-12-28-work-to-threads/` | Work에 기록하고(`record-work`), 새 단위를 만들고(`create-context-workspace`), 쓰기 전에 논의하던(`work-discussion`) skill과 그 공통 문서(`shared/`) |
+| `2026-12-29-writing-harness-overhaul/` | 2026-12-29 개편 전 `blog-write` 2판(회차 구조)과 내린 agent 다섯 개(`blog-harness-observer`, `blog-improvement-reviewer`, `blog-material-partner`, `blog-source-collector`, `blog-texture-keeper`)의 Claude·Codex 정의 |
 
 ## editorial-2026-11-17/
 

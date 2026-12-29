@@ -9,14 +9,14 @@
 - 사용자가 이어서 하자고 하거나, 여러 세션에 걸칠 일이 시작되면 연다. 글 한 편, 주제 탐색, 하네스 개선, 사이트 기능이 보기이며 종류를 고정하지 않는다.
 - 같은 목표는 같은 단위에서 잇는다. 세션이 바뀌었다고 새로 열지 않는다. 곁가지가 따로 여러 세션 이어지면 새 단위로 열고, 원래 단위에는 링크 한 줄만 둔다.
 - 한 세션에 끝나는 일이나 맥락이 자명한 작은 수정은 열지 않는다.
-- 아직 시작하지 않은 글감과 발행 계획은 `content/backlog/`에, 계속되는 발행 현황은 [현재 발행 현황](../context/project/current/publishing.md)에 둔다.
+- 아직 시작하지 않은 글감과 발행 계획은 `content/backlog/`에, 계속되는 발행 현황은 [현재 발행 현황](../context/current/publishing.md)에 둔다.
 
 ## 결론은 원래 자리로 보낸다
 
 | 나온 것 | 갈 자리 |
 | --- | --- |
 | 원고 | `content/drafts/`, 발행하면 `content/posts/` |
-| 글쓰기 기준, 블로그의 목적·독자·공개 원칙 | `context/project/`의 해당 본문. [관리 계약](../context/project/MAINTENANCE.md)을 따른다 |
+| 글쓰기 기준, 블로그의 목적·독자·공개 원칙 | `context/`의 해당 본문. [관리 계약](../context/MAINTENANCE.md)을 따른다 |
 | skill·agent, 저장소 운영 방식 | 해당 정의, `guides/`, root `CLAUDE.md` |
 | 사이트 코드와 계약 | `site/` |
 | 확정된 결론이 왜 그렇게 됐는지 | [BACKGROUND](BACKGROUND.md)가 정한 `_background/`나 decisions |
@@ -52,7 +52,7 @@ _threads/NNN-<영어 이름>/
 
 `current/`와 `records/`는 "다음 세션이 이것을 지금 그대로 믿고 움직여도 되나?"로 가른다. 그렇다면 `current/`, "그때 그랬다"라면 `records/`다. `current/`에는 지금 살아 있는 비교표처럼 고쳐 쓰는 문서를 더 둘 수 있다.
 
-글을 쓰는 단위에서 쓰기 전 합의, 구성안, 회차 기록을 각각 어디에 두는지는 [blog-write의 「작업 단위에 남긴다」](../.claude/skills/blog-write/SKILL.md#작업-단위에-남긴다)가 정한다.
+글을 쓰는 단위에서는 기본 파일 외에 장면 재료(`source/scenes.md`), 인터뷰 정리(`source/interview.md`), 현재 글 설계(`current/article-design.md`), 회차 초고·검토 기록(`records/YYYY-MM-DD-draft-v0.md` 등)을 두고, 구체적인 쓰기와 갱신 시점은 [blog-write](../.agents/skills/blog-write/SKILL.md)가 정한다.
 
 ### recover.md는 읽을 길만 안내한다
 
@@ -73,7 +73,7 @@ _threads/NNN-<영어 이름>/
 - 판단을 가른 사용자 발화와 검토 보고는 요약하지 않고 원문으로 남긴다. 대화가 압축돼 원문이 보이지 않으면 요약으로 대신하지 말고 세션 기록에서 찾는다.
 - 모든 대화와 편집을 남기지는 않는다. 나중에 판단을 다시 볼 때 필요한 것을 남긴다.
 
-이 저장소는 공개다. 단위의 문서에는 로컬 절대 경로, 세션 파일 이름, 개인 정보, 공개하면 안 되는 원천의 원문을 넣지 않는다. 저장소 안은 상대 경로로, 바깥 자료는 저장소 이름과 그 안의 경로나 커밋으로 가리킨다. 원천의 공개 범위는 [공개 경계](../context/project/common/public-boundary/INDEX.md)를 따른다.
+이 저장소는 공개다. 단위의 문서에는 로컬 절대 경로, 세션 파일 이름, 개인 정보, 공개하면 안 되는 원천의 원문을 넣지 않는다. 저장소 안은 상대 경로로, 바깥 자료는 저장소 이름과 그 안의 경로나 커밋으로 가리킨다. 원천의 공개 범위는 [공개 경계](../context/common/public-boundary/INDEX.md)를 따른다.
 
 ## 열기, 이어 가기, 닫기
 
@@ -82,6 +82,6 @@ _threads/NNN-<영어 이름>/
 3. **남기기:** 작업하던 세션이 직접 고친다. 방향이 바뀌거나, 결론이 나거나, 대화를 마칠 때 `state.md`를 맞춘다. 매 응답마다 고치지 않는다.
 4. **닫기:** 결론이 모두 원래 자리로 갔고, 남은 열린 판단이 없거나 다른 단위로 넘어갔는지 확인한다. 단위 README와 `_threads/README.md`의 상태를 `완료`로 바꾸고 결과가 간 곳을 적는다. 닫은 단위는 고치지 않고, 후속 일은 새 단위를 열어 앞 단위를 가리킨다.
 
-커밋은 사용자가 청할 때 하고 [root guide](../CLAUDE.md#커밋-메시지-규칙)의 규칙을 따른다.
+커밋은 사용자가 청할 때 하고 [root guide](../CLAUDE.md#어디서든-지킬-것)의 규칙을 따른다.
 
-이 구성을 고른 이유는 [2026-12-28 결정 기록](../context/project/decisions/2026-12-28-work-to-threads.md)에 있다. 이 지침의 뜻을 바꿀 때 읽는다.
+이 구성을 고른 이유는 [2026-12-28 결정 기록](../context/decisions/2026-12-28-work-to-threads.md)에 있다. 이 지침의 뜻을 바꿀 때 읽는다.

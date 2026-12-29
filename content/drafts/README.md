@@ -5,7 +5,7 @@
 ## 승격 기준
 
 - `date: TBD`를 실제 발행일로 바꾼다.
-- frontmatter와 파일명은 [prepublish-check.md](../../context/project/guidance/prepublish-check.md)의 Draft -> Post 승격 기준을 따른다.
-- `node scripts/blog-prepublish-check.mjs`를 통과한다.
-- 현재 원고에 남은 blocker가 없다. 회차와 발행 전 점검은 [blog-write](../../.claude/skills/blog-write/SKILL.md)를 따른다.
+- frontmatter와 파일명, 남은 편집 주석 정리는 [publish.md](../../context/guidance/publish.md)의 발행 기준을 따른다.
+- `node scripts/blog-prepublish-check.mjs --mode=publish`를 통과한다.
+- 현재 원고에 남은 blocker가 없다. 편집·발행 흐름은 [blog-write](../../.agents/skills/blog-write/SKILL.md)를 따른다.
 - 최종 발행 여부를 사용자가 결정한다.
