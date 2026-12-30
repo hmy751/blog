@@ -23,7 +23,7 @@
 | `site/decisions/` | 사이트 구현과 사이트 전용 하네스 변경 기록 |
 | `.claude/` | Claude Code용 agent 등록 파일과 훅, `.agents/skills/`를 가리키는 skill symlink |
 | `.codex/` | Codex용 agent 등록 파일 |
-| `.agents/` | 글쓰기 skill, writing agent, 하네스와 운영 지침을 관리하는 시스템 메인테이너(`@blog-system-maintainer`)의 정본 |
+| `.agents/` | 글쓰기 skill, writing agent, 하네스와 운영 지침을 관리하는 시스템 메인테이너(`@system-maintainer`)의 정본 |
 | `scripts/` | 글쓰기 운영 보조 스크립트 |
 
 기존 Gatsby 프로젝트와 그 안의 과거 글은 `../blog-archive-2026-05-01-gatsby/`에 보존했다. Gatsby 프로젝트의 글은 새 blog로 가져오지 않고, 실제 발행 중인 글 소스만 `content/posts/`로 가져왔다.

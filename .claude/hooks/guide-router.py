@@ -22,11 +22,11 @@ ALWAYS_ASK = {
 }
 # 읽으면 판단이 오염되는 에이전트가 열 수 없는 경로와 까닭. 한 번 상기가 아니라 시도할 때마다 막는다
 AGENT_BLOCKED_GLOBS = {
-    "blog-design-advisor": (
+    "write-design-advisor": (
         ["context/**", ".agents/skills/**"],
         "설계 조언자는 블로그 규칙·평가지를 읽지 않고 넘겨받은 재료만으로 판단합니다",
     ),
-    "blog-first-reader": (
+    "write-first-reader": (
         ["context/**", "_threads/**", ".agents/skills/**"],
         "첫 독자는 지정된 원고 하나만 읽습니다",
     ),

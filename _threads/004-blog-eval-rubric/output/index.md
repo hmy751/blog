@@ -7,7 +7,7 @@
 | 최상위 기준·바닥선 | [north-star](../../../context/common/north-star.md) | 바닥선, 관심·납득·인상의 최상위 기준, 규칙이 부딪칠 때의 우선순위. `blog.md`와 `blog-eval`에 나뉘어 있던 것을 독립한 정본으로 세웠다 |
 | 조립식 평가지 스킬 | [blog-eval](../../../.agents/skills/blog-eval/SKILL.md) | 원고를 고치지 않고 층별로 진단한다. `.claude/skills/blog-eval`은 이 정본의 symlink다 |
 | Tier 0 정량 계기판 | [blog-eval-telemetry.mjs](../../../scripts/blog-eval-telemetry.mjs) | 합불 판정 없이 산문 호흡·구조·실물 비중·주석을 출력하는 참고 계기판 |
-| 일급 에이전트 셋 | [@blog-design-advisor](../../../.agents/agents/blog-design-advisor.md), [@blog-first-reader](../../../.agents/agents/blog-first-reader.md), [@blog-evidence-checker](../../../.agents/agents/blog-evidence-checker.md) | 부르는 약속과 맡은 쪽의 방법을 `.agents/agents/`에 나란히 두었다. 설계 조언자는 규칙 문서 없이 재료만으로 제안과 반론을 낸다 |
+| 일급 에이전트 셋 | [@blog-design-advisor](../../../.agents/agents/write-design-advisor.md), [@blog-first-reader](../../../.agents/agents/write-first-reader.md), [@blog-evidence-checker](../../../.agents/agents/write-evidence-checker.md) | 부르는 약속과 맡은 쪽의 방법을 `.agents/agents/`에 나란히 두었다. 설계 조언자는 규칙 문서 없이 재료만으로 제안과 반론을 낸다 |
 | 영구 기준·흐름 교정 | [voice](../../../context/guidance/voice.md), [visuals](../../../context/guidance/visuals.md), [blog-write](../../../.agents/skills/blog-write/SKILL.md) | 10% 감량·횟수 제한 폐기, 개발 용어 오탐 방지, `Allowed, Not Required`, 제작 해명문 금지, 단일 세계 연쇄 심화형 |
 | 운영 지침 | [CONTEXT](../../../guides/CONTEXT.md), [GUIDANCE-BOUNDARY](../../../guides/GUIDANCE-BOUNDARY.md), [CLAUDE.md](../../../CLAUDE.md) | `context/` 본문을 다루는 다섯 문서를 하나로 합쳤고, 독립된 에이전트로 둘 기준과 격리 경계를 적었다. 진입표는 15행이다 |
 | 훅 | `.claude/hooks/guide-router.py` | 에이전트 닫힌 면 인식, 설계 조언자·첫 독자의 금지 열람 차단, 보정 답안지는 늘 한 번 묻기 |

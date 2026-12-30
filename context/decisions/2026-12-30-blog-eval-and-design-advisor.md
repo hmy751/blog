@@ -67,7 +67,7 @@ AI는 기존 경계를 지키면서 겹치거나 숨은 곳만 고치는 안으�
 
 ### 2. 설계 단계에 규칙 없는 역량 증폭 조언자 `@blog-design-advisor`를 둔다
 
-- `blog-write` 설계 단계에서 뼈대를 스케치한 뒤 저자에게 보이기 전에 독립 조언자를 부른다([열린 약속](../../.agents/agents/blog-design-advisor.md)).
+- `blog-write` 설계 단계에서 뼈대를 스케치한 뒤 저자에게 보이기 전에 독립 조언자를 부른다([열린 약속](../../.agents/agents/write-design-advisor.md)).
 - **핵심 분리:** 조언자는 `north-star.md`, `voice.md`, `visuals.md`, `blog-eval`, 문장 가드레일을 **읽지 않는다.** 재료(`scenes`, `interview`)만으로 먼저 "나라면 이 글을 어떻게 쓸지"를 잡은 뒤 설계 스케치와 대조해, 2~4개의 날카로운 자극(무대 좁히기, 반대 시선, 비자명한 입구, 빠진 근거·비용 질문)과 대안 뼈대만 제시한다.
 - 새 세션에 맡기고, 가능하면 작성자와 다른 모델 계열을 쓴다.
 - **2차에서 일급 에이전트로 올렸다.** 1차에서는 `blog-write/references/`의 `design-advice` 문서 한 쌍이었다. 다른 두 판단자와 이름을 맞춰 어디서든 찾고 단독으로도 부를 수 있게 했다.
@@ -108,9 +108,9 @@ AI는 기존 경계를 지키면서 겹치거나 숨은 곳만 고치는 안으�
 
 | 에이전트 | 독립시킨 까닭 |
 | --- | --- |
-| [@blog-design-advisor](../../.agents/agents/blog-design-advisor.md) | 글쓰기 규칙을 모르는 눈으로 설계를 넓힌다 |
-| [@blog-first-reader](../../.agents/agents/blog-first-reader.md) | 아무 맥락 없이 원고만 읽는다 |
-| [@blog-evidence-checker](../../.agents/agents/blog-evidence-checker.md) | 원천과 대조한 사실과 공개 경계만 보고한다 |
+| [@blog-design-advisor](../../.agents/agents/write-design-advisor.md) | 글쓰기 규칙을 모르는 눈으로 설계를 넓힌다 |
+| [@blog-first-reader](../../.agents/agents/write-first-reader.md) | 아무 맥락 없이 원고만 읽는다 |
+| [@blog-evidence-checker](../../.agents/agents/write-evidence-checker.md) | 원천과 대조한 사실과 공개 경계만 보고한다 |
 
 - 에이전트마다 부르는 쪽이 읽는 열린 약속(`<이름>.md`)과 맡은 쪽만 읽는 닫힌 본문(`<이름>.internal.md`)을 같은 폴더에 나란히 둔다. 중간 폴더 `reference/`는 없앤다. `publish.md`에 있던 사실 대조의 약속도 이리로 옮긴다.
 - `scene-collect`와 `texture-check`는 `blog-write`의 중간 산출물만 다루므로 그 스킬 안에 둔다.

@@ -6,6 +6,8 @@ scope: 저장소 관리 전담 에이전트(`@blog-system-maintainer`), `guides/
 
 # 시스템 관리를 전담 에이전트에 맡기고 운영 지침에 닫힌 면을 둔다
 
+> **이름이 바뀜 (2026-12-30):** 이 기록의 `@blog-system-maintainer`는 지금 `@system-maintainer`다. → [보충: 에이전트 이름 정리](#보충-에이전트-이름-정리)
+
 ## 배경
 
 같은 날 [앞선 결정](2026-12-30-blog-eval-and-design-advisor.md)으로 `guides/`는 저장소의 운영 규약을, `context/`는 블로그 맥락을 맡게 됐고, 글쓰기를 돕는 일급 에이전트 셋이 열린 약속과 닫힌 본문의 쌍으로 놓였다. 그 구조를 본 사용자가 `guides/`도 시스템을 관리하는 규칙이므로 같은 방식으로 가르고, 관리하는 일 자체를 에이전트에 맡기자고 했다.
@@ -23,7 +25,7 @@ scope: 저장소 관리 전담 에이전트(`@blog-system-maintainer`), `guides/
 
 ### 2. 일급 에이전트 `@blog-system-maintainer`를 둔다
 
-- 하네스와 운영 계층을 직접 설계하고 고치고 점검한다. 맡는 범위, 넘길 것, 금지선은 [열린 약속](../../.agents/agents/blog-system-maintainer.md)이 정한다.
+- 하네스와 운영 계층을 직접 설계하고 고치고 점검한다. 맡는 범위, 넘길 것, 금지선은 [열린 약속](../../.agents/agents/system-maintainer.md)이 정한다.
 - **주로 Opus(`high`)로 실행한다.** Claude Code 정의에는 `model: opus`와 `effort: high`를 적고, Codex에서는 `high` 추론으로 수행한다.
 - 앞의 세 에이전트는 보고만 하지만 이 에이전트는 파일을 고친다. 그래서 쓰기 도구를 주고, 대신 블로그의 뜻을 바꾸는 일과 커밋은 사용자에게 남긴다.
 
@@ -70,3 +72,22 @@ AI 설계 항목은 사용자가 하나씩 확인한 것이 아니다. 견준 �
 - **실제 위임 한 번:** 다음 하네스 수정을 `@blog-system-maintainer`에 맡겨, 열린 약속만으로 요청이 충분히 전달되고 보고만으로 Main이 커밋 여부를 물을 수 있는지 본다.
 - **작은 수정의 부담:** 위임 경로에 `context/**`가 들어 있어 발행 뒤 `context/current/publishing.md`에 한 줄을 더할 때도 훅이 위임을 권한다. 번거로움이 되풀이되면 경로를 좁힌다.
 - **열린 면의 충분함:** 지침을 적용하기만 하는 세션이 닫힌 면을 자꾸 열게 되면, 필요한 내용을 열린 면으로 옮긴다.
+
+## 보충: 에이전트 이름 정리
+
+이 결정을 반영한 같은 날, 일급 에이전트 넷의 이름을 바꿨다. 이름이 모두 `blog-`로 시작해 서로 잘 구분되지 않는다고 사용자가 짚었기 때문이다. 공통 접두사를 떼고, 글쓰기를 돕는 셋에는 `write-`를 붙였다. 맡는 일, 약속, 권한은 바뀌지 않았다.
+
+| 옛 이름 | 지금 이름 | Codex 이름 |
+| --- | --- | --- |
+| `blog-design-advisor` | [`write-design-advisor`](../../.agents/agents/write-design-advisor.md) | `write_design_advisor` |
+| `blog-first-reader` | [`write-first-reader`](../../.agents/agents/write-first-reader.md) | `write_first_reader` |
+| `blog-evidence-checker` | [`write-evidence-checker`](../../.agents/agents/write-evidence-checker.md) | `write_evidence_checker` |
+| `blog-system-maintainer` | [`system-maintainer`](../../.agents/agents/system-maintainer.md) | `system_maintainer` |
+
+사용자 발화 원문이다.
+
+> "그리고 하나 엥전트 이름이 다 앞에 blog 니까 잘 구분이 안돼 blog 빼고 그리고 글 관련이면 뭐 write 를 접두사로 두던가 하자"
+
+`blog-`를 떼는 것은 사용자가 정했고, `write-` 접두사는 사용자가 방향으로 제안했다. 위 대응표와 스킬 이름(`blog-write`, `blog-eval`)을 그대로 두는 것은 Main이 구체화한 안이다.
+
+이 보충 앞의 본문과 다른 지난 기록에는 옛 이름을 그대로 두고 링크 대상만 새 파일로 고쳤다.

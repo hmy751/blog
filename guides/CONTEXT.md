@@ -28,7 +28,7 @@
 
 ## 고치는 일은 맡긴다
 
-- 본문을 새로 쓰거나 개편하거나 옮기는 일은 직접 하지 않고 `@blog-system-maintainer`에게 맡긴다. 넘길 것과 돌려받을 것은 [blog-system-maintainer](../.agents/agents/blog-system-maintainer.md)에 있다.
+- 본문을 새로 쓰거나 개편하거나 옮기는 일은 직접 하지 않고 `@system-maintainer`에게 맡긴다. 넘길 것과 돌려받을 것은 [system-maintainer](../.agents/agents/system-maintainer.md)에 있다.
 - 여러 작업에 계속 영향을 줄 변화가 분명해지면 작업 단위가 닫히기를 기다리지 않고 바로 맡긴다.
 - 글을 발행했거나 멈춘 원고가 옮겨졌으면 [현재 발행 현황](../context/current/publishing.md)을 맞춘다. 발행 흐름에서 그 사실만 고치는 일은 [발행 기준](../context/guidance/publish.md)대로 그 세션이 한다.
 

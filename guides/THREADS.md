@@ -22,6 +22,6 @@
 
 ## 단위를 꾸리는 일은 맡길 수 있다
 
-새 단위를 열고 닫는 일, 다른 단위로 넘기는 일, 구조 점검은 `@blog-system-maintainer`에게 맡길 수 있다. 넘길 것과 돌려받을 것은 [blog-system-maintainer](../.agents/agents/blog-system-maintainer.md)에 있다. 글쓰기 흐름처럼 작업하던 세션이 직접 열거나 닫으면 그 세션이 이 일을 맡은 쪽이므로 상세 규칙까지 읽고 따른다.
+새 단위를 열고 닫는 일, 다른 단위로 넘기는 일, 구조 점검은 `@system-maintainer`에게 맡길 수 있다. 넘길 것과 돌려받을 것은 [system-maintainer](../.agents/agents/system-maintainer.md)에 있다. 글쓰기 흐름처럼 작업하던 세션이 직접 열거나 닫으면 그 세션이 이 일을 맡은 쪽이므로 상세 규칙까지 읽고 따른다.
 
 이 구성을 고른 이유는 [2026-12-28 결정 기록](../context/decisions/2026-12-28-work-to-threads.md)에 있다. 이 지침의 뜻을 바꿀 때 읽는다.

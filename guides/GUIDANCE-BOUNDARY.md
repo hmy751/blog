@@ -30,4 +30,4 @@
 
 ## 시스템을 바꾸는 일은 맡긴다
 
-지침·스킬·에이전트·훅을 새로 만들거나 나누거나 옮기는 일, 진입 지침(`CLAUDE.md`)과 경계를 고치고 점검하는 일은 직접 하지 않고 `@blog-system-maintainer`에게 맡긴다. 넘길 것과 돌려받을 것은 [blog-system-maintainer](../.agents/agents/blog-system-maintainer.md)에 있다.
+지침·스킬·에이전트·훅을 새로 만들거나 나누거나 옮기는 일, 진입 지침(`CLAUDE.md`)과 경계를 고치고 점검하는 일은 직접 하지 않고 `@system-maintainer`에게 맡긴다. 넘길 것과 돌려받을 것은 [system-maintainer](../.agents/agents/system-maintainer.md)에 있다.

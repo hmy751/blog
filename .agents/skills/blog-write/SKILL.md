@@ -36,14 +36,14 @@ description: 블로그 repo에서 새 글을 시작하거나, 초안·발행 글
 | 맡길 일 | 여는 문서 | 부르는 자리 |
 | --- | --- | --- |
 | 실제 장면 찾기 | [scene-collect](references/scene-collect.md) | 인터뷰에서 묻기 전 |
-| 뼈대 조언 | `@blog-design-advisor` ([약속](../../agents/blog-design-advisor.md)) | 설계에서 뼈대를 스케치한 뒤, 저자에게 보이기 전. 부르는 조건은 약속에 있다 |
-| 첫 독자로 읽기 | `@blog-first-reader` ([약속](../../agents/blog-first-reader.md)) | 편집 1층 |
+| 뼈대 조언 | `@write-design-advisor` ([약속](../../agents/write-design-advisor.md)) | 설계에서 뼈대를 스케치한 뒤, 저자에게 보이기 전. 부르는 조건은 약속에 있다 |
+| 첫 독자로 읽기 | `@write-first-reader` ([약속](../../agents/write-first-reader.md)) | 편집 1층 |
 | 깎인 질감 대조 | [texture-check](references/texture-check.md) | 편집 4층 |
 
 - 대화를 통째로 물려주는 fork로 부르지 않는다. 에이전트(`@`)에는 약속에 적힌 「넘길 것」만 주고, 나머지에는 열린 문서의 경로도 함께 준다.
 - 한 자리에서 한 번 부른다. 통과할 때까지 되풀이하지 않는다. 하려는 말이나 절의 순서가 바뀌었을 때만 첫 독자를 새로 한 번 더 부른다.
 - 새 세션을 열 수 없는 환경이면 직접 하고, 새 눈으로 보지 못했다고 저자에게 밝힌다.
-- 발행 전 사실 대조는 발행 단계에서 `@blog-evidence-checker` ([약속](../../agents/blog-evidence-checker.md))에 맡긴다.
+- 발행 전 사실 대조는 발행 단계에서 `@write-evidence-checker` ([약속](../../agents/write-evidence-checker.md))에 맡긴다.
 
 편집 4층을 마치고 저자에게 넘기기 전에 원고 전체의 상태를 한 번에 보고 싶으면 [blog-eval](../blog-eval/SKILL.md)로 종합 진단을 할 수 있다. 꼭 거칠 단계는 아니며, 진단 결과를 저자의 수락으로 적지 않는다.
 

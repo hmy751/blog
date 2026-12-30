@@ -1,6 +1,6 @@
 # 4종 블라인드 캘리브레이션 및 `design-advisor` 스모크 테스트 기록
 
-2026-12-30에 조립식 독립 평가지([blog-eval](../../../.agents/skills/blog-eval/SKILL.md))와 설계 단계 조언자([design-advice](../../../.agents/agents/blog-design-advisor.md))를 실제 원고와 파일럿 재료에 블라인드 조건으로 시험한 채점 기록이다.
+2026-12-30에 조립식 독립 평가지([blog-eval](../../../.agents/skills/blog-eval/SKILL.md))와 설계 단계 조언자([design-advice](../../../.agents/agents/write-design-advisor.md))를 실제 원고와 파일럿 재료에 블라인드 조건으로 시험한 채점 기록이다.
 
 - **격리 조건:** 각 평가 세션에는 보정 답안, 기대 판정, 과거 조사 Shard 보고서를 넘기지 않았다. 파일럿 원고와 시금석 원고의 사본은 평가자가 원문과 본문 이미지를 직접 읽고 대조하게 했다.
 - **공개 경계 처리:** 묶음 4의 원고 나(`.cache/pilot-independent-review/draft-edited.md`, git 제외)와 스모크 테스트 재료(`.cache/pilot-independent-review/`)는 공개 여부가 확정되지 않았으므로, 이 기록에는 본문 장문 인용 대신 구조·판정 결과만 남긴다.

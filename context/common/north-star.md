@@ -79,10 +79,10 @@
 | --- | --- | --- |
 | 인터뷰 | [blog-write](../../.agents/skills/blog-write/SKILL.md) | 세 축의 재료를 모은다. 막힌 장면, 고르고 버린 이유, 바뀐 생각을 저자의 말로 받는다. 여기서 비면 뒤 단계의 문장으로 채워지지 않는다 |
 | 설계 | blog-write | 한 문제 세계로 좁히고, 가리면 속이 비는 사건을 여기서 바꾼다 |
-| 설계의 조언 | [@blog-design-advisor](../../.agents/agents/blog-design-advisor.md) | 이 문서와 글쓰기 규칙을 읽지 않은 채 재료만 보고 관심과 납득을 키울 각도와 반론을 낸다. 규칙에 맞추는 일은 받은 쪽이 한다 |
+| 설계의 조언 | [@write-design-advisor](../../.agents/agents/write-design-advisor.md) | 이 문서와 글쓰기 규칙을 읽지 않은 채 재료만 보고 관심과 납득을 키울 각도와 반론을 낸다. 규칙에 맞추는 일은 받은 쪽이 한다 |
 | 초고·편집 | blog-write | 세 축으로 고치고, 규칙이 부딪치면 3절의 다섯 원칙으로 정한다 |
-| 편집의 첫 읽기 | [@blog-first-reader](../../.agents/agents/blog-first-reader.md) | 이 문서를 포함한 아무 맥락 없이 원고만 읽고, 무엇이 읽히고 어디서 막히는지 실제로 재 준다 |
-| 발행 | [@blog-evidence-checker](../../.agents/agents/blog-evidence-checker.md) | 1절의 사실과 공개 경계를 원천과 대조한다. 글의 매력은 판정하지 않는다 |
+| 편집의 첫 읽기 | [@write-first-reader](../../.agents/agents/write-first-reader.md) | 이 문서를 포함한 아무 맥락 없이 원고만 읽고, 무엇이 읽히고 어디서 막히는지 실제로 재 준다 |
+| 발행 | [@write-evidence-checker](../../.agents/agents/write-evidence-checker.md) | 1절의 사실과 공개 경계를 원천과 대조한다. 글의 매력은 판정하지 않는다 |
 | 따로 진단할 때 | [blog-eval](../../.agents/skills/blog-eval/SKILL.md) | 1~3절을 글감·장면, 흐름·구조, 생각·인상, 문장·자료의 네 층 계기판으로 옮겨 진단한다. 고치지 않는다 |
 
 규칙을 모르는 두 주체에게는 이 문서를 넘기거나 요청 문장에 요약해 넣지 않는다. 기준을 알려 주면 재료가 아니라 기준에 맞는 답이 돌아온다. 어느 주체의 통과도 저자의 수락을 대신하지 않는다.

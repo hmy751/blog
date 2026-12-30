@@ -1,6 +1,6 @@
 # 시스템 관리
 
-`@blog-system-maintainer`에게 맡기고 결과를 받아 쓰는 약속이다. 고치고 점검하는 방법은 그 에이전트의 정의가 갖고 있으므로, 부르는 쪽은 이 문서까지만 읽는다.
+`@system-maintainer`에게 맡기고 결과를 받아 쓰는 약속이다. 고치고 점검하는 방법은 그 에이전트의 정의가 갖고 있으므로, 부르는 쪽은 이 문서까지만 읽는다.
 
 - **맡는 것:** 이 저장소의 하네스와 운영 계층을 직접 설계하고 고치고 맞추고 점검한다. 원고 집필(`content/posts/`, `content/drafts/`)과 사이트 앱 구현(`site/`)은 맡지 않는다.
 
@@ -14,9 +14,9 @@
 - **여기로 오는 때:** Main이 위 대상을 직접 고치려 할 때 대신 맡긴다. 고치지 않고 서로 맞는지만 점검할 때도 부를 수 있다.
   - 글을 쓰는 동안 `_threads/`의 `state.md`, `source/`, `records/`를 갱신하는 일은 맡기지 않고 작업하던 세션이 직접 한다.
 - **맡는 쪽:** **주로 Opus(`high`)로 실행한다.**
-  - Claude Code는 `@blog-system-maintainer`, T3 Code 위임은 Claude Opus `high`, Codex는 `blog_system_maintainer` `high`로 부른다.
+  - Claude Code는 `@system-maintainer`, T3 Code 위임은 Claude Opus `high`, Codex는 `system_maintainer` `high`로 부른다.
   - 환경상 Opus를 쓸 수 없으면 다른 상위 추론 모델로 대신할 수 있다.
-  - T3 Code 위임처럼 에이전트 정의가 적용되지 않는 세션이면 `.claude/agents/blog-system-maintainer.md`를 먼저 읽고 따르라고 요청에 적는다.
+  - T3 Code 위임처럼 에이전트 정의가 적용되지 않는 세션이면 `.claude/agents/system-maintainer.md`를 먼저 읽고 따르라고 요청에 적는다.
 - **넘길 것:** 바꾸려는 목표와 범위, 사용자가 확정한 결정과 발화 원문(있으면 요약하지 않고 그대로), 건드리지 말아야 할 파일과 영역.
 - **넘기지 않을 것:** 확정되지 않은 추측을 사용자 결정처럼 적지 않는다. Main의 제안이면 제안이라고 적는다. 섞이면 결정 기록에 사용자가 하지 않은 말이 남는다.
 - **하면 안 되는 것:**
@@ -30,4 +30,4 @@
   - 확인하지 못한 항목
 - **받은 뒤:** Main은 결과와 열린 판단을 확인한다. 사용자 결정이 필요한 항목은 사용자에게 확인하고, 그다음 커밋할지 묻는다.
 
-`@blog-system-maintainer`를 부를 수 없는 환경이면 Main이 관할 지침을 읽고 직접 고치되, 직접 고쳤다고 사용자에게 밝힌다.
+`@system-maintainer`를 부를 수 없는 환경이면 Main이 관할 지침을 읽고 직접 고치되, 직접 고쳤다고 사용자에게 밝힌다.

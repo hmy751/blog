@@ -69,7 +69,7 @@
 
 발화 뒤의 링크는 원문이 있는 기록이다. "있음"은 같은 결함을 찾는 질문이나 점검 항목이 있다는 뜻이고, "부분"은 규칙만 있거나 다른 단계에서만 묻는다는 뜻이다. "없음"은 대응하는 질문을 찾지 못했다는 뜻이다.
 
-현행 질문의 출처는 [편집](../../../.agents/skills/blog-write/references/edit.internal.md), [문장 목록(sentences)](../../../.agents/skills/blog-write/references/sentences.internal.md), [설계](../../../.agents/skills/blog-write/references/design.internal.md), [인터뷰](../../../.agents/skills/blog-write/references/interview.internal.md), [초고](../../../.agents/skills/blog-write/references/draft.internal.md), [질감 대조](../../../.agents/skills/blog-write/references/texture-check.internal.md), [첫 독자](../../../.agents/agents/blog-first-reader.internal.md), [voice](../../../context/guidance/voice.md), [visuals](../../../context/guidance/visuals.md), [발행](../../../context/guidance/publish.md)이다.
+현행 질문의 출처는 [편집](../../../.agents/skills/blog-write/references/edit.internal.md), [문장 목록(sentences)](../../../.agents/skills/blog-write/references/sentences.internal.md), [설계](../../../.agents/skills/blog-write/references/design.internal.md), [인터뷰](../../../.agents/skills/blog-write/references/interview.internal.md), [초고](../../../.agents/skills/blog-write/references/draft.internal.md), [질감 대조](../../../.agents/skills/blog-write/references/texture-check.internal.md), [첫 독자](../../../.agents/agents/write-first-reader.internal.md), [voice](../../../context/guidance/voice.md), [visuals](../../../context/guidance/visuals.md), [발행](../../../context/guidance/publish.md)이다.
 
 ### 가. 목소리와 톤
 

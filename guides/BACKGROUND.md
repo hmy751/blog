@@ -34,6 +34,6 @@
 
 ## 쓰고 고치는 일은 맡긴다
 
-`_background/`와 결정 기록을 새로 쓰거나 고치는 일, 이미 정한 기준의 뜻을 바꾸거나 되돌리는 일은 직접 하지 않고 `@blog-system-maintainer`에게 맡긴다. 넘길 것과 돌려받을 것은 [blog-system-maintainer](../.agents/agents/blog-system-maintainer.md)에 있다. 조건이나 예외를 줄이는 것도 뜻을 바꾸는 일이다.
+`_background/`와 결정 기록을 새로 쓰거나 고치는 일, 이미 정한 기준의 뜻을 바꾸거나 되돌리는 일은 직접 하지 않고 `@system-maintainer`에게 맡긴다. 넘길 것과 돌려받을 것은 [system-maintainer](../.agents/agents/system-maintainer.md)에 있다. 조건이나 예외를 줄이는 것도 뜻을 바꾸는 일이다.
 
 이 지침이 왜 이런 모양인지는 [이 지침과 CONTEXT의 형성 자료](_background/background/README.md)에 있다. 이 지침의 뜻을 바꿀 때 읽는다.
