@@ -36,6 +36,14 @@
 
 그래서 읽기, 선별, 구성, 갱신을 `guides/CONTEXT.md` 하나로 합치고 원문은 [보관본](../../../_archive/context-meta-2026-12-30/README.md)으로 옮겼다. 질문에서 고르기, 실제 원고와 대조하기, 파일 하나를 기본으로 두기, 사용자가 정하는 범위, 옮길 때의 순서, 반영 확인은 뜻을 그대로 옮겼다. 폴더로 둔 본문의 `README.md`와 `INDEX.<이름>.md` 규격은 쓰는 본문이 남지 않아 뺐다. 합친 문서의 문장은 AI가 썼고, 사용자가 문장마다 확인한 것은 아니다.
 
+## 왜 네 지침을 열린 면과 닫힌 면으로 갈랐나
+
+2026-12-30까지 `guides/`의 네 지침(`GUIDANCE-BOUNDARY`, `CONTEXT`, `BACKGROUND`, `THREADS`)은 파일 하나씩이었다. 경계 지침은 운영 문서를 고치는 절차에는 바깥이 따로 없다고 보고 하나로 두게 했다. 하네스를 고칠 일이 생기면 Main이 그 지침을 읽고 직접 고쳤기 때문이다.
+
+같은 날 사용자가 이 지침들도 시스템을 관리하는 규칙이니 `.internal`로 갈라 경계를 두고, 앞으로 Main이 직접 하지 않게 관리하는 에이전트를 만들자고 했다. `@blog-system-maintainer`가 관리를 전담하면서 전제가 달라졌다. Main과 집필·평가 세션은 읽는 법과 금지선만 알고 제 일로 돌아가는 바깥이 됐고, 상세 규칙대로 일하는 쪽은 따로 생겼다. 그래서 네 지침을 바깥도 지킬 것(`*.md`)과 구성·개편·점검의 상세 규칙(`*.internal.md`)으로 나눴다. `guides/.ignore`는 `rg` 같은 검색에 닫힌 면이 우연히 걸려 이 경계가 새는 것을 막는다.
+
+`BACKGROUND`의 "두는 곳과 두지 않는 곳"과 "결정 기록을 둘 곳"은 결정 기록들이 제목으로 링크하고 있고 이유를 찾는 쪽도 알아야 하므로 열린 면에 남겼다. `THREADS`에서는 이어 가는 순서와 `state.md` 갱신을 열린 면에 두었다. 일상 진행은 경과를 아는 작업 세션이 직접 적어야 하기 때문이다. 문장마다 어느 면에 둘지와 `.ignore`는 AI가 정했고 사용자가 하나씩 확인한 것은 아니다. 사용자 발화 원문과 에이전트를 둔 결정은 [2026-12-30 시스템 메인테이너 결정 기록](../../../context/decisions/2026-12-30-blog-system-maintainer.md)에 있다.
+
 ## Reference에서 가져온 것과 바꾼 것
 
 가져온 것:
@@ -101,7 +109,7 @@
 | 문서 | 이유가 있는 곳 | 따로 만들지 않은 까닭 |
 | --- | --- | --- |
 | [THREADS](../../THREADS.md) | [2026-12-28 결정 기록](../../../context/decisions/2026-12-28-work-to-threads.md) | 들인 이유, 규격과 다르게 한 점, 기각한 안이 그 기록에 모두 있다 |
-| [GUIDANCE-BOUNDARY](../../GUIDANCE-BOUNDARY.md) | [decisions](../../../context/decisions/README.md)와 [원고 기준 형성 자료](../../../context/guidance/_background/context.md) | 2026-12-29 하네스 개편과 함께 들인 경계 지침이라 개편 결정에 이유가 함께 있다. 에이전트의 대칭 쌍과 역방향 격리는 2026-12-30에 더했다 |
+| [GUIDANCE-BOUNDARY](../../GUIDANCE-BOUNDARY.md) | [decisions](../../../context/decisions/README.md)와 [원고 기준 형성 자료](../../../context/guidance/_background/context.md) | 2026-12-29 하네스 개편과 함께 들인 경계 지침이라 개편 결정에 이유가 함께 있다. 에이전트의 대칭 쌍과 역방향 격리는 2026-12-30에 더했다. 운영 지침도 열린 면과 닫힌 면으로 가르게 한 이유는 [위 절](#왜-네-지침을-열린-면과-닫힌-면으로-갈랐나)에 있다 |
 | [현재 발행 현황](../../../context/current/publishing.md) | 문서를 둔 이유는 [2026-11-16 적용 결정](../../../context/decisions/superseded/2026-11-16-ai-workspace-context-adoption.md)의 문제 절, 처음 판을 고친 까닭은 [독립 검토 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-03-independent-review.md), 도식 제약의 실측은 커밋 `d0ed6f5` | 기준이 아니라 지금의 사실을 적는 문서다. 사실이 바뀌면 본문을 고치면 되고, 지킬 만한 선택의 경위가 따로 없다 |
 | [context README](../../../context/README.md) | Reference 원본(commit `eb27d21a`)에서 무엇을 옮기고 바꿨는지는 [적용 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-02-application.md)의 대응표, 구조를 택하고 바꾼 이유는 2026-11-16부터 2026-12-28까지의 결정 기록([decisions](../../../context/decisions/README.md)에서 찾는다) | 구조를 안내하는 문서라 이유도 구조 결정에 함께 있다. 함께 있던 `MAINTENANCE`·`REFERENCE`·`USAGE`는 2026-12-30에 [CONTEXT](../../CONTEXT.md)로 합쳤다 |
 

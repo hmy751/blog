@@ -21,6 +21,7 @@
 | 에이전트 | @blog-design-advisor | 블로그 규칙을 모르는 눈으로 글 뼈대에 제안과 반론 ([약속](.agents/agents/blog-design-advisor.md)) | 뼈대를 스케치한 뒤 저자에게 보이기 전, 구조를 크게 다시 짤 때 |
 | 에이전트 | @blog-first-reader | 맥락 없는 첫 독자 읽기 시험 ([약속](.agents/agents/blog-first-reader.md)) | 원고만으로 무엇이 읽히고 어디서 막히는지 시험할 때 |
 | 에이전트 | @blog-evidence-checker | 사실·수치·시점·공개 경계 대조 ([약속](.agents/agents/blog-evidence-checker.md)) | 발행 전 점검이나 원고 사실·공개 경계를 단독 검증할 때 |
+| 에이전트 | @blog-system-maintainer | 저장소 운영 지침·스킬·에이전트·훅·`context/` 구조·형성 자료·결정 기록 유지와 정합 점검, 주로 Opus로 실행 ([약속](.agents/agents/blog-system-maintainer.md)) | 시스템 지침·스킬·에이전트·훅·context 구조·결정 기록을 고치거나 점검할 때, `CLAUDE.md`, `guides/**`, `.agents/**`, `.claude/agents/**`, `.claude/hooks/**`, `.claude/settings.json`, `.codex/agents/**`, `context/**` |
 | 지침 | [north-star](context/common/north-star.md) | 글의 바닥선과 최상위 기준, 규칙이 부딪칠 때의 우선순위 | 좋은 글인지 판단하거나 하위 규칙끼리 부딪칠 때 |
 | 지침 | [guidance](context/guidance/INDEX.md) | 블로그 영구 목소리·시각 자료·발행 기준 | 원고 말투 기준본·도식 형식·발행 요건을 볼 때, `content/posts/**` |
 | 지침 | [public-boundary](context/common/public-boundary.md) | 원천을 공개 글로 바꾸는 경계 | 외부 코드·로그·회사 경험·메모를 글 재료나 기록으로 옮길 때 |

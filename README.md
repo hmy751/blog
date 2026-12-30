@@ -17,13 +17,13 @@
 | `context/guidance/` | 원고에 계속 적용되는 말투·시각 자료·발행 기준 |
 | `context/decisions/` | 글쓰기 기준·skill·agent·context 구조를 바꾼 이유 |
 | `_threads/` | 여러 세션에 걸치는 일의 작업 단위 |
-| `guides/` | 저장소 운영 지침. `context/` 본문(`CONTEXT.md`), 작업 단위(`THREADS.md`), 형성 자료(`BACKGROUND.md`), 글의 자리와 여닫는 경계(`GUIDANCE-BOUNDARY.md`) |
+| `guides/` | 저장소 운영 지침. `context/` 본문(`CONTEXT`), 작업 단위(`THREADS`), 형성 자료(`BACKGROUND`), 글의 자리와 여닫는 경계(`GUIDANCE-BOUNDARY`). 맡지 않은 쪽도 읽는 열린 면(`*.md`)과 맡은 쪽만 읽는 닫힌 면(`*.internal.md`)으로 나뉜다 |
 | `site/` | 커스텀 블로그 사이트 앱의 격리된 구현 루트 |
 | `site/docs/` | 사이트 구현 경계, content/design contract |
 | `site/decisions/` | 사이트 구현과 사이트 전용 하네스 변경 기록 |
-| `.claude/` | Claude Code용 writing agent 등록 파일과 훅, `.agents/skills/`를 가리키는 skill symlink |
-| `.codex/` | Codex용 writing agent 등록 파일 |
-| `.agents/` | 글쓰기 skill과 writing agent의 정본 |
+| `.claude/` | Claude Code용 agent 등록 파일과 훅, `.agents/skills/`를 가리키는 skill symlink |
+| `.codex/` | Codex용 agent 등록 파일 |
+| `.agents/` | 글쓰기 skill, writing agent, 하네스와 운영 지침을 관리하는 시스템 메인테이너(`@blog-system-maintainer`)의 정본 |
 | `scripts/` | 글쓰기 운영 보조 스크립트 |
 
 기존 Gatsby 프로젝트와 그 안의 과거 글은 `../blog-archive-2026-05-01-gatsby/`에 보존했다. Gatsby 프로젝트의 글은 새 blog로 가져오지 않고, 실제 발행 중인 글 소스만 `content/posts/`로 가져왔다.
@@ -60,7 +60,7 @@
 - 이 repo의 root는 콘텐츠와 글쓰기 운영 기준의 본거지다.
 - 사이트 앱 코드는 `site/` 아래에만 둔다.
 - `context/`는 공식 Claude/Codex 폴더가 아니라, skill과 agent가 참조하는 블로그 맥락과 글쓰기 기준이다. 2026-11-17 이전의 `editorial/` 판본은 `_archive/editorial-2026-11-17/`에 있다.
-- root `.claude/`, `.codex/`, `.agents/`는 글쓰기·발행 하네스 전용이다.
+- root `.claude/`, `.codex/`, `.agents/`는 글쓰기·발행 하네스와 그 하네스의 관리 전용이다.
 - 사이트 전용 agent/skill이 필요하면 `site/.claude/`, `site/.codex/`, `site/.agents/` 아래에 둔다.
 - `dev-hub`와 `pilab` 자료는 read-only source로 참조한다.
 - 공개 글에는 내부 경로, 코드 원문, 면접 피드백 원문을 옮기지 않는다.

@@ -202,6 +202,11 @@ def is_owner_match(agent_type: str, owners: list[str]) -> bool:
     return any(o and norm_agent(o) == nt for o in owners)
 
 
+def path_owners(rel: str, rows: list[dict]) -> list[str]:
+    """「언제」 칸의 백틱 경로로 이 파일을 전담하는 에이전트 이름들."""
+    return [r["agent"] for r in rows if r["agent"] and match_any(rel, r["globs"])]
+
+
 def closed_side(rel: str, rows: list[dict]) -> tuple[bool, str, list[str]]:
     """닫힌 면의 (에이전트 것인가, 맡은 쪽 이름, 대신 읽을 열린 면). 표에 없어도 파일 이름과 자리로 안다."""
     path = Path(rel)
@@ -393,7 +398,17 @@ def check_closed_access(
         if not rel.endswith(".internal.md") or match_any(rel, PRODUCT_GLOBS):
             continue
         is_agent, name, docs = closed_side(rel, rows)
-        assigned = is_owner_match(agent_type, [name]) if is_agent else has_agent_id
+        owners = path_owners(rel, rows)
+        if is_agent:
+            assigned = is_owner_match(agent_type, [name, *owners])
+            hand_off = f"@{name}에게"
+        elif owners and not rel.startswith(".agents/skills/"):
+            assigned = is_owner_match(agent_type, owners)
+            hand_off = " / ".join(f"@{o}" for o in owners) + "에게"
+        else:
+            # 스킬 안의 닫힌 면은 흐름이 띄운 하위 세션도 맡은 쪽이다
+            assigned = has_agent_id or is_owner_match(agent_type, owners)
+            hand_off = "맡을 세션에"
         flow = flow_of(is_agent, docs)
         if rel in ALWAYS_ASK:
             assigned, flow = False, ""
@@ -404,7 +419,6 @@ def check_closed_access(
             new_keys.append(key)
             new_flows.append(flow)
             open_docs = ", ".join(docs) or "이 일을 맡기는 계약이 있는 문서"
-            hand_off = f"@{name}에게" if is_agent else "맡을 세션에"
             notices.append(f"'{rel}' (열린 면: {open_docs}, 위임: {hand_off})")
             if rel in ALWAYS_ASK:
                 warnings.append(ALWAYS_ASK[rel] + ". ")

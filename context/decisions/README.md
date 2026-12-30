@@ -4,10 +4,11 @@
 
 ## 지금 유효한 결정
 
-아래 네 개가 지금 구조와 기준을 설명한다. 일부가 뒤의 결정으로 바뀐 기록은 머리말의 `partially_superseded_by`에 바뀐 부분을 적었다.
+아래 다섯 개가 지금 구조와 기준을 설명한다. 일부가 뒤의 결정으로 바뀐 기록은 머리말의 `partially_superseded_by`에 바뀐 부분을 적었다.
 
 | 결정 | 정한 것 |
 | --- | --- |
+| [2026-12-30 시스템 메인테이너와 운영 지침의 닫힌 면](2026-12-30-blog-system-maintainer.md) | `@blog-system-maintainer`, `guides/` 네 지침의 열린 면과 닫힌 면, 하네스 수정의 위임과 훅 |
 | [2026-12-30 최상위 글쓰기 기준, 설계 조언자, 독립 평가지](2026-12-30-blog-eval-and-design-advisor.md) | `north-star.md`, 일급 에이전트 셋, `blog-eval`, `context/`와 `guides/`의 경계 |
 | [2026-12-29 글쓰기 하네스 개편](2026-12-29-writing-harness-overhaul.md) | `blog-write` 다섯 단계, 열린 면과 닫힌 면, 영구 기준 세 개, `.agents/` 정본 |
 | [2026-12-28 형성 자료를 둘 곳](2026-12-28-background-placement.md) | 지침과 단일 파일 기준의 `_background/` 위치 |
