@@ -12,18 +12,18 @@
 | `content/drafts/` | 공개 전 초안 |
 | `content/backlog/` | 발행 계획, 시리즈 후보, 글감 |
 | `_archive/` | 지금 구조에서 쓰지 않는 이전 작업 기록 보관소. 읽기 전용 |
-| `context/project/common/` | 블로그의 목적·독자·다루는 영역, 원천을 공개 글로 바꾸는 경계 |
-| `context/project/current/` | 지금의 발행 현황과 사이트가 원고에 거는 제약 |
-| `context/project/guidance/` | 글쓰기 단계, 결과 계약, 글 유형, 판단 렌즈, 레퍼런스 사용, 발행 전 확인 |
-| `context/project/decisions/` | 글쓰기 기준·skill·agent·context 구조를 바꾼 이유 |
+| `context/common/` | 글의 최상위 기준, 블로그의 목적·독자·다루는 영역, 원천을 공개 글로 바꾸는 경계 |
+| `context/current/` | 지금의 발행 현황과 사이트가 원고에 거는 제약 |
+| `context/guidance/` | 원고에 계속 적용되는 말투·시각 자료·발행 기준 |
+| `context/decisions/` | 글쓰기 기준·skill·agent·context 구조를 바꾼 이유 |
 | `_threads/` | 여러 세션에 걸치는 일의 작업 단위 |
-| `guides/` | 저장소 운영 지침. 작업 단위(`THREADS.md`), 형성 자료(`BACKGROUND.md`) |
+| `guides/` | 저장소 운영 지침. `context/` 본문(`CONTEXT.md`), 작업 단위(`THREADS.md`), 형성 자료(`BACKGROUND.md`), 글의 자리와 여닫는 경계(`GUIDANCE-BOUNDARY.md`) |
 | `site/` | 커스텀 블로그 사이트 앱의 격리된 구현 루트 |
 | `site/docs/` | 사이트 구현 경계, content/design contract |
 | `site/decisions/` | 사이트 구현과 사이트 전용 하네스 변경 기록 |
-| `.claude/` | Claude Code용 글쓰기 skill과 writing agent |
-| `.codex/` | Codex용 writing agent |
-| `.agents/` | Codex skill bridge |
+| `.claude/` | Claude Code용 writing agent 등록 파일과 훅, `.agents/skills/`를 가리키는 skill symlink |
+| `.codex/` | Codex용 writing agent 등록 파일 |
+| `.agents/` | 글쓰기 skill과 writing agent의 정본 |
 | `scripts/` | 글쓰기 운영 보조 스크립트 |
 
 기존 Gatsby 프로젝트와 그 안의 과거 글은 `../blog-archive-2026-05-01-gatsby/`에 보존했다. Gatsby 프로젝트의 글은 새 blog로 가져오지 않고, 실제 발행 중인 글 소스만 `content/posts/`로 가져왔다.
@@ -40,7 +40,7 @@
 
 - `post:` — 발행 글 추가, 발행일/메타데이터 보정
 - `draft:` — 공개 전 초안 작성과 수정
-- `harness:` — 글쓰기 기준(`context/project/`), skill/agent, 글쓰기 운영 흐름 보강
+- `harness:` — 글쓰기 기준(`context/`), skill/agent, 글쓰기 운영 흐름 보강
 - `script:` — 글쓰기 운영 스크립트 수정
 - `meta:` — README, CLAUDE/AGENTS, repo 운영 규칙 수정
 
@@ -51,7 +51,7 @@
 - 커밋 하나는 한 주제만 담는다: 글 발행, 발행일 보정, 하네스 보강, 스크립트 수정처럼 분리한다.
 - 단순 발행일 보정처럼 맥락이 자명한 작업은 제목만으로 충분하다.
 - `harness:`와 `meta:`처럼 이후 작업 방식에 영향을 주는 커밋은 본문에 배경과 의도를 1~3줄로 남긴다.
-- writing 하네스 변경이 새 렌즈, 새 축, agent/skill 역할 변경처럼 이후 글쓰기 방식에 영향을 주면 `context/project/decisions/`에 별도 기록을 남긴다.
+- writing 하네스 변경이 새 렌즈, 새 축, agent/skill 역할 변경처럼 이후 글쓰기 방식에 영향을 주면 `context/decisions/`에 별도 기록을 남긴다.
 - 사이트 구현과 사이트 전용 하네스 변경은 `site/decisions/`에 기록한다.
 - 예: `post: DistilBERT 파인튜닝 실험 글 발행`, `harness: 포트폴리오 신호 글쓰기 하네스 보강`.
 

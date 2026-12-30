@@ -1,0 +1,6 @@
+interface:
+  display_name: "블로그 원고 진단"
+  short_description: "원고를 쓰지 않은 새 세션이 강점, 바닥선, 네 층의 막힘을 진단해 보고만 함"
+  default_prompt: "$blog-eval의 호출 조건과 본문에 따라 이번 원고를 진단해줘."
+policy:
+  allow_implicit_invocation: true

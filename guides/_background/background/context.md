@@ -1,6 +1,6 @@
 # 형성 자료 지침과 본문 구성 원칙이 지금 모습이 된 이유와 적용 현황
 
-[CONTENT-POLICY](../../../context/CONTENT-POLICY.md)와 거기서 떼어 낸 [BACKGROUND 지침](../../BACKGROUND.md)의 원칙을 blog에 왜 들였고, Reference에서 무엇을 바꿨으며, 지금 어디까지 적용했는지 설명한다. 근거 원문은 [evidence](evidence.md)에, 결정과 기각한 대안은 [2026-11-17 결정 기록](../../../context/decisions/2026-11-17-content-policy-adoption.md)에 있다.
+[CONTEXT 지침](../../CONTEXT.md)의 본문 구성 원칙(2026-12-30까지 [CONTENT-POLICY](../../../_archive/context-meta-2026-12-30/CONTENT-POLICY.md))과 거기서 떼어 낸 [BACKGROUND 지침](../../BACKGROUND.md)의 원칙을 blog에 왜 들였고, Reference에서 무엇을 바꿨으며, 지금 어디까지 적용했는지 설명한다. 근거 원문은 [evidence](evidence.md)에, 결정과 기각한 대안은 [2026-11-17 결정 기록](../../../context/decisions/superseded/2026-11-17-content-policy-adoption.md)에 있다.
 
 ## 처음에 왜 빠졌고 왜 다시 들였나
 
@@ -14,7 +14,7 @@
 
 처음에는 본문 구성 원칙과 형성 자료 원칙을 `CONTENT-POLICY.md` 한 문서에 두었다. 문서 이름에서 `_background/` 이야기가 드러나지 않았고, 본문 파일 구성, 옮기는 법, 형성 자료를 읽는 때가 섞여 있어 필요한 규칙을 찾기 어려웠다. 2026-12-28에 사용자가 이미 있는 규칙이더라도 명확히 보이게 나누자고 했다. [근거](evidence.md#형성-자료-지침을-나누자는-요청)
 
-그래서 읽는 때가 다른 둘을 갈랐다. 기준의 뜻을 바꾸거나 이유를 남길 때는 `guides/BACKGROUND.md`를, 본문 파일을 만들거나 옮길 때는 `CONTENT-POLICY.md`를 읽는다. 이때 원칙의 뜻과 `_background/` 안의 배치는 그대로 두었다. 표현을 다듬고 "두는 곳과 두지 않는 곳" 표를 더하면서 dev-reference 저장소의 `background` 규격을 참고했다.
+그래서 읽는 때가 다른 둘을 갈랐다. 기준의 뜻을 바꾸거나 이유를 남길 때는 `guides/BACKGROUND.md`를, 본문 파일을 만들거나 옮길 때는 `CONTENT-POLICY.md`를 읽게 했다. 이때 원칙의 뜻과 `_background/` 안의 배치는 그대로 두었다. 표현을 다듬고 "두는 곳과 두지 않는 곳" 표를 더하면서 dev-reference 저장소의 `background` 규격을 참고했다.
 
 같은 날 Work가 `_threads/`로 바뀌면서, 논의를 미뤄 두었던 Work와 형성 자료의 관계도 정했다. 작업 단위는 `current/`와 `records/`가 지금 상태와 지난 경과를 이미 가르므로 `_background/`를 만들지 않는다.
 
@@ -24,17 +24,23 @@
 
 같은 날 사용자가 `_background`의 위치가 다 정리됐는지 묻고, 안 됐으면 고치라고 했다. 아래 위치와 방식은 Main이 제안하고 정했으며 사용자가 구체적으로 지정한 것은 아니다. [근거](evidence.md#위치가-정리됐는지-묻고-고치게-한-요청)
 
-- 두 문서의 형성 자료를 `guides/_background/background/`에 함께 둔다. `CONTENT-POLICY.md`는 `context/`에 있지만 형성 과정이 같아 둘로 나누지 않고 링크한다.
+- 두 문서의 형성 자료를 `guides/_background/background/`에 함께 둔다. `CONTENT-POLICY.md`는 그때 `context/`에 있었지만 형성 과정이 같아 둘로 나누지 않고 링크한다.
 - `guides/`의 지침도 곁에 이유를 둘 수 있다. 여러 구조에 걸친 결정은 계속 decisions에 둔다.
 - 단일 파일 기준은 폴더로 바꾸지 않고도 상위 폴더의 `_background/<문서 이름>/`에 형성 자료를 둘 수 있다. 전에는 기록이 처음 생기면 폴더로 바꾸게 했다. 이유를 남기려고 본문의 경로까지 바꾸면 skill·agent·사이트 문서의 링크를 모두 고쳐야 하는데, 본문을 읽는 데 나아지는 것은 없었다.
 
 기각한 안과 범위는 [위치 결정 기록](../../../context/decisions/2026-12-28-background-placement.md)에 있다.
 
+## 왜 관리 문서를 CONTEXT 지침 하나로 합쳤나
+
+2026-12-30까지 `context/` 본문을 다루는 법은 `USAGE`(읽기), `CONTENT-POLICY`(파일 구성), `MAINTENANCE`(갱신), `REFERENCE/`의 `composition`(선별)과 `reading`(적용) 다섯 문서에 나뉘어 있었다. 서로를 가리키며 같은 원칙을 조금씩 다르게 되풀이했고, 본문 하나를 고치려면 그 링크를 돌아야 뜻이 섰다. 내용 층인 `context/` 안에 그 층을 다루는 법이 섞여 있다는 점도 [GUIDANCE-BOUNDARY](../../GUIDANCE-BOUNDARY.md)의 "대상 하나와 그 대상을 다루는 법은 다른 단위"라는 선과 맞지 않았다.
+
+그래서 읽기, 선별, 구성, 갱신을 `guides/CONTEXT.md` 하나로 합치고 원문은 [보관본](../../../_archive/context-meta-2026-12-30/README.md)으로 옮겼다. 질문에서 고르기, 실제 원고와 대조하기, 파일 하나를 기본으로 두기, 사용자가 정하는 범위, 옮길 때의 순서, 반영 확인은 뜻을 그대로 옮겼다. 폴더로 둔 본문의 `README.md`와 `INDEX.<이름>.md` 규격은 쓰는 본문이 남지 않아 뺐다. 합친 문서의 문장은 AI가 썼고, 사용자가 문장마다 확인한 것은 아니다.
+
 ## Reference에서 가져온 것과 바꾼 것
 
 가져온 것:
 - 본문과 형성 자료의 구별
-- 폴더 단위 구성(README·INDEX·INDEX.<이름>·`_background/`)
+- 폴더 단위 구성(README·INDEX·INDEX.<이름>·`_background/`). 2026-12-30에 `INDEX.md`와 `NAME.md`만 남겼다
 - 맥락·기록·근거의 책임 구별
 - 찾지 못한 경위를 꾸미지 않는 원칙
 - 옛 파일을 연결 안내로 남기지 않는 원칙
@@ -51,19 +57,20 @@
 
 ## 적용 현황
 
-2026-12-29 기준이다. 현재 폴더로 두고 그 안에 형성 자료를 둔 기준:
+2026-12-30 기준이다. 현재 폴더로 두고 그 안에 형성 자료를 둔 기준:
 
 | 기준 | 형성 자료 | 남은 공백 |
 | --- | --- | --- |
 | [원고의 기준 (guidance)](../../../context/guidance/INDEX.md) (`voice`·`visuals`·`publish`) | [context](../../../context/guidance/_background/README.md). 2026-12-29 이전 경위·발화는 보관된 이전 형성 자료 연결 | 2026-08 이후 새 발행 글을 말투 참고본에 넣을 기준과, 새 기준으로 글을 끝까지 써 본 경험은 아직 없다 |
-| [public-boundary](../../../context/common/public-boundary/README.md) | context·evidence | 2026-11-17 이동의 원 세션 발화는 결정 기록 인용만 확인 |
 
 현재 본문은 파일 하나로 두고, 상위 폴더의 `_background/<문서 이름>/`에 형성 자료를 둔 기준과 지침:
 
 | 기준 | 형성 자료 | 남은 공백 |
 | --- | --- | --- |
 | [블로그의 목적·독자·공개 원칙](../../../context/common/blog.md) | [context](../../../context/common/_background/blog/README.md). 발화는 다른 기준의 근거와 결정 기록 연결 | "AI와 함께 일하는 방식"을 다루는 영역에 넣은 이유, 절마다의 사용자 확인은 찾지 못했다 |
-| [CONTENT-POLICY](../../../context/CONTENT-POLICY.md), [BACKGROUND](../../BACKGROUND.md) | 이 폴더 | 없음 |
+| [최상위 기준 (north-star)](../../../context/common/north-star.md) | [context](../../../context/common/_background/north-star/README.md). 발화 원문도 context에 있고, 함께 바꾼 구조는 [2026-12-30 결정 기록](../../../context/decisions/2026-12-30-blog-eval-and-design-advisor.md)에 있다 | 이 기준으로 새 글을 끝까지 써 본 경험은 아직 없다 |
+| [public-boundary](../../../context/common/public-boundary.md) | [context·evidence](../../../context/common/_background/public-boundary/README.md). 2026-12-30에 폴더에서 파일 하나로 바꾸며 옮겼다 | 2026-11-17 이동의 원 세션 발화는 결정 기록 인용만 확인 |
+| [CONTEXT](../../CONTEXT.md), [BACKGROUND](../../BACKGROUND.md) | 이 폴더 | 없음 |
 
 **2026-12-29 개편으로 보관한 이전 guidance 형성 자료.** 2026-12-28까지 `context/project/guidance/` 아래에 두었던 12개 기준과 형성 자료는 `guidance/`를 영구 원고 기준 세 개로 줄이면서 [`_archive/guidance-2026-12-29/`](../../../_archive/guidance-2026-12-29/README.md)로 옮겼다. 당시 확인한 형성 자료와 공백은 그대로 보존된다.
 
@@ -94,9 +101,9 @@
 | 문서 | 이유가 있는 곳 | 따로 만들지 않은 까닭 |
 | --- | --- | --- |
 | [THREADS](../../THREADS.md) | [2026-12-28 결정 기록](../../../context/decisions/2026-12-28-work-to-threads.md) | 들인 이유, 규격과 다르게 한 점, 기각한 안이 그 기록에 모두 있다 |
-| [GUIDANCE-BOUNDARY](../../GUIDANCE-BOUNDARY.md) | [decisions](../../../context/decisions/README.md)와 [원고 기준 형성 자료](../../../context/guidance/_background/context.md) | 2026-12-29 하네스 개편과 함께 들인 경계 지침이라 개편 결정에 이유가 함께 있다 |
-| [현재 발행 현황](../../../context/current/publishing.md) | 문서를 둔 이유는 [2026-11-16 적용 결정](../../../context/decisions/2026-11-16-ai-workspace-context-adoption.md)의 문제 절, 처음 판을 고친 까닭은 [독립 검토 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-03-independent-review.md), 도식 제약의 실측은 커밋 `d0ed6f5` | 기준이 아니라 지금의 사실을 적는 문서다. 사실이 바뀌면 본문을 고치면 되고, 지킬 만한 선택의 경위가 따로 없다 |
-| [context README](../../../context/README.md), [MAINTENANCE](../../../context/MAINTENANCE.md), [REFERENCE](../../../context/REFERENCE/README.md), [USAGE](../../../context/USAGE.md) | Reference 원본(commit `eb27d21a`)에서 무엇을 옮기고 바꿨는지는 [적용 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-02-application.md)의 대응표, 구조를 택하고 바꾼 이유는 2026-11-16부터 2026-12-28까지의 결정 기록([context README](../../../context/README.md#본문을-관리할-때)가 연결) | 네 문서가 한 구조를 나누어 설명하므로 이유도 구조 결정에 함께 있다. 문서마다 고유한 경위는 찾지 못했다 |
+| [GUIDANCE-BOUNDARY](../../GUIDANCE-BOUNDARY.md) | [decisions](../../../context/decisions/README.md)와 [원고 기준 형성 자료](../../../context/guidance/_background/context.md) | 2026-12-29 하네스 개편과 함께 들인 경계 지침이라 개편 결정에 이유가 함께 있다. 에이전트의 대칭 쌍과 역방향 격리는 2026-12-30에 더했다 |
+| [현재 발행 현황](../../../context/current/publishing.md) | 문서를 둔 이유는 [2026-11-16 적용 결정](../../../context/decisions/superseded/2026-11-16-ai-workspace-context-adoption.md)의 문제 절, 처음 판을 고친 까닭은 [독립 검토 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-03-independent-review.md), 도식 제약의 실측은 커밋 `d0ed6f5` | 기준이 아니라 지금의 사실을 적는 문서다. 사실이 바뀌면 본문을 고치면 되고, 지킬 만한 선택의 경위가 따로 없다 |
+| [context README](../../../context/README.md) | Reference 원본(commit `eb27d21a`)에서 무엇을 옮기고 바꿨는지는 [적용 기록](../../../_archive/work-2026-12-28/workspaces/001-ai-workspace-adoption/records/2026-11-16-02-application.md)의 대응표, 구조를 택하고 바꾼 이유는 2026-11-16부터 2026-12-28까지의 결정 기록([decisions](../../../context/decisions/README.md)에서 찾는다) | 구조를 안내하는 문서라 이유도 구조 결정에 함께 있다. 함께 있던 `MAINTENANCE`·`REFERENCE`·`USAGE`는 2026-12-30에 [CONTEXT](../../CONTEXT.md)로 합쳤다 |
 
 **적용하지 않는 영역.** `_threads/`의 작업 단위, skill·agent 정의, `site/`. 이유를 남기는 곳은 [BACKGROUND 지침](../../BACKGROUND.md#두는-곳과-두지-않는-곳)에 있다. `guides/`의 지침은 2026-12-28부터 곁에 둘 수 있다.
 

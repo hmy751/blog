@@ -7,16 +7,22 @@ const sitePublicDir = path.join(root, "site", "public")
 const REPO_SCAN_DIRS = [
   path.join("content", "posts"),
   path.join("content", "drafts"),
-  path.join("content", "notes"),
   "_threads",
   "context",
   "guides",
+  ".agents",
+]
+
+const REPO_SCAN_FILES = [
+  "CLAUDE.md",
+  "README.md",
+  path.join("site", "CLAUDE.md"),
+  path.join("site", "docs", "platform-boundary.md"),
 ]
 
 const CONTENT_DIRS = [
   path.join("content", "posts"),
   path.join("content", "drafts"),
-  path.join("content", "notes"),
 ]
 
 const IGNORED_DIRS = new Set(["_archive", "node_modules", ".cache", ".git"])
@@ -214,13 +220,14 @@ function isInsideRanges(index, ranges) {
 function maskInlineCode(line) {
   const ranges = getInlineCodeRanges(line)
   if (ranges.length === 0) return line
-  const chars = [...line]
+  let out = ""
+  let cursor = 0
   for (const [start, end] of ranges) {
-    for (let i = start; i < end; i++) {
-      chars[i] = " "
-    }
+    out += line.slice(cursor, start) + " ".repeat(end - start)
+    cursor = end
   }
-  return chars.join("")
+  out += line.slice(cursor)
+  return out
 }
 
 function extractFencedBlocks(text) {
@@ -266,7 +273,7 @@ function maskFencedCode(text) {
         const open = line.match(/^ {0,3}(`{3,}|~{3,})/)
         if (open) {
           fence = { char: open[1][0], len: open[1].length }
-          return ""
+          return " ".repeat(line.length)
         }
         return line
       }
@@ -274,7 +281,7 @@ function maskFencedCode(text) {
       if (close && close[1][0] === fence.char && close[1].length >= fence.len) {
         fence = null
       }
-      return ""
+      return " ".repeat(line.length)
     })
     .join("\n")
 }
@@ -549,8 +556,7 @@ function isContentFile(filePath) {
   const rel = relPath(filePath)
   return (
     rel.startsWith("content/posts/") ||
-    rel.startsWith("content/drafts/") ||
-    rel.startsWith("content/notes/")
+    rel.startsWith("content/drafts/")
   )
 }
 
@@ -1034,7 +1040,10 @@ function main() {
   // 1. Public repo-wide scan (hard patterns + relative links/images)
   const repoScanFiles = targetFile
     ? [targetFile]
-    : collectFiles(REPO_SCAN_DIRS, { includeReadme: true })
+    : [
+        ...collectFiles(REPO_SCAN_DIRS, { includeReadme: true }),
+        ...REPO_SCAN_FILES.map(file => path.join(root, file)).filter(file => fs.existsSync(file)),
+      ]
 
   for (const filePath of repoScanFiles) {
     const text = readMarkdown(filePath)

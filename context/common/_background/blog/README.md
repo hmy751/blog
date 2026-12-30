@@ -6,6 +6,7 @@
 | --- | --- |
 | 왜 흩어진 원칙을 한 문서에 모았나 | [맥락](context.md#조각으로-흩어진-원칙을-ai가-모아-썼다) |
 | 각 절은 어느 기준에서 왔나 | [맥락의 표](context.md#절마다-출처와-확인-상태가-다르다) |
+| 좋은 글의 기준은 왜 다른 문서에 있나 | [맥락](context.md#좋은-글의-기준은-north-star로-나갔다), [north-star의 형성 자료](../north-star/README.md) |
 | 중심·대표 장면을 왜 저자가 정하나 | [맥락](context.md#결정권은-보관된-작업에서-왔고-뒤에-승인됐다) |
 
-발화 원문은 이미 다른 기록에 있어 여기에 evidence를 따로 두지 않고 연결했다. 이 문서를 들인 결정은 [2026-11-16 적용 결정](../../../decisions/2026-11-16-ai-workspace-context-adoption.md)에 있다.
+발화 원문은 이미 다른 기록에 있어 여기에 evidence를 따로 두지 않고 연결했다. 이 문서를 들인 결정은 [2026-11-16 적용 결정](../../../decisions/superseded/2026-11-16-ai-workspace-context-adoption.md)에 있다.

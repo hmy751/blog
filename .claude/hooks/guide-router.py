@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""진입 지침의 「여기서 쓰는 것」 표와 *.internal.md 경계에서 첫 접점 1회 상기를 수행하는 PreToolUse 훅."""
+"""진입 지침의 「여기서 쓰는 것」 표와 *.internal.md 경계에서 첫 접점 1회 상기를 하고, 격리된 에이전트의 금지 열람은 매번 막는 PreToolUse 훅."""
 
+import glob
 import hashlib
 import json
 import os
@@ -14,6 +15,22 @@ PROJECT_DIR = Path(os.environ.get("CLAUDE_PROJECT_DIR") or os.getcwd()).resolve(
 ENTRY_FILE = PROJECT_DIR / "CLAUDE.md"
 # 이 저장소를 움직이는 지침이 아니라 만들어 내는 결과물이라, 이름이 *.internal.md여도 묻지 않을 경로 글롭
 PRODUCT_GLOBS: list[str] = []
+# 흐름을 열었거나 하위 세션이어도 처음 한 번은 반드시 묻는 닫힌 면과 그때 할 말
+ALWAYS_ASK = {
+    ".agents/skills/blog-eval/references/calibration-set.internal.md":
+        "보정 답안지입니다. 평가지를 고치는 중이 아니라면 일반 평가 세션에서는 열람 금지입니다",
+}
+# 읽으면 판단이 오염되는 에이전트가 열 수 없는 경로와 까닭. 한 번 상기가 아니라 시도할 때마다 막는다
+AGENT_BLOCKED_GLOBS = {
+    "blog-design-advisor": (
+        ["context/**", ".agents/skills/**"],
+        "설계 조언자는 블로그 규칙·평가지를 읽지 않고 넘겨받은 재료만으로 판단합니다",
+    ),
+    "blog-first-reader": (
+        ["context/**", "_threads/**", ".agents/skills/**"],
+        "첫 독자는 지정된 원고 하나만 읽습니다",
+    ),
+}
 
 NON_READ_CMDS = {
     "ls", "mv", "cp", "rm", "mkdir", "rmdir", "touch", "chmod", "chown", "ln",
@@ -24,6 +41,7 @@ NON_READ_GIT_SUBCMDS = {
     "status", "add", "rm", "mv", "commit", "branch", "checkout", "switch",
     "restore", "stash", "clean", "reset", "rev-parse", "ls-files", "log",
 }
+RECURSIVE_SEARCH_CMDS = {"rg", "ag", "ack"}
 WRAPPER_CMDS = {"env", "command", "time", "nohup", "builtin"}
 TABLE_HEAD = ["종류", "이름", "맡는 것", "언제"]
 ENTRY_DOC_NAMES = ("INDEX.md", "SKILL.md", "README.md")
@@ -188,8 +206,10 @@ def closed_side(rel: str, rows: list[dict]) -> tuple[bool, str, list[str]]:
     """닫힌 면의 (에이전트 것인가, 맡은 쪽 이름, 대신 읽을 열린 면). 표에 없어도 파일 이름과 자리로 안다."""
     path = Path(rel)
     name = path.name[: -len(".internal.md")]
-    is_agent = path.parent.name == "reference" and path.parent.parent.name == "agents"
-    if is_agent:
+    if path.parent.name == "agents" and path.parent.parent.name == ".agents":
+        contract = path.with_name(f"{name}.md")
+        if (PROJECT_DIR / contract).is_file():
+            return True, name, [contract.as_posix()]
         docs = [r["scope"] for r in rows if r["scope"] and is_owner_match(name, [r["agent"]])]
         return True, name, list(dict.fromkeys(docs))
     candidates = (
@@ -258,13 +278,10 @@ def resolve_existing_md(cand: str, cwd: Path) -> str:
     return ""
 
 
-def extract_bash_md_paths(command: str) -> list[str]:
-    """Bash 명령에서 실제로 내용을 읽는 프로젝트 내 .md 파일 경로들을 순서대로 뽑는다."""
-    if not command:
-        return []
-    found: list[str] = []
+def bash_read_segments(command: str):
+    """Bash 명령을 조각으로 나눠 (그때의 폴더, 명령 이름, 토큰들)을 돌려준다. 내용을 읽지 않는 명령은 뺀다."""
     cwd = PROJECT_DIR
-    for seg in re.split(r"(?:\n|&&|\|\||[;|])", command):
+    for seg in re.split(r"(?:\n|&&|\|\||[;|])", command or ""):
         seg = seg.strip()
         if not seg:
             continue
@@ -297,24 +314,63 @@ def extract_bash_md_paths(command: str) -> list[str]:
             sub = next((a for a in args if not a.startswith("-")), "")
             if sub in NON_READ_GIT_SUBCMDS:
                 continue
+        yield cwd, cmd, tokens[idx:]
 
-        for tok in tokens[idx:]:
-            candidates = [tok]
-            if ":" in tok and not tok.startswith(("http://", "https://")):
-                candidates.append(tok.split(":", 1)[1])
-            matched = False
-            for cand in candidates:
-                rel = resolve_existing_md(cand, cwd)
-                if rel:
-                    matched = True
-                    if rel not in found:
-                        found.append(rel)
-            if not matched:
-                for sub_cand in re.findall(r"[A-Za-z0-9_./-]+\.md", tok):
-                    rel = resolve_existing_md(sub_cand, cwd)
-                    if rel and rel not in found:
-                        found.append(rel)
+
+def token_candidates(tok: str, cmd: str, cwd: Path) -> list[str]:
+    """토큰 하나가 가리킬 수 있는 경로들. 'HEAD:경로'의 뒷부분과 셸이 펼칠 와일드카드를 함께 본다."""
+    cands = [tok]
+    if ":" in tok and not tok.startswith(("http://", "https://")):
+        cands.append(tok.split(":", 1)[1])
+    if cmd != "find" and re.search(r"[*?\[]", tok):
+        cands.extend(sorted(glob.glob(str(cwd / os.path.expanduser(tok.strip("<()"))))))
+    return cands
+
+
+def extract_bash_md_paths(command: str) -> list[str]:
+    """Bash 명령에서 실제로 내용을 읽는 프로젝트 내 .md 파일 경로들을 순서대로 뽑는다."""
+    found: list[str] = []
+    for cwd, cmd, tokens in bash_read_segments(command):
+        for tok in tokens:
+            rels = [resolve_existing_md(c, cwd) for c in token_candidates(tok, cmd, cwd)]
+            if not any(rels):
+                rels = [
+                    resolve_existing_md(c, cwd)
+                    for c in re.findall(r"[A-Za-z0-9_./-]+\.md", tok)
+                ]
+            for rel in rels:
+                if rel and rel not in found:
+                    found.append(rel)
     return found
+
+
+def blocked_bash_path(command: str, globs: list[str]) -> str:
+    """Bash 명령이 막힌 경로를 읽으면 그 경로를, 아니면 빈 문자열을 돌려준다. 폴더째 읽기와 재귀 검색도 본다."""
+    for rel in extract_bash_md_paths(command):
+        if match_any(rel, globs):
+            return rel
+    roots = [g.split("*", 1)[0] for g in globs]
+    for cwd, cmd, tokens in bash_read_segments(command):
+        recursive = cmd in RECURSIVE_SEARCH_CMDS or (
+            cmd == "grep" and any(re.match(r"^(-[A-Za-z]*[rR]|--(dereference-)?recursive)", t) for t in tokens[1:])
+        )
+        targets = []
+        for cand in (c for tok in tokens[1:] for c in token_candidates(tok, cmd, cwd)):
+            try:
+                rel = rel_to_project(cand.strip("<();,"), cwd)
+                if rel and match_any(rel + "/", globs):
+                    return rel
+                if rel and (PROJECT_DIR / rel).exists():
+                    targets.append(rel)
+            except OSError:
+                continue
+        if recursive:
+            for rel in targets or [rel_to_project(".", cwd)]:
+                base = "" if rel == "." else rel.rstrip("/") + "/"
+                hit = next((r for r in roots if r.startswith(base)), "")
+                if hit:
+                    return hit
+    return ""
 
 
 def check_closed_access(
@@ -331,6 +387,7 @@ def check_closed_access(
     notices = []
     new_keys = []
     new_flows = []
+    warnings = []
     opening = {Path(r).parent.name for r in rels if Path(r).name == "SKILL.md"}
     for rel in rels:
         if not rel.endswith(".internal.md") or match_any(rel, PRODUCT_GLOBS):
@@ -338,6 +395,8 @@ def check_closed_access(
         is_agent, name, docs = closed_side(rel, rows)
         assigned = is_owner_match(agent_type, [name]) if is_agent else has_agent_id
         flow = flow_of(is_agent, docs)
+        if rel in ALWAYS_ASK:
+            assigned, flow = False, ""
         if flow and (flow in opening or f"{actor}:{flow}" in sess["opened_flows"]):
             continue
         key = f"{actor}:{rel}"
@@ -347,6 +406,8 @@ def check_closed_access(
             open_docs = ", ".join(docs) or "이 일을 맡기는 계약이 있는 문서"
             hand_off = f"@{name}에게" if is_agent else "맡을 세션에"
             notices.append(f"'{rel}' (열린 면: {open_docs}, 위임: {hand_off})")
+            if rel in ALWAYS_ASK:
+                warnings.append(ALWAYS_ASK[rel] + ". ")
     if not new_keys:
         return False
     sess["confirmed_internal"].extend(new_keys)
@@ -356,9 +417,28 @@ def check_closed_access(
         return False  # 상태 저장 실패 시 영구 차단 방지 (Fail-Open)
     deny(
         f"[guide-router] {', '.join(notices)} — 맡은 쪽만 읽는 닫힌 면입니다. "
-        "이 일을 직접 수행하거나 지침을 고치고·검토하는 중입니까? "
+        + "".join(warnings)
+        + "이 일을 직접 수행하거나 지침을 고치고·검토하는 중입니까? "
         f"맞으면 {retry_hint}. 아니면 열린 면까지만 읽고 멈추거나 담당에게 넘기세요."
     )
+    return True
+
+
+def check_agent_isolation(tool_name: str, tool_input: dict, agent_type: str) -> bool:
+    """읽으면 안 되는 자료를 여는 격리된 에이전트를 매번 deny하고 True를 돌려준다."""
+    globs, why = AGENT_BLOCKED_GLOBS.get(norm_agent(agent_type), ([], ""))
+    if not globs:
+        return False
+    if tool_name == "Bash":
+        hit = blocked_bash_path(tool_input.get("command") or "", globs)
+    elif tool_name == "Read":
+        rel = rel_to_project(tool_input.get("file_path") or tool_input.get("path") or "")
+        hit = rel if rel and match_any(rel + "/", globs) else ""
+    else:
+        return False
+    if not hit:
+        return False
+    deny(f"[guide-router] '{hit}' 열람 금지 — {why}. 다시 시도해도 막힙니다. 이 자료 없이 판단하고, 부족한 것은 보고에 적으세요.")
     return True
 
 
@@ -383,6 +463,8 @@ def main() -> None:
     has_agent_id = bool(data.get("agent_id"))
     actor = data.get("agent_id") or "main"
     agent_type = data.get("agent_type") or ""
+    if check_agent_isolation(tool_name, tool_input, agent_type):
+        return
     spath = state_file_for(session_id)
     sess = load_state(spath)
     sess.setdefault("confirmed_internal", [])

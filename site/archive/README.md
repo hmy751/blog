@@ -9,6 +9,7 @@
 | Path | Role |
 | --- | --- |
 | `design-system/` | Claude Design 원본, legacy renderer CSS snapshot, Storybook/system-preview용 local-only fixture를 보존하는 archived design-system bucket |
+| `next-static-migration-2026-05/` | 2026-05-05에 zero-dependency renderer를 Next.js App Router 정적 사이트로 옮길 때 쓴 계획과 체크리스트. root `temp/`에 있던 것을 2026-12-30에 옮겼다. 본문의 상대 링크와 체크 상태는 작성 당시 그대로다 |
 
 ## Rule
 

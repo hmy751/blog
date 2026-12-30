@@ -3,6 +3,7 @@ date: 2026-12-28
 status: accepted
 scope: 작업 단위의 위치와 구성, 기록·생성·논의 skill, 형성 자료 지침의 위치
 partially_supersedes: 2026-11-16-ai-workspace-context-adoption (Work 층과 Spec·Ticket, record-work·create-context-workspace·work-discussion); 2026-11-17-content-policy-adoption (형성 자료 원칙을 CONTENT-POLICY 한 문서에 둔 것, Work 적용 보류)
+partially_superseded_by: 2026-12-29-writing-harness-overhaul (guidance-boundary 규격을 들이지 않는다는 비목표); 2026-12-30-blog-eval-and-design-advisor (CONTENT-POLICY에 본문 구성 원칙을 남긴 것)
 ---
 
 # Work를 `_threads`로 가볍게 바꾸고 형성 자료 지침을 따로 둔다

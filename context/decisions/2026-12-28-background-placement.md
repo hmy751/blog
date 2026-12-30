@@ -3,6 +3,7 @@ date: 2026-12-28
 status: accepted
 scope: guides 지침의 형성 자료 위치, 단일 파일 기준의 형성 자료 위치, CONTENT-POLICY·BACKGROUND 형성 자료의 이동
 partially_supersedes: 2026-11-17-content-policy-adoption (단일 파일 기준은 기록이 처음 생길 때 폴더로 바꾸게 한 규칙, 정책 형성 자료의 위치)
+partially_superseded_by: 2026-12-30-blog-eval-and-design-advisor (CONTENT-POLICY를 `context/`에 둔 것. 본문 구성 원칙은 `guides/CONTEXT.md`로 합쳤다)
 ---
 
 # 지침과 단일 파일 기준의 형성 자료를 둘 곳을 정한다

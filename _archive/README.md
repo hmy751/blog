@@ -21,6 +21,14 @@
 
 2026-12-29 글쓰기 하네스 개편 직전의 `context/project/guidance/` 전체다. 글쓰기 단계(`writing-stages/`), 결과 계약(`output-contracts.md`), 글 유형(`article-types/`), 여섯 렌즈(`lenses/`), 레퍼런스 사용(`reference-use/`), 발행 전 확인(`prepublish-check.md`)과 각 형성 자료(`_background/`)가 들어 있다. 영구 원고 기준 세 가지(`voice`, `visuals`, `publish`)만 [현재 guidance](../context/guidance/INDEX.md)에 남기고 절차와 임시 가드레일을 [blog-write](../.agents/skills/blog-write/SKILL.md)로 옮기며 통째로 보관했다. 이전 판본의 색인은 [guidance-2026-12-29/README.md](guidance-2026-12-29/README.md)에 있다.
 
+## context-meta-2026-12-30/
+
+`context/` 본문을 고르고 읽고 구성하고 고치는 법을 나누어 맡던 문서들(`USAGE.md`, `CONTENT-POLICY.md`, `MAINTENANCE.md`, `REFERENCE/`)이다. 2026-12-30에 [guides/CONTEXT.md](../guides/CONTEXT.md) 하나로 합치며 원문 그대로 옮겼다. 자세한 대응은 [이 폴더의 README](context-meta-2026-12-30/README.md)에 있다.
+
+## drafts-pilab-2026-05/
+
+PI Lab Sprint 04 글 세 편(실행 계약, Hybrid·HyDE·LLM rerank, semantic chunking)의 초안이다. 세 편은 2026-05-08에 `content/posts/`로 발행했고 `content/drafts/pilab/`에 남아 있던 초안을 2026-12-30에 옮겼다. 발행본과 문장이 다르므로 지금 글은 `content/posts/2026-05-08-sprint-04-*.md`에서 읽는다.
+
 ## harness/
 
 현재 하네스에서 내린 skill·agent 파일을 바꾼 날짜별로 보관한다. 지우지 않고 나중에 무엇이었는지 볼 수 있게 둔다.

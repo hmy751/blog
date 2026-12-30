@@ -1,6 +1,6 @@
 # 형성 자료 지침과 본문 구성 원칙의 근거
 
-[CONTENT-POLICY](../../../context/CONTENT-POLICY.md), [BACKGROUND 지침](../../BACKGROUND.md), [형성 맥락](context.md)의 근거가 되는 사용자 발화, 이전 적용 기록, Reference 원문을 모았다. 사용자 발화와 AI가 쓴 기록의 요약을 구별해 적는다.
+[CONTEXT 지침](../../CONTEXT.md)의 본문 구성 원칙(이전 [CONTENT-POLICY](../../../_archive/context-meta-2026-12-30/CONTENT-POLICY.md)), [BACKGROUND 지침](../../BACKGROUND.md), [형성 맥락](context.md)의 근거가 되는 사용자 발화, 이전 적용 기록, Reference 원문을 모았다. 사용자 발화와 AI가 쓴 기록의 요약을 구별해 적는다.
 
 ## 사용자의 요청과 승인
 

@@ -8,8 +8,8 @@
   - [READER_BEHAVIOR_CONTRACT.md](READER_BEHAVIOR_CONTRACT.md) — reader behavior/heatmap/privacy boundary 구현 계약
   - [SEO_CONTRACT.md](SEO_CONTRACT.md) — metadata, sitemap/robots, structured data 구현 계약
   - [../decisions/2026-05-05-design-system-legacy-boundary.md](../decisions/2026-05-05-design-system-legacy-boundary.md) — archived design-system 보존/legacy 경계
-  - [../../context/project/common/public-boundary/INDEX.md](../../context/project/common/public-boundary/INDEX.md) — 공개 원고 source guard
-  - [../../context/project/guidance/prepublish-check.md](../../context/project/guidance/prepublish-check.md) — 발행 전 hard guard
+  - [../../context/common/public-boundary.md](../../context/common/public-boundary.md) — 공개 원고 source guard
+  - [../../context/guidance/publish.md](../../context/guidance/publish.md) — 발행 전 hard guard
 ---
 
 # Platform Boundary
@@ -32,7 +32,7 @@ content source -> editorial writing harness
 | 층위 | 기본 위치 | 소유하는 것 | 소유하지 않는 것 |
 | --- | --- | --- | --- |
 | Content source | `../../content/posts/`, `../../content/drafts/`, `../../content/backlog/` | 공개 원고, 초안, 글감, frontmatter의 발행 기준 | 라우팅, 빌드, UI 컴포넌트, RSS 생성 구현 |
-| Editorial writing harness | `../../context/project/`, `../../.claude/`, `../../.codex/`, `../../.agents/` | 글쓰기 판단 기준, 공개 경계, 발행 준비, writing agent/skill dispatcher | 디자인 토큰 본문, 사이트 컴포넌트 구현, 프레임워크 설정 |
+| Editorial writing harness | `../../context/`, `../../.claude/`, `../../.codex/`, `../../.agents/` | 글쓰기 판단 기준, 공개 경계, 발행 준비, writing agent/skill dispatcher | 디자인 토큰 본문, 사이트 컴포넌트 구현, 프레임워크 설정 |
 | Site implementation | `../src`, `../src/styles`, `../src/components`, `../src/app`, `../src/lib` | 앱 코드, 라우팅, production CSS/component, Markdown renderer, RSS/sitemap, metadata, 사이트 검증 스크립트 | 원고의 editorial 판단, private source 해석, 글쓰기 workflow |
 | Storybook catalog | `../.storybook`, `../src/stories` | 현재 디자인 시스템 카탈로그, isolated component state, screen composition, production CSS contract 확인 | production route 등록, 실제 원고 수정 |
 | System preview | `../system-preview` | local-only route-level Markdown/rendering 결합 QA | production App Router route, 디자인 source of truth 단독 소유 |
@@ -58,7 +58,7 @@ content source -> editorial writing harness
 - `styles/`: legacy Node renderer CSS snapshot이다. production CSS로 다시 복사하지 않는다.
 - `fixtures/`: Storybook과 system-preview가 아직 공유하는 local-only QA asset bucket이다. 실제 원고나 public route data가 아니다.
 
-디자인 reference archive를 `context/project/`의 글쓰기 원칙으로 승격하지 않는다. Archive와 legacy CSS는 보존 자료이고, 현재 구현 판단은 production code와 Storybook을 통해 한다.
+디자인 reference archive를 `context/`의 글쓰기 원칙으로 승격하지 않는다. Archive와 legacy CSS는 보존 자료이고, 현재 구현 판단은 production code와 Storybook을 통해 한다.
 
 ## Site Implementation Contract
 
@@ -102,12 +102,12 @@ root repo가 처리할 것:
 
 agent와 skill은 기준 저장소가 아니다.
 
-- root `.claude/skills/blog-write/SKILL.md`는 글쓰기 작업 dispatcher다. 사이트 구현 dispatcher로 확장하지 않는다.
-- root `.agents/skills/blog-write`는 Codex용 writing skill bridge다. 사이트 skill bridge가 필요하면 `site/.agents/skills/` 아래에 둔다.
+- root `.agents/skills/blog-write/SKILL.md`는 글쓰기 작업 dispatcher다. 사이트 구현 dispatcher로 확장하지 않는다.
+- root `.claude/skills/blog-write`는 그 정본을 가리키는 symlink다. 사이트 skill bridge가 필요하면 `site/.agents/skills/` 아래에 둔다.
 - root `.claude/agents/*.md`와 `.codex/agents/*.toml`은 writing report-only agents다.
 - 사이트 구현 agent나 디자인 agent가 필요하면 `site/.claude/agents/`, `site/.codex/agents/` 아래에 둔다.
 - 사이트 agent/skill은 `CONTENT_CONTRACT.md`, `DESIGN_CONTRACT.md`, build/check script를 참조한다.
-- 사이트 agent/skill에 `context/project/`의 voice, workflow, source policy 전문을 복사하지 않는다. 필요한 경우 링크로만 참조한다.
+- 사이트 agent/skill에 `context/`의 voice, workflow, source policy 전문을 복사하지 않는다. 필요한 경우 링크로만 참조한다.
 
 local agent/skill 역할을 바꾸면 Claude 정의와 Codex 정의의 의미를 같이 맞추고, 사이트 관련 결정은 `site/decisions/`에 배경을 남긴다.
 

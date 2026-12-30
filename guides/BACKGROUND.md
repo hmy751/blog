@@ -4,7 +4,7 @@
 
 **핵심:** 평소 일할 때 읽는 본문과, 그 본문이 왜 이렇게 됐는지 보여 주는 형성 자료를 가른다. 형성 자료는 그 본문 곁의 `_background/`에 둔다. 본문만 읽고도 기준을 맞게 적용할 수 있어야 한다.
 
-글의 자리와 열린 면·닫힌 면(`*.internal.md`) 경계는 [GUIDANCE-BOUNDARY](GUIDANCE-BOUNDARY.md)가, Project 본문 파일 구성은 [CONTENT-POLICY](../context/CONTENT-POLICY.md)가, 진행 중인 일은 [THREADS](THREADS.md)가 맡는다.
+글의 자리와 열린 면·닫힌 면(`*.internal.md`) 경계는 [GUIDANCE-BOUNDARY](GUIDANCE-BOUNDARY.md)가, `context/` 본문을 읽고 구성하고 고치는 법은 [CONTEXT](CONTEXT.md)가, 진행 중인 일은 [THREADS](THREADS.md)가 맡는다.
 
 ## 두는 곳과 두지 않는 곳
 
@@ -38,7 +38,7 @@
 
 ```text
 <기준 폴더>/
-├── README.md, INDEX.md …     본문 (CONTENT-POLICY가 정한다)
+├── README.md, INDEX.md …     본문 (CONTEXT가 정한다)
 └── _background/
     ├── README.md              이 형성 자료에서 무엇을 찾을 수 있는지, 질문별로 읽을 곳
     ├── context.md             지금 본문이 왜 이런지. 이유가 바뀌면 고쳐 쓴다
@@ -65,7 +65,7 @@
 
 - **그 기준의 `_background/records/`:** 기준이나 지침 하나의 의미나 적용 조건을 주로 바꾼 기록. skill·agent나 다른 기준의 문장을 함께 고쳤더라도 이 기준을 연결하기 위한 수정이었다면 여기에 둔다. 다른 기준에도 영향을 줬으면 한쪽에만 두고 다른 쪽 `context.md`에서 링크한다.
 - **[Project decisions](../context/decisions/README.md):** 여러 기준 사이의 책임 배치, skill·agent의 역할, `context/`·`guides/`·`_threads/`의 구조를 바꾼 기록.
-- **단일 파일인 기준:** 기록이나 형성 자료가 생겼다는 이유만으로 폴더로 바꾸지 않아도 된다. 파일은 그대로 두고 상위 폴더의 `_background/<문서 이름>/`에 둘 수 있다. 본문을 폴더로 바꿀지는 [CONTENT-POLICY](../context/CONTENT-POLICY.md#파일-하나로-둔-본문)로 정한다. 어느 쪽이든 `_background/`를 처음 만들 때는 찾을 수 있는 원천으로 `context.md`를 쓰고, 채우지 못한 부분은 공백으로 밝힌다.
+- **단일 파일인 기준:** 기록이나 형성 자료가 생겼다는 이유만으로 폴더로 바꾸지 않아도 된다. 파일은 그대로 두고 상위 폴더의 `_background/<문서 이름>/`에 둘 수 있다. 본문을 폴더로 바꿀지는 [CONTEXT](CONTEXT.md#어떻게-구성하나)로 정한다. 어느 쪽이든 `_background/`를 처음 만들 때는 찾을 수 있는 원천으로 `context.md`를 쓰고, 채우지 못한 부분은 공백으로 밝힌다.
 
 2026-11-17 이전 기록은 본문을 고치지 않고 옮겨서 첫머리에 대상 본문 링크가 없다. 대상은 각 `_background/README.md`가 안내한다.
 
@@ -87,4 +87,4 @@
 - 실제로 실패한 선택, 위험을 예상해 고르지 않은 선택, 조건이 달라져 바꾼 선택을 구별한다.
 - 이 저장소는 공개다. 사용자 발화 원문은 남기되 로컬 절대 경로, 세션 파일 이름, 개인 정보는 넣지 않고 날짜와 세션 ID 앞부분으로 가리킨다.
 
-이 지침이 왜 이런 모양인지는 [이 지침과 CONTENT-POLICY의 형성 자료](_background/background/README.md)에 있다. 이 지침의 뜻을 바꿀 때 읽는다.
+이 지침이 왜 이런 모양인지는 [이 지침과 CONTEXT의 형성 자료](_background/background/README.md)에 있다. 이 지침의 뜻을 바꿀 때 읽는다.

@@ -45,7 +45,7 @@ agent 일곱 개의 역할은 같다. Codex 정의는 영어로 쓰였고 이름
 | 2 | [blog-write](../../../.claude/skills/blog-write/SKILL.md) | 8,900 |
 | 3 | [기준 색인](../../../_archive/guidance-2026-12-29/README.md) | 5,100 |
 | 4 | [글쓰기 단계](../../../_archive/guidance-2026-12-29/writing-stages/INDEX.md), [작업별 결과물](../../../_archive/guidance-2026-12-29/output-contracts.md) | 7,800 |
-| 5 | [글 유형](../../../_archive/guidance-2026-12-29/article-types/INDEX.md), [공개 경계](../../../context/common/public-boundary/INDEX.md), [블로그 원칙](../../../context/common/blog.md) | 9,400 |
+| 5 | [글 유형](../../../_archive/guidance-2026-12-29/article-types/INDEX.md), [공개 경계](../../../context/common/public-boundary.md), [블로그 원칙](../../../context/common/blog.md) | 9,400 |
 | 6 | 여러 세션에 걸칠 때 [작업 단위 지침](../../../guides/THREADS.md) | 4,300 |
 | 7 | 기술 글이면 [voice](../../../_archive/guidance-2026-12-29/lenses/voice.md), [developer](../../../_archive/guidance-2026-12-29/lenses/developer/INDEX.md), [reader-flow](../../../_archive/guidance-2026-12-29/lenses/reader-flow/INDEX.md) | 13,300 |
 
@@ -57,7 +57,7 @@ agent 일곱 개의 역할은 같다. Codex 정의는 영어로 쓰였고 이름
 
 ### 어긋나거나 이어지지 않는 곳
 
-- **`edit-patterns`가 흐름에서 빠져 있다.** [이 문서](../../../_archive/guidance-2026-12-29/lenses/edit-patterns.md)는 "새 원고를 쓰기 시작할 때 훑고"라고 적었다. [재편 결정 기록](../../../context/decisions/2026-11-17-blog-write-round-loop.md)도 Main이 검토를 회수할 때 대조한다고 했다(77). 그러나 `blog-write`와 `blog-improvement-reviewer`에는 이름이 나오지 않는다. 색인은 톤을 볼 때 "필요하면" 읽으라고만 한다.
+- **`edit-patterns`가 흐름에서 빠져 있다.** [이 문서](../../../_archive/guidance-2026-12-29/lenses/edit-patterns.md)는 "새 원고를 쓰기 시작할 때 훑고"라고 적었다. [재편 결정 기록](../../../context/decisions/superseded/2026-11-17-blog-write-round-loop.md)도 Main이 검토를 회수할 때 대조한다고 했다(77). 그러나 `blog-write`와 `blog-improvement-reviewer`에는 이름이 나오지 않는다. 색인은 톤을 볼 때 "필요하면" 읽으라고만 한다.
 - **종료 조건과 회차 상한이 부딪칠 수 있다.** 2회차에 막힘이 나오면 3회차까지 가도 "두 회차 연속 막힘 없음"을 채울 수 없다. 이때는 저자가 이어 갈지 정한다.
 - **검토 결과의 형식이 다르다.** 작업별 결과물 문서는 `review-only`에 "가장 큰 막힘 1~3개"와 그대로 옮길 문구를 요구한다. `blog-improvement-reviewer`는 발견 개수를 채우지 말라고 하고, `blog-first-reader`는 고쳐 쓰지 않는다.
 - **`edit-patterns`의 등재 기준과 내용이 다르다.** 세 번 이상 쌓인 사례만 올린다고 하지만, 4절은 사례 하나를 "약한 패턴"으로 실었다.

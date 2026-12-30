@@ -23,7 +23,7 @@
 - production 배포 주체, 자동 trigger, 확인·복구 절차는 `docs/DEPLOYMENT.md`가 소유한다.
 - reader behavior analytics, heatmap hook, Clarity 로컬 집계 export, privacy page, SEO metadata, sitemap/robots, article structured data는 `site/`가 소유한다.
 - `content/` 원고를 직접 rewrite하지 않는다. 글 수정은 root의 글쓰기 하네스를 통해 처리한다.
-- root `context/project/`는 글쓰기 판단 기준이며, 사이트 디자인 토큰이나 구현 계약을 저장하지 않는다.
+- root `context/`는 글쓰기 판단 기준이며, 사이트 디자인 토큰이나 구현 계약을 저장하지 않는다.
 - 현재 UI/스타일 구현 기준은 `src/`, `src/styles/`, component CSS Modules, `src/stories/`, `.storybook/`이 소유한다.
 - `system-preview/`는 production components/styles/Markdown renderer를 묶어 보는 local-only 결합 QA surface다.
 - `archive/design-system/`은 삭제하지 않는 legacy/reference bucket이다. `reference/blog-design`는 Claude Design 원본 archive, `styles/`는 legacy renderer CSS snapshot, `fixtures/`는 local-only QA asset bucket으로만 본다.
@@ -34,7 +34,7 @@
 - 사이트 전용 skill/agent가 필요하면 `site/.claude/`, `site/.codex/`, `site/.agents/` 아래에 둔다.
 - 사이트 agent/skill은 디자인 토큰, 콘텐츠 schema, 빌드 검증처럼 앱 구현을 돕는 역할만 맡는다.
 - Clarity 로컬 데이터 수집/집계 반복 절차는 `site/.claude/skills/site-reader-data-collector`가 맡는다.
-- 공개 원고의 목소리, 구조, source policy, prepublish 판단은 site agent/skill에 복사하지 말고 root `context/project/`를 참조한다.
+- 공개 원고의 목소리, 구조, source policy, prepublish 판단은 site agent/skill에 복사하지 말고 root `context/`(최상위 기준 `common/north-star.md`, 공개 경계 `common/public-boundary.md`, 말투·시각 자료·발행 `guidance/`)를 참조한다.
 
 ## 멈춤 신호
 

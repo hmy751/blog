@@ -1,18 +1,11 @@
-# 이어받을 때
+# 다시 볼 때
 
-지금 초점은 확인에 쓸 글을 고르는 것이다. 글을 쓰기 시작한 뒤에는 그 글의 단위에서 일어난 일을 state의 확인 항목에 대어 본다.
+닫힌 단위다. 이어서 할 일은 없다. 새 글로 글쓰기 흐름을 확인하려면 그 글의 단위를 새로 열고 [004의 넘긴 항목](../004-blog-eval-rubric/current/state.md#새-글의-단위로-넘긴-것)에서 시작한다.
 
-## 먼저 읽기
-
-| 자료 | 이유 |
+| 알고 싶은 것 | 자료 |
 | --- | --- |
-| [current/state.md](current/state.md) | 무엇을 확인하고, 무엇이 아직 정해지지 않았는지 |
-
-## 상황에 따라 읽기
-
-| 상황 | 자료 |
-| --- | --- |
-| 어떤 글로 할지 고른다 | [현재 발행 현황](../../context/current/publishing.md)의 멈춘 원고, [backlog](../../content/backlog/) |
-| 글을 쓰기 시작한다 | [blog-write](../../.claude/skills/blog-write/SKILL.md), [THREADS 지침](../../guides/THREADS.md) |
-| 이전 글 작업과 견준다 | [source/index.md](source/index.md)의 7~8월 글 작업 기록 |
-| 회차 구조나 작업 단위 구성을 고친다 | [회차 구조 결정](../../context/decisions/2026-11-17-blog-write-round-loop.md), [작업 단위 결정](../../context/decisions/2026-12-28-work-to-threads.md) |
+| 무엇을 확인하려 했고 왜 닫았나 | [current/state.md](current/state.md) |
+| 확인하려던 회차 구조는 무엇이었나 | [회차 구조 결정](../../context/decisions/superseded/2026-11-17-blog-write-round-loop.md) |
+| 무엇이 그 구조를 대체했나 | [2026-12-29 개편 결정](../../context/decisions/2026-12-29-writing-harness-overhaul.md) |
+| 작업 단위 구성은 왜 지금 모습인가 | [작업 단위 결정](../../context/decisions/2026-12-28-work-to-threads.md) |
+| 이전 글 작업과 견줄 기록은 어디 있나 | [source/index.md](source/index.md)의 7~8월 글 작업 기록 |

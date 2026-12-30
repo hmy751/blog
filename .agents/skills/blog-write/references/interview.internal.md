@@ -61,7 +61,7 @@
 
 ## 받아 적는 법
 
-적기 전에 [공개하지 않는 것](../../../../context/common/public-boundary/INDEX.md)이 섞였는지 본다. 회사 사정, 다른 사람의 평가, 비공개 수치가 있으면 그 답은 `.cache/threads/<단위>/interview.md`에 적고, 공개되는 쪽에는 그런 답이 있다는 것만 남긴다.
+적기 전에 [공개하지 않는 것](../../../../context/common/public-boundary.md)이 섞였는지 본다. 회사 사정, 다른 사람의 평가, 비공개 수치가 있으면 그 답은 `.cache/threads/<단위>/interview.md`에 적고, 공개되는 쪽에는 그런 답이 있다는 것만 남긴다.
 
 나머지는 `source/interview.md`에 묻고 답한 순서대로 덧붙인다. 저자의 말은 오타까지 그대로 둔다.
 

@@ -1,6 +1,6 @@
 # Drafts
 
-이 폴더의 글은 공개 전 초안이다. `content/posts/`로 옮기기 전까지는 발행 후보로만 다룬다.
+이 폴더의 글은 공개 전 초안이다. `content/posts/`로 옮기기 전까지는 발행 후보로만 다룬다. 발행한 글의 초안은 여기에 남기지 않는다. 2026-05에 발행한 PI Lab Sprint 04 글 세 편의 초안은 [_archive/drafts-pilab-2026-05/](../../_archive/README.md#drafts-pilab-2026-05)로 옮겼다.
 
 ## 승격 기준
 

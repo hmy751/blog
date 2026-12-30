@@ -1,6 +1,6 @@
 # 반영한 글쓰기 구조
 
-2026-12-29에 저장소에 반영한 구조의 요약이다. 실제로 따를 내용은 아래 링크가 가리키는 문서가 갖고, 왜 이렇게 정했는지는 [결정 기록](../../../context/decisions/2026-12-29-writing-harness-overhaul.md)에 있다. 이 구조로 글을 써 본 적은 아직 없다.
+2026-12-29에 저장소에 반영한 구조의 요약이다. 실제로 따를 내용은 아래 링크가 가리키는 문서가 갖고, 왜 이렇게 정했는지는 [결정 기록](../../../context/decisions/2026-12-29-writing-harness-overhaul.md)에 있다. 그 뒤 바뀐 것은 [004의 결과](../../004-blog-eval-rubric/output/index.md)에 있고, 아래 링크만 지금 위치에 맞췄다.
 
 ```text
 인터뷰 → 설계 → 초고 + 저자 첫 읽기 → [세션을 새로 연다] → 편집(내용 → 흐름·감량 → 문장 → 질감) → 발행
@@ -12,9 +12,9 @@
 | --- | --- |
 | 저장소에 무엇이 있고 언제 쓰는지 | [CLAUDE.md](../../../CLAUDE.md)의 「여기서 쓰는 것」 표 |
 | 글쓰기 흐름, 저자가 정하는 것, 상태 네 가지 | [blog-write](../../../.agents/skills/blog-write/SKILL.md). 단계별 방법과 AI 티 목록은 스킬 안의 닫힌 문서에 있다. `.claude/skills/blog-write`는 이 정본을 가리키는 symlink다 |
-| 새 세션에 맡기는 일의 약속 | [장면 찾기](../../../.agents/skills/blog-write/references/scene-collect.md), [첫 독자로 읽기](../../../.agents/skills/blog-write/references/first-read.md), [깎인 질감 대조](../../../.agents/skills/blog-write/references/texture-check.md) |
+| 새 세션에 맡기는 일의 약속 | [장면 찾기](../../../.agents/skills/blog-write/references/scene-collect.md), [첫 독자로 읽기](../../../.agents/agents/blog-first-reader.md), [깎인 질감 대조](../../../.agents/skills/blog-write/references/texture-check.md) |
 | 어떤 흐름으로 쓰든 남는 기준 | [voice, visuals, publish](../../../context/guidance/INDEX.md) |
-| 전용 agent | `blog-first-reader`, `blog-evidence-checker`. Claude(`.claude/agents/`)와 Codex(`.codex/agents/`)의 포인터가 `.agents/agents/reference/`의 같은 닫힌 문서를 읽는다 |
+| 전용 agent | `blog-first-reader`, `blog-evidence-checker`. Claude(`.claude/agents/`)와 Codex(`.codex/agents/`)의 등록 파일이 `.agents/agents/`의 같은 문서를 읽는다 |
 | 글을 두는 자리와 읽고 멈추는 경계 | [GUIDANCE-BOUNDARY](../../../guides/GUIDANCE-BOUNDARY.md), `.claude/hooks/guide-router.py`(Claude Code만) |
 | 코드로 막는 것 | [발행 전 검사 스크립트](../../../scripts/blog-prepublish-check.mjs)의 `repo`, `draft`, `publish` 모드 |
 | 이전 기준과 agent | [guidance 보관본](../../../_archive/guidance-2026-12-29/README.md), `_archive/harness/2026-12-29-writing-harness-overhaul/` |
@@ -30,7 +30,7 @@
 
 ## 초안에서 달라진 것
 
-[proposal/](proposal/blog-write.md)은 2026-12-28에 만든 초안이며 기록으로만 남겼다. 지금 따를 문서가 아니다.
+[초안 여덟 개](../records/2026-12-28-initial-proposal/blog-write.md)는 2026-12-28에 만든 초안이며 기록으로만 남겼다. 지금 따를 문서가 아니다.
 
 | 초안 | 반영한 것 |
 | --- | --- |

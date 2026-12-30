@@ -3,6 +3,7 @@ date: 2026-12-29
 status: accepted
 scope: blog-write 흐름과 하위 문서, 글쓰기 기준의 구성, writing agent, `context/`와 skill·agent 정본의 위치, 진입 지침과 guide-router 훅, 발행 전 검사 스크립트
 partially_supersedes: 2026-11-17-blog-write-round-loop (회차 구조와 종료 조건, agent 배치); 2026-12-28-work-to-threads (guidance-boundary 규격을 들이지 않는다는 비목표); 2026-05-04-harness-observer (observer agent를 두는 결정); 2026-11-16-ai-workspace-context-adoption (`context/project/` 폴더의 위치, 스킬 원본을 `.claude/skills/`에 두고 `.agents/skills/`를 symlink로 두는 배치)
+partially_superseded_by: 2026-12-30-blog-eval-and-design-advisor (전용 agent 두 개, agent 닫힌 면의 위치 `.agents/agents/reference/`, 사실 대조의 약속을 `publish`에 둔 것, `context/` 바로 아래의 관리 문서, 감량·횟수·추상어 기준)
 ---
 
 # 글쓰기 하네스를 다섯 단계 흐름과 열린 면·닫힌 면으로 다시 짠다
